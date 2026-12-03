@@ -1,0 +1,123 @@
+{
+  "validator": {
+    "name": "validate_raci.py",
+    "version": "1.0.0"
+  },
+  "input": {
+    "file": "data/raci_matrix.json",
+    "sha256": "30b6e1922cf05caaec2dbb32ec30cb8f49062ade13238bba8aadfbb2f9063660",
+    "schema_version": "1.0.0"
+  },
+  "rules": {
+    "R1": "Single accountability (checks = activities)",
+    "R2": "Single responsibility (checks = activities)",
+    "R3": "Atomic cell values (checks = filled cells)",
+    "R4": "Independent assurance (checks = activities)",
+    "R5": "No second-line accountability for first-line delivery (checks = activities)"
+  },
+  "scope_note": "Structure only. The checks do not show that any assignment is correct.",
+  "input_preconditions": [
+    {
+      "check": "lifecycle_activities: ids are unique",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "lifecycle_activities: every role id exists in roles[]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "lifecycle_activities: roles used are listed in lifecycle_role_ids",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "governance_responsibilities: ids are unique",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "governance_responsibilities: every role id exists in roles[]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "governance_responsibilities: roles used are listed in governance_role_ids",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "roles[].line values are allowed",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "results": {
+    "lifecycle": {
+      "R1": {
+        "checks": 158,
+        "pass": 158,
+        "fail": 0,
+        "failures": []
+      },
+      "R2": {
+        "checks": 158,
+        "pass": 158,
+        "fail": 0,
+        "failures": []
+      },
+      "R3": {
+        "checks": 852,
+        "pass": 852,
+        "fail": 0,
+        "failures": []
+      },
+      "R4": {
+        "checks": 158,
+        "pass": 158,
+        "fail": 0,
+        "failures": []
+      },
+      "R5": {
+        "checks": 158,
+        "pass": 158,
+        "fail": 0,
+        "failures": []
+      }
+    },
+    "governance": {
+      "R1": {
+        "checks": 27,
+        "pass": 27,
+        "fail": 0,
+        "failures": []
+      },
+      "R2": {
+        "checks": 27,
+        "pass": 27,
+        "fail": 0,
+        "failures": []
+      },
+      "R3": {
+        "checks": 85,
+        "pass": 85,
+        "fail": 0,
+        "failures": []
+      },
+      "R4": {
+        "checks": 27,
+        "pass": 27,
+        "fail": 0,
+        "failures": []
+      },
+      "R5": {
+        "checks": 27,
+        "pass": 27,
+        "fail": 0,
+        "failures": []
+      }
+    }
+  },
+  "all_rules_pass": true
+}

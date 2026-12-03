@@ -1,0 +1,784 @@
+{
+  "source_workbook": "AI_Governance_RACI_Model_v2.xlsx",
+  "source_workbook_sha256": "020a06d735c9ee44a122caeb8c213e8159808668242e3323dc965632bb08071f",
+  "sheet_name": "Validation",
+  "sheet_state": "visible",
+  "dimensions": "A1:E28",
+  "merged_ranges": [
+    "B22:E22",
+    "C23:E23",
+    "C24:E24",
+    "C25:E25",
+    "C26:E26",
+    "C27:E27",
+    "C28:E28"
+  ],
+  "formula_cell_count": 30,
+  "note": "cells[] is the complete lossless export (formula plus cached value). views{} regroups the same cells into tables; it adds no content.",
+  "views": {
+    "title": "Validation of rules R1 to R5",
+    "note": "Live counts from the rule-check columns. The same rules are applied to raci_matrix.json by validate_raci.py. Checks show structure only, not that an assignment is correct.",
+    "lifecycle_rule_counts_title": "Lifecycle matrix (this workbook)",
+    "lifecycle_rule_counts": {
+      "header_row": 5,
+      "columns": [
+        {
+          "cell_column": "A",
+          "key": "Rule"
+        },
+        {
+          "cell_column": "B",
+          "key": "Name"
+        },
+        {
+          "cell_column": "C",
+          "key": "Checks"
+        },
+        {
+          "cell_column": "D",
+          "key": "Pass"
+        },
+        {
+          "cell_column": "E",
+          "key": "Fail"
+        }
+      ],
+      "records": [
+        {
+          "_row": 6,
+          "Rule": "R1",
+          "Name": "Single accountability (checks = activities)",
+          "Checks": 158,
+          "Pass": 158,
+          "Fail": 0,
+          "_formulas": {
+            "Checks": "=COUNTA('RACI Lifecycle'!AA6:AA163)",
+            "Pass": "=COUNTIF('RACI Lifecycle'!AA6:AA163,\"OK\")",
+            "Fail": "=C6-D6"
+          }
+        },
+        {
+          "_row": 7,
+          "Rule": "R2",
+          "Name": "Single responsibility (checks = activities)",
+          "Checks": 158,
+          "Pass": 158,
+          "Fail": 0,
+          "_formulas": {
+            "Checks": "=COUNTA('RACI Lifecycle'!AB6:AB163)",
+            "Pass": "=COUNTIF('RACI Lifecycle'!AB6:AB163,\"OK\")",
+            "Fail": "=C7-D7"
+          }
+        },
+        {
+          "_row": 8,
+          "Rule": "R3",
+          "Name": "Atomic cell values (checks = filled cells)",
+          "Checks": 852,
+          "Pass": 852,
+          "Fail": 0,
+          "_formulas": {
+            "Checks": "=COUNTA('RACI Lifecycle'!I6:Z163)",
+            "Pass": "=COUNTIF('RACI Lifecycle'!I6:Z163,\"R\")+COUNTIF('RACI Lifecycle'!I6:Z163,\"A\")+COUNTIF('RACI Lifecycle'!I6:Z163,\"C\")+COUNTIF('RACI Lifecycle'!I6:Z163,\"I\")",
+            "Fail": "=C8-D8"
+          }
+        },
+        {
+          "_row": 9,
+          "Rule": "R4",
+          "Name": "Independent assurance (checks = activities)",
+          "Checks": 158,
+          "Pass": 158,
+          "Fail": 0,
+          "_formulas": {
+            "Checks": "=COUNTA('RACI Lifecycle'!AD6:AD163)",
+            "Pass": "=COUNTIF('RACI Lifecycle'!AD6:AD163,\"OK\")",
+            "Fail": "=C9-D9"
+          }
+        },
+        {
+          "_row": 10,
+          "Rule": "R5",
+          "Name": "No second-line accountability for first-line delivery (checks = activities)",
+          "Checks": 158,
+          "Pass": 158,
+          "Fail": 0,
+          "_formulas": {
+            "Checks": "=COUNTA('RACI Lifecycle'!AE6:AE163)",
+            "Pass": "=COUNTIF('RACI Lifecycle'!AE6:AE163,\"OK\")",
+            "Fail": "=C10-D10"
+          }
+        }
+      ]
+    },
+    "governance_rule_counts_title": "Governance layer (this workbook)",
+    "governance_rule_counts": {
+      "header_row": 13,
+      "columns": [
+        {
+          "cell_column": "A",
+          "key": "Rule"
+        },
+        {
+          "cell_column": "B",
+          "key": "Name"
+        },
+        {
+          "cell_column": "C",
+          "key": "Checks"
+        },
+        {
+          "cell_column": "D",
+          "key": "Pass"
+        },
+        {
+          "cell_column": "E",
+          "key": "Fail"
+        }
+      ],
+      "records": [
+        {
+          "_row": 14,
+          "Rule": "R1",
+          "Name": "Single accountability (checks = activities)",
+          "Checks": 27,
+          "Pass": 27,
+          "Fail": 0,
+          "_formulas": {
+            "Checks": "=COUNTA('Governance Layer'!W6:W32)",
+            "Pass": "=COUNTIF('Governance Layer'!W6:W32,\"OK\")",
+            "Fail": "=C14-D14"
+          }
+        },
+        {
+          "_row": 15,
+          "Rule": "R2",
+          "Name": "Single responsibility (checks = activities)",
+          "Checks": 27,
+          "Pass": 27,
+          "Fail": 0,
+          "_formulas": {
+            "Checks": "=COUNTA('Governance Layer'!X6:X32)",
+            "Pass": "=COUNTIF('Governance Layer'!X6:X32,\"OK\")",
+            "Fail": "=C15-D15"
+          }
+        },
+        {
+          "_row": 16,
+          "Rule": "R3",
+          "Name": "Atomic cell values (checks = filled cells)",
+          "Checks": 85,
+          "Pass": 85,
+          "Fail": 0,
+          "_formulas": {
+            "Checks": "=COUNTA('Governance Layer'!C6:V32)",
+            "Pass": "=COUNTIF('Governance Layer'!C6:V32,\"R\")+COUNTIF('Governance Layer'!C6:V32,\"A\")+COUNTIF('Governance Layer'!C6:V32,\"C\")+COUNTIF('Governance Layer'!C6:V32,\"I\")",
+            "Fail": "=C16-D16"
+          }
+        },
+        {
+          "_row": 17,
+          "Rule": "R4",
+          "Name": "Independent assurance (checks = activities)",
+          "Checks": 27,
+          "Pass": 27,
+          "Fail": 0,
+          "_formulas": {
+            "Checks": "=COUNTA('Governance Layer'!Z6:Z32)",
+            "Pass": "=COUNTIF('Governance Layer'!Z6:Z32,\"OK\")",
+            "Fail": "=C17-D17"
+          }
+        },
+        {
+          "_row": 18,
+          "Rule": "R5",
+          "Name": "No second-line accountability for first-line delivery (checks = activities)",
+          "Checks": 27,
+          "Pass": 27,
+          "Fail": 0,
+          "_formulas": {
+            "Checks": "=COUNTA('Governance Layer'!AA6:AA32)",
+            "Pass": "=COUNTIF('Governance Layer'!AA6:AA32,\"OK\")",
+            "Fail": "=C18-D18"
+          }
+        }
+      ]
+    },
+    "atomicity_screen_title": "Atomicity screen (heuristic, for review by hand)",
+    "atomicity_screen_note": "The screen flags a statement that joins a second imperative verb with 'and', a comma or a semicolon. It cannot read meaning, so some hits are false positives (for example 'audit trails' or 'test sets'). It is not one of the five rules.",
+    "atomicity_screen_hits": [
+      {
+        "_row": 23,
+        "id": "DES-12",
+        "statement": "Define fairness metrics, protected attributes, and testing procedures to evaluate and mitigate unintended model bias.",
+        "flag": "second verb 'mitigate' after 'and'"
+      },
+      {
+        "_row": 24,
+        "id": "DEV-03",
+        "statement": "Partition data into training, validation, and test sets to ensure unbiased model evaluation and prevent data leakage.",
+        "flag": "second verb 'test' after 'and'"
+      },
+      {
+        "_row": 25,
+        "id": "DEP-13",
+        "statement": "Implement security, privacy, and compliance controls for access, encryption, and audit trails.",
+        "flag": "second verb 'audit' after 'and'"
+      },
+      {
+        "_row": 26,
+        "id": "DEP-14",
+        "statement": "Verify the security, privacy, and compliance controls for access, encryption, and audit trails.",
+        "flag": "second verb 'audit' after 'and'"
+      },
+      {
+        "_row": 27,
+        "id": "OPS-16",
+        "statement": "Retrain or update models as needed to address drift, improve performance, or incorporate new data.",
+        "flag": "second verb 'improve' after ','"
+      },
+      {
+        "_row": 28,
+        "id": "OPS-23",
+        "statement": "Periodically review monitoring data and audit results to drive continuous improvement.",
+        "flag": "second verb 'audit' after 'and'"
+      }
+    ]
+  },
+  "cells": [
+    {
+      "ref": "A1",
+      "row": 1,
+      "col": "A",
+      "value": "Validation of rules R1 to R5"
+    },
+    {
+      "ref": "A2",
+      "row": 2,
+      "col": "A",
+      "value": "Live counts from the rule-check columns. The same rules are applied to raci_matrix.json by validate_raci.py. Checks show structure only, not that an assignment is correct."
+    },
+    {
+      "ref": "A4",
+      "row": 4,
+      "col": "A",
+      "value": "Lifecycle matrix (this workbook)"
+    },
+    {
+      "ref": "A5",
+      "row": 5,
+      "col": "A",
+      "value": "Rule"
+    },
+    {
+      "ref": "B5",
+      "row": 5,
+      "col": "B",
+      "value": "Name"
+    },
+    {
+      "ref": "C5",
+      "row": 5,
+      "col": "C",
+      "value": "Checks"
+    },
+    {
+      "ref": "D5",
+      "row": 5,
+      "col": "D",
+      "value": "Pass"
+    },
+    {
+      "ref": "E5",
+      "row": 5,
+      "col": "E",
+      "value": "Fail"
+    },
+    {
+      "ref": "A6",
+      "row": 6,
+      "col": "A",
+      "value": "R1"
+    },
+    {
+      "ref": "B6",
+      "row": 6,
+      "col": "B",
+      "value": "Single accountability (checks = activities)"
+    },
+    {
+      "ref": "C6",
+      "row": 6,
+      "col": "C",
+      "formula": "=COUNTA('RACI Lifecycle'!AA6:AA163)",
+      "value": 158
+    },
+    {
+      "ref": "D6",
+      "row": 6,
+      "col": "D",
+      "formula": "=COUNTIF('RACI Lifecycle'!AA6:AA163,\"OK\")",
+      "value": 158
+    },
+    {
+      "ref": "E6",
+      "row": 6,
+      "col": "E",
+      "formula": "=C6-D6",
+      "value": 0
+    },
+    {
+      "ref": "A7",
+      "row": 7,
+      "col": "A",
+      "value": "R2"
+    },
+    {
+      "ref": "B7",
+      "row": 7,
+      "col": "B",
+      "value": "Single responsibility (checks = activities)"
+    },
+    {
+      "ref": "C7",
+      "row": 7,
+      "col": "C",
+      "formula": "=COUNTA('RACI Lifecycle'!AB6:AB163)",
+      "value": 158
+    },
+    {
+      "ref": "D7",
+      "row": 7,
+      "col": "D",
+      "formula": "=COUNTIF('RACI Lifecycle'!AB6:AB163,\"OK\")",
+      "value": 158
+    },
+    {
+      "ref": "E7",
+      "row": 7,
+      "col": "E",
+      "formula": "=C7-D7",
+      "value": 0
+    },
+    {
+      "ref": "A8",
+      "row": 8,
+      "col": "A",
+      "value": "R3"
+    },
+    {
+      "ref": "B8",
+      "row": 8,
+      "col": "B",
+      "value": "Atomic cell values (checks = filled cells)"
+    },
+    {
+      "ref": "C8",
+      "row": 8,
+      "col": "C",
+      "formula": "=COUNTA('RACI Lifecycle'!I6:Z163)",
+      "value": 852
+    },
+    {
+      "ref": "D8",
+      "row": 8,
+      "col": "D",
+      "formula": "=COUNTIF('RACI Lifecycle'!I6:Z163,\"R\")+COUNTIF('RACI Lifecycle'!I6:Z163,\"A\")+COUNTIF('RACI Lifecycle'!I6:Z163,\"C\")+COUNTIF('RACI Lifecycle'!I6:Z163,\"I\")",
+      "value": 852
+    },
+    {
+      "ref": "E8",
+      "row": 8,
+      "col": "E",
+      "formula": "=C8-D8",
+      "value": 0
+    },
+    {
+      "ref": "A9",
+      "row": 9,
+      "col": "A",
+      "value": "R4"
+    },
+    {
+      "ref": "B9",
+      "row": 9,
+      "col": "B",
+      "value": "Independent assurance (checks = activities)"
+    },
+    {
+      "ref": "C9",
+      "row": 9,
+      "col": "C",
+      "formula": "=COUNTA('RACI Lifecycle'!AD6:AD163)",
+      "value": 158
+    },
+    {
+      "ref": "D9",
+      "row": 9,
+      "col": "D",
+      "formula": "=COUNTIF('RACI Lifecycle'!AD6:AD163,\"OK\")",
+      "value": 158
+    },
+    {
+      "ref": "E9",
+      "row": 9,
+      "col": "E",
+      "formula": "=C9-D9",
+      "value": 0
+    },
+    {
+      "ref": "A10",
+      "row": 10,
+      "col": "A",
+      "value": "R5"
+    },
+    {
+      "ref": "B10",
+      "row": 10,
+      "col": "B",
+      "value": "No second-line accountability for first-line delivery (checks = activities)"
+    },
+    {
+      "ref": "C10",
+      "row": 10,
+      "col": "C",
+      "formula": "=COUNTA('RACI Lifecycle'!AE6:AE163)",
+      "value": 158
+    },
+    {
+      "ref": "D10",
+      "row": 10,
+      "col": "D",
+      "formula": "=COUNTIF('RACI Lifecycle'!AE6:AE163,\"OK\")",
+      "value": 158
+    },
+    {
+      "ref": "E10",
+      "row": 10,
+      "col": "E",
+      "formula": "=C10-D10",
+      "value": 0
+    },
+    {
+      "ref": "A12",
+      "row": 12,
+      "col": "A",
+      "value": "Governance layer (this workbook)"
+    },
+    {
+      "ref": "A13",
+      "row": 13,
+      "col": "A",
+      "value": "Rule"
+    },
+    {
+      "ref": "B13",
+      "row": 13,
+      "col": "B",
+      "value": "Name"
+    },
+    {
+      "ref": "C13",
+      "row": 13,
+      "col": "C",
+      "value": "Checks"
+    },
+    {
+      "ref": "D13",
+      "row": 13,
+      "col": "D",
+      "value": "Pass"
+    },
+    {
+      "ref": "E13",
+      "row": 13,
+      "col": "E",
+      "value": "Fail"
+    },
+    {
+      "ref": "A14",
+      "row": 14,
+      "col": "A",
+      "value": "R1"
+    },
+    {
+      "ref": "B14",
+      "row": 14,
+      "col": "B",
+      "value": "Single accountability (checks = activities)"
+    },
+    {
+      "ref": "C14",
+      "row": 14,
+      "col": "C",
+      "formula": "=COUNTA('Governance Layer'!W6:W32)",
+      "value": 27
+    },
+    {
+      "ref": "D14",
+      "row": 14,
+      "col": "D",
+      "formula": "=COUNTIF('Governance Layer'!W6:W32,\"OK\")",
+      "value": 27
+    },
+    {
+      "ref": "E14",
+      "row": 14,
+      "col": "E",
+      "formula": "=C14-D14",
+      "value": 0
+    },
+    {
+      "ref": "A15",
+      "row": 15,
+      "col": "A",
+      "value": "R2"
+    },
+    {
+      "ref": "B15",
+      "row": 15,
+      "col": "B",
+      "value": "Single responsibility (checks = activities)"
+    },
+    {
+      "ref": "C15",
+      "row": 15,
+      "col": "C",
+      "formula": "=COUNTA('Governance Layer'!X6:X32)",
+      "value": 27
+    },
+    {
+      "ref": "D15",
+      "row": 15,
+      "col": "D",
+      "formula": "=COUNTIF('Governance Layer'!X6:X32,\"OK\")",
+      "value": 27
+    },
+    {
+      "ref": "E15",
+      "row": 15,
+      "col": "E",
+      "formula": "=C15-D15",
+      "value": 0
+    },
+    {
+      "ref": "A16",
+      "row": 16,
+      "col": "A",
+      "value": "R3"
+    },
+    {
+      "ref": "B16",
+      "row": 16,
+      "col": "B",
+      "value": "Atomic cell values (checks = filled cells)"
+    },
+    {
+      "ref": "C16",
+      "row": 16,
+      "col": "C",
+      "formula": "=COUNTA('Governance Layer'!C6:V32)",
+      "value": 85
+    },
+    {
+      "ref": "D16",
+      "row": 16,
+      "col": "D",
+      "formula": "=COUNTIF('Governance Layer'!C6:V32,\"R\")+COUNTIF('Governance Layer'!C6:V32,\"A\")+COUNTIF('Governance Layer'!C6:V32,\"C\")+COUNTIF('Governance Layer'!C6:V32,\"I\")",
+      "value": 85
+    },
+    {
+      "ref": "E16",
+      "row": 16,
+      "col": "E",
+      "formula": "=C16-D16",
+      "value": 0
+    },
+    {
+      "ref": "A17",
+      "row": 17,
+      "col": "A",
+      "value": "R4"
+    },
+    {
+      "ref": "B17",
+      "row": 17,
+      "col": "B",
+      "value": "Independent assurance (checks = activities)"
+    },
+    {
+      "ref": "C17",
+      "row": 17,
+      "col": "C",
+      "formula": "=COUNTA('Governance Layer'!Z6:Z32)",
+      "value": 27
+    },
+    {
+      "ref": "D17",
+      "row": 17,
+      "col": "D",
+      "formula": "=COUNTIF('Governance Layer'!Z6:Z32,\"OK\")",
+      "value": 27
+    },
+    {
+      "ref": "E17",
+      "row": 17,
+      "col": "E",
+      "formula": "=C17-D17",
+      "value": 0
+    },
+    {
+      "ref": "A18",
+      "row": 18,
+      "col": "A",
+      "value": "R5"
+    },
+    {
+      "ref": "B18",
+      "row": 18,
+      "col": "B",
+      "value": "No second-line accountability for first-line delivery (checks = activities)"
+    },
+    {
+      "ref": "C18",
+      "row": 18,
+      "col": "C",
+      "formula": "=COUNTA('Governance Layer'!AA6:AA32)",
+      "value": 27
+    },
+    {
+      "ref": "D18",
+      "row": 18,
+      "col": "D",
+      "formula": "=COUNTIF('Governance Layer'!AA6:AA32,\"OK\")",
+      "value": 27
+    },
+    {
+      "ref": "E18",
+      "row": 18,
+      "col": "E",
+      "formula": "=C18-D18",
+      "value": 0
+    },
+    {
+      "ref": "A21",
+      "row": 21,
+      "col": "A",
+      "value": "Atomicity screen (heuristic, for review by hand)"
+    },
+    {
+      "ref": "B22",
+      "row": 22,
+      "col": "B",
+      "value": "The screen flags a statement that joins a second imperative verb with 'and', a comma or a semicolon. It cannot read meaning, so some hits are false positives (for example 'audit trails' or 'test sets'). It is not one of the five rules."
+    },
+    {
+      "ref": "A23",
+      "row": 23,
+      "col": "A",
+      "value": "DES-12"
+    },
+    {
+      "ref": "B23",
+      "row": 23,
+      "col": "B",
+      "value": "Define fairness metrics, protected attributes, and testing procedures to evaluate and mitigate unintended model bias."
+    },
+    {
+      "ref": "C23",
+      "row": 23,
+      "col": "C",
+      "value": "second verb 'mitigate' after 'and'"
+    },
+    {
+      "ref": "A24",
+      "row": 24,
+      "col": "A",
+      "value": "DEV-03"
+    },
+    {
+      "ref": "B24",
+      "row": 24,
+      "col": "B",
+      "value": "Partition data into training, validation, and test sets to ensure unbiased model evaluation and prevent data leakage."
+    },
+    {
+      "ref": "C24",
+      "row": 24,
+      "col": "C",
+      "value": "second verb 'test' after 'and'"
+    },
+    {
+      "ref": "A25",
+      "row": 25,
+      "col": "A",
+      "value": "DEP-13"
+    },
+    {
+      "ref": "B25",
+      "row": 25,
+      "col": "B",
+      "value": "Implement security, privacy, and compliance controls for access, encryption, and audit trails."
+    },
+    {
+      "ref": "C25",
+      "row": 25,
+      "col": "C",
+      "value": "second verb 'audit' after 'and'"
+    },
+    {
+      "ref": "A26",
+      "row": 26,
+      "col": "A",
+      "value": "DEP-14"
+    },
+    {
+      "ref": "B26",
+      "row": 26,
+      "col": "B",
+      "value": "Verify the security, privacy, and compliance controls for access, encryption, and audit trails."
+    },
+    {
+      "ref": "C26",
+      "row": 26,
+      "col": "C",
+      "value": "second verb 'audit' after 'and'"
+    },
+    {
+      "ref": "A27",
+      "row": 27,
+      "col": "A",
+      "value": "OPS-16"
+    },
+    {
+      "ref": "B27",
+      "row": 27,
+      "col": "B",
+      "value": "Retrain or update models as needed to address drift, improve performance, or incorporate new data."
+    },
+    {
+      "ref": "C27",
+      "row": 27,
+      "col": "C",
+      "value": "second verb 'improve' after ','"
+    },
+    {
+      "ref": "A28",
+      "row": 28,
+      "col": "A",
+      "value": "OPS-23"
+    },
+    {
+      "ref": "B28",
+      "row": 28,
+      "col": "B",
+      "value": "Periodically review monitoring data and audit results to drive continuous improvement."
+    },
+    {
+      "ref": "C28",
+      "row": 28,
+      "col": "C",
+      "value": "second verb 'audit' after 'and'"
+    }
+  ]
+}

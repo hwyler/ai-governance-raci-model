@@ -1,0 +1,360 @@
+{
+  "source_workbook": "AI_Governance_RACI_Model_v2.xlsx",
+  "source_workbook_sha256": "020a06d735c9ee44a122caeb8c213e8159808668242e3323dc965632bb08071f",
+  "sheet_name": "Stages",
+  "sheet_state": "visible",
+  "dimensions": "A1:C14",
+  "merged_ranges": [],
+  "formula_cell_count": 11,
+  "note": "cells[] is the complete lossless export (formula plus cached value). views{} regroups the same cells into tables; it adds no content.",
+  "views": {
+    "title": "Lifecycle stages and number of activities",
+    "stages": {
+      "header_row": 3,
+      "columns": [
+        {
+          "cell_column": "A",
+          "key": "ID"
+        },
+        {
+          "cell_column": "B",
+          "key": "Stage"
+        },
+        {
+          "cell_column": "C",
+          "key": "Atomic activities (now)"
+        }
+      ],
+      "records": [
+        {
+          "_row": 4,
+          "ID": "BIZ",
+          "Stage": "Business case identification and planning",
+          "Atomic activities (now)": 11,
+          "_formulas": {
+            "Atomic activities (now)": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A4&\"-*\")"
+          }
+        },
+        {
+          "_row": 5,
+          "ID": "DES",
+          "Stage": "AI system design",
+          "Atomic activities (now)": 14,
+          "_formulas": {
+            "Atomic activities (now)": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A5&\"-*\")"
+          }
+        },
+        {
+          "_row": 6,
+          "ID": "DAT",
+          "Stage": "Data collection and preparation",
+          "Atomic activities (now)": 20,
+          "_formulas": {
+            "Atomic activities (now)": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A6&\"-*\")"
+          }
+        },
+        {
+          "_row": 7,
+          "ID": "EDA",
+          "Stage": "Data analysis and exploration",
+          "Atomic activities (now)": 9,
+          "_formulas": {
+            "Atomic activities (now)": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A7&\"-*\")"
+          }
+        },
+        {
+          "_row": 8,
+          "ID": "DEV",
+          "Stage": "Model development and training",
+          "Atomic activities (now)": 17,
+          "_formulas": {
+            "Atomic activities (now)": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A8&\"-*\")"
+          }
+        },
+        {
+          "_row": 9,
+          "ID": "VAL",
+          "Stage": "Model evaluation and validation",
+          "Atomic activities (now)": 11,
+          "_formulas": {
+            "Atomic activities (now)": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A9&\"-*\")"
+          }
+        },
+        {
+          "_row": 10,
+          "ID": "DEP",
+          "Stage": "Model deployment",
+          "Atomic activities (now)": 21,
+          "_formulas": {
+            "Atomic activities (now)": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A10&\"-*\")"
+          }
+        },
+        {
+          "_row": 11,
+          "ID": "OPS",
+          "Stage": "Model operation, monitoring and maintenance",
+          "Atomic activities (now)": 25,
+          "_formulas": {
+            "Atomic activities (now)": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A11&\"-*\")"
+          }
+        },
+        {
+          "_row": 12,
+          "ID": "RTN",
+          "Stage": "Model retraining and updates",
+          "Atomic activities (now)": 14,
+          "_formulas": {
+            "Atomic activities (now)": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A12&\"-*\")"
+          }
+        },
+        {
+          "_row": 13,
+          "ID": "RET",
+          "Stage": "Model retirement",
+          "Atomic activities (now)": 16,
+          "_formulas": {
+            "Atomic activities (now)": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A13&\"-*\")"
+          }
+        },
+        {
+          "_row": 14,
+          "ID": null,
+          "Stage": "Total",
+          "Atomic activities (now)": 158,
+          "_formulas": {
+            "Atomic activities (now)": "=SUM(C4:C13)"
+          }
+        }
+      ]
+    }
+  },
+  "cells": [
+    {
+      "ref": "A1",
+      "row": 1,
+      "col": "A",
+      "value": "Lifecycle stages and number of activities"
+    },
+    {
+      "ref": "A3",
+      "row": 3,
+      "col": "A",
+      "value": "ID"
+    },
+    {
+      "ref": "B3",
+      "row": 3,
+      "col": "B",
+      "value": "Stage"
+    },
+    {
+      "ref": "C3",
+      "row": 3,
+      "col": "C",
+      "value": "Atomic activities (now)"
+    },
+    {
+      "ref": "A4",
+      "row": 4,
+      "col": "A",
+      "value": "BIZ"
+    },
+    {
+      "ref": "B4",
+      "row": 4,
+      "col": "B",
+      "value": "Business case identification and planning"
+    },
+    {
+      "ref": "C4",
+      "row": 4,
+      "col": "C",
+      "formula": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A4&\"-*\")",
+      "value": 11
+    },
+    {
+      "ref": "A5",
+      "row": 5,
+      "col": "A",
+      "value": "DES"
+    },
+    {
+      "ref": "B5",
+      "row": 5,
+      "col": "B",
+      "value": "AI system design"
+    },
+    {
+      "ref": "C5",
+      "row": 5,
+      "col": "C",
+      "formula": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A5&\"-*\")",
+      "value": 14
+    },
+    {
+      "ref": "A6",
+      "row": 6,
+      "col": "A",
+      "value": "DAT"
+    },
+    {
+      "ref": "B6",
+      "row": 6,
+      "col": "B",
+      "value": "Data collection and preparation"
+    },
+    {
+      "ref": "C6",
+      "row": 6,
+      "col": "C",
+      "formula": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A6&\"-*\")",
+      "value": 20
+    },
+    {
+      "ref": "A7",
+      "row": 7,
+      "col": "A",
+      "value": "EDA"
+    },
+    {
+      "ref": "B7",
+      "row": 7,
+      "col": "B",
+      "value": "Data analysis and exploration"
+    },
+    {
+      "ref": "C7",
+      "row": 7,
+      "col": "C",
+      "formula": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A7&\"-*\")",
+      "value": 9
+    },
+    {
+      "ref": "A8",
+      "row": 8,
+      "col": "A",
+      "value": "DEV"
+    },
+    {
+      "ref": "B8",
+      "row": 8,
+      "col": "B",
+      "value": "Model development and training"
+    },
+    {
+      "ref": "C8",
+      "row": 8,
+      "col": "C",
+      "formula": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A8&\"-*\")",
+      "value": 17
+    },
+    {
+      "ref": "A9",
+      "row": 9,
+      "col": "A",
+      "value": "VAL"
+    },
+    {
+      "ref": "B9",
+      "row": 9,
+      "col": "B",
+      "value": "Model evaluation and validation"
+    },
+    {
+      "ref": "C9",
+      "row": 9,
+      "col": "C",
+      "formula": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A9&\"-*\")",
+      "value": 11
+    },
+    {
+      "ref": "A10",
+      "row": 10,
+      "col": "A",
+      "value": "DEP"
+    },
+    {
+      "ref": "B10",
+      "row": 10,
+      "col": "B",
+      "value": "Model deployment"
+    },
+    {
+      "ref": "C10",
+      "row": 10,
+      "col": "C",
+      "formula": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A10&\"-*\")",
+      "value": 21
+    },
+    {
+      "ref": "A11",
+      "row": 11,
+      "col": "A",
+      "value": "OPS"
+    },
+    {
+      "ref": "B11",
+      "row": 11,
+      "col": "B",
+      "value": "Model operation, monitoring and maintenance"
+    },
+    {
+      "ref": "C11",
+      "row": 11,
+      "col": "C",
+      "formula": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A11&\"-*\")",
+      "value": 25
+    },
+    {
+      "ref": "A12",
+      "row": 12,
+      "col": "A",
+      "value": "RTN"
+    },
+    {
+      "ref": "B12",
+      "row": 12,
+      "col": "B",
+      "value": "Model retraining and updates"
+    },
+    {
+      "ref": "C12",
+      "row": 12,
+      "col": "C",
+      "formula": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A12&\"-*\")",
+      "value": 14
+    },
+    {
+      "ref": "A13",
+      "row": 13,
+      "col": "A",
+      "value": "RET"
+    },
+    {
+      "ref": "B13",
+      "row": 13,
+      "col": "B",
+      "value": "Model retirement"
+    },
+    {
+      "ref": "C13",
+      "row": 13,
+      "col": "C",
+      "formula": "=COUNTIF('RACI Lifecycle'!$A$6:$A$163,A13&\"-*\")",
+      "value": 16
+    },
+    {
+      "ref": "B14",
+      "row": 14,
+      "col": "B",
+      "value": "Total"
+    },
+    {
+      "ref": "C14",
+      "row": 14,
+      "col": "C",
+      "formula": "=SUM(C4:C13)",
+      "value": 158
+    }
+  ]
+}

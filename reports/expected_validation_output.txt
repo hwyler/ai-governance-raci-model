@@ -1,0 +1,28 @@
+validate_raci.py 1.0.0  (Python 3.13.18)
+Input: data/raci_matrix.json  sha256=30b6e1922cf05caaec2dbb32ec30cb8f49062ade13238bba8aadfbb2f9063660
+  [ok] precondition: lifecycle_activities: ids are unique
+  [ok] precondition: lifecycle_activities: every role id exists in roles[]
+  [ok] precondition: lifecycle_activities: roles used are listed in lifecycle_role_ids
+  [ok] precondition: governance_responsibilities: ids are unique
+  [ok] precondition: governance_responsibilities: every role id exists in roles[]
+  [ok] precondition: governance_responsibilities: roles used are listed in governance_role_ids
+  [ok] precondition: roles[].line values are allowed
+
+Lifecycle layer
+  Rule   Checks   Pass  Fail  Name
+  R1        158    158     0  Single accountability (checks = activities)
+  R2        158    158     0  Single responsibility (checks = activities)
+  R3        852    852     0  Atomic cell values (checks = filled cells)
+  R4        158    158     0  Independent assurance (checks = activities)
+  R5        158    158     0  No second-line accountability for first-line delivery (checks = activities)
+
+Governance layer
+  Rule   Checks   Pass  Fail  Name
+  R1         27     27     0  Single accountability (checks = activities)
+  R2         27     27     0  Single responsibility (checks = activities)
+  R3         85     85     0  Atomic cell values (checks = filled cells)
+  R4         27     27     0  Independent assurance (checks = activities)
+  R5         27     27     0  No second-line accountability for first-line delivery (checks = activities)
+
+Result: ALL RULES PASS
+Report written to reports/expected_validation_report.json

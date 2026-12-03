@@ -1,0 +1,2 @@
+# validate_raci.py uses the Python standard library only. Nothing to install.
+# Python 3.9 or later; developed and run with Python 3.13.18.

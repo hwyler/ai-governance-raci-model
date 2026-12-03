@@ -1,0 +1,125 @@
+{
+  "source_workbook": "AI_Governance_RACI_Model_v2.xlsx",
+  "source_workbook_sha256": "020a06d735c9ee44a122caeb8c213e8159808668242e3323dc965632bb08071f",
+  "sheet_name": "Introduction",
+  "sheet_state": "visible",
+  "dimensions": "A1:B8",
+  "merged_ranges": [],
+  "formula_cell_count": 0,
+  "note": "cells[] is the complete lossless export (formula plus cached value). views{} regroups the same cells into tables; it adds no content.",
+  "views": {
+    "title": "AI Governance RACI Model: lifecycle matrix ",
+    "key_value": [
+      {
+        "_row": 3,
+        "label": "Purpose and Scope of the RACI Matrix",
+        "text": "The AI Governance RACI Matrix is a structured tool for defining and documenting roles and responsibilities across the AI lifecycle in large organizations. It serves as a benchmark for best practices in assigning accountability, responsibility, and oversight to standard roles, supporting compliance and the safe, ethical adoption of AI systems. This matrix is designed for both internally developed and externally procured AI solutions, and applies to predictive, generative, and agentic AI use cases."
+      },
+      {
+        "_row": 4,
+        "label": "Alignment with International Standards",
+        "text": "Our approach is grounded in leading global frameworks and standards, including ISO/IEC 22989:2022 (AI Concepts and Terminology), ISO/IEC 23894:2023 (AI Risk Management), ISO/IEC 5338:2023 (AI Lifecycle), the NIST AI Risk Management Framework, CRISP-DM, the EU AI Act, and IEEE Standards for AI. This ensures the RACI matrix is robust, auditable, and aligned with regulatory and industry expectations for AI governance."
+      },
+      {
+        "_row": 5,
+        "label": "Clarifying Roles and Responsibilities",
+        "text": "The RACI matrix clarifies who is Responsible (R: the single role performing the task), Accountable (A: the single role ultimately answerable for completion and quality), Consulted (C: subject matter experts providing essential input), and Informed (I: roles kept up-to-date after decisions or actions). This structure reduces confusion, prevents gaps or overlaps, and ensures that all critical governance, compliance, and operational tasks are clearly owned throughout the AI lifecycle."
+      },
+      {
+        "_row": 6,
+        "label": "Practical Use for AI Compliance and Risk",
+        "text": "By mapping responsibilities to standard roles, the RACI matrix supports organizations in meeting legal, regulatory, and ethical requirements for AI. It is a practical governance tool for cross-functional teams, enabling clear communication, faster decision-making, and effective risk management. The matrix is suitable for use as a benchmark in audits, compliance reviews, and as a living document to support continuous improvement in AI governance."
+      },
+      {
+        "_row": 7,
+        "label": "Structural rules checked",
+        "text": "R1 Single accountability: exactly one A per activity.\nR2 Single responsibility: exactly one R per activity.\nR3 Atomic cell values: each filled cell holds exactly one of R, A, C, I.\nR4 Independent assurance: the role with A is not in the third line.\nR5 First-line delivery: if a first-line role has R, the role with A is in the first line or in a governance body.\nBecause a cell holds one code, the A and the R of an activity are always different roles. The checks show structure only. They do not show that any assignment is correct."
+      },
+      {
+        "_row": 8,
+        "label": "Sheets",
+        "text": "RACI Lifecycle: the matrix, with live rule checks per row (change a cell and the checks update).\nGovernance Layer: the 27 governance-level responsibilities mapped to the 18 roles.\nRoles: the 18 roles with line, description and counts of A, R, C and I (Table 4 of the manuscript).\nStages: activities per lifecycle stage (Table 3).\nValidation: results of R1 to R5, the source workbook under the same rules, and counts for Section 3.1.\nDecision Log: every inclusion, role change and cell resolution, in the manuscript's decision log format.\nReview Flags: assignments to confirm."
+      }
+    ]
+  },
+  "cells": [
+    {
+      "ref": "A1",
+      "row": 1,
+      "col": "A",
+      "value": "AI Governance RACI Model: lifecycle matrix "
+    },
+    {
+      "ref": "A3",
+      "row": 3,
+      "col": "A",
+      "value": "Purpose and Scope of the RACI Matrix"
+    },
+    {
+      "ref": "B3",
+      "row": 3,
+      "col": "B",
+      "value": "The AI Governance RACI Matrix is a structured tool for defining and documenting roles and responsibilities across the AI lifecycle in large organizations. It serves as a benchmark for best practices in assigning accountability, responsibility, and oversight to standard roles, supporting compliance and the safe, ethical adoption of AI systems. This matrix is designed for both internally developed and externally procured AI solutions, and applies to predictive, generative, and agentic AI use cases."
+    },
+    {
+      "ref": "A4",
+      "row": 4,
+      "col": "A",
+      "value": "Alignment with International Standards"
+    },
+    {
+      "ref": "B4",
+      "row": 4,
+      "col": "B",
+      "value": "Our approach is grounded in leading global frameworks and standards, including ISO/IEC 22989:2022 (AI Concepts and Terminology), ISO/IEC 23894:2023 (AI Risk Management), ISO/IEC 5338:2023 (AI Lifecycle), the NIST AI Risk Management Framework, CRISP-DM, the EU AI Act, and IEEE Standards for AI. This ensures the RACI matrix is robust, auditable, and aligned with regulatory and industry expectations for AI governance."
+    },
+    {
+      "ref": "A5",
+      "row": 5,
+      "col": "A",
+      "value": "Clarifying Roles and Responsibilities"
+    },
+    {
+      "ref": "B5",
+      "row": 5,
+      "col": "B",
+      "value": "The RACI matrix clarifies who is Responsible (R: the single role performing the task), Accountable (A: the single role ultimately answerable for completion and quality), Consulted (C: subject matter experts providing essential input), and Informed (I: roles kept up-to-date after decisions or actions). This structure reduces confusion, prevents gaps or overlaps, and ensures that all critical governance, compliance, and operational tasks are clearly owned throughout the AI lifecycle."
+    },
+    {
+      "ref": "A6",
+      "row": 6,
+      "col": "A",
+      "value": "Practical Use for AI Compliance and Risk"
+    },
+    {
+      "ref": "B6",
+      "row": 6,
+      "col": "B",
+      "value": "By mapping responsibilities to standard roles, the RACI matrix supports organizations in meeting legal, regulatory, and ethical requirements for AI. It is a practical governance tool for cross-functional teams, enabling clear communication, faster decision-making, and effective risk management. The matrix is suitable for use as a benchmark in audits, compliance reviews, and as a living document to support continuous improvement in AI governance."
+    },
+    {
+      "ref": "A7",
+      "row": 7,
+      "col": "A",
+      "value": "Structural rules checked"
+    },
+    {
+      "ref": "B7",
+      "row": 7,
+      "col": "B",
+      "value": "R1 Single accountability: exactly one A per activity.\nR2 Single responsibility: exactly one R per activity.\nR3 Atomic cell values: each filled cell holds exactly one of R, A, C, I.\nR4 Independent assurance: the role with A is not in the third line.\nR5 First-line delivery: if a first-line role has R, the role with A is in the first line or in a governance body.\nBecause a cell holds one code, the A and the R of an activity are always different roles. The checks show structure only. They do not show that any assignment is correct."
+    },
+    {
+      "ref": "A8",
+      "row": 8,
+      "col": "A",
+      "value": "Sheets"
+    },
+    {
+      "ref": "B8",
+      "row": 8,
+      "col": "B",
+      "value": "RACI Lifecycle: the matrix, with live rule checks per row (change a cell and the checks update).\nGovernance Layer: the 27 governance-level responsibilities mapped to the 18 roles.\nRoles: the 18 roles with line, description and counts of A, R, C and I (Table 4 of the manuscript).\nStages: activities per lifecycle stage (Table 3).\nValidation: results of R1 to R5, the source workbook under the same rules, and counts for Section 3.1.\nDecision Log: every inclusion, role change and cell resolution, in the manuscript's decision log format.\nReview Flags: assignments to confirm."
+    }
+  ]
+}

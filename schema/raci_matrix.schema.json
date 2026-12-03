@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/YOUR-GITHUB-USERNAME/ai-governance-raci-model/schema/raci_matrix.schema.json",
+  "title": "AI Governance RACI Model: canonical matrix (shape only)",
+  "description": "Schema version 1.0.0. Checks the shape of data/raci_matrix.json: required fields and value types. It does NOT check rules R1 to R5 (see scripts/validate_raci.py). The values of raci{} are only required to be strings, so R3 (atomic cell values) is not enforced here.",
+  "type": "object",
+  "required": ["schema_version", "title", "source_workbook", "codes", "role_lines", "roles",
+               "lifecycle_role_ids", "governance_role_ids", "stages",
+               "lifecycle_activities", "governance_responsibilities"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "title": {"type": "string"},
+    "source_workbook": {
+      "type": "object",
+      "required": ["file", "sha256"],
+      "properties": {"file": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+    },
+    "codes": {"type": "object", "additionalProperties": {"type": "string"}},
+    "role_lines": {"type": "array", "items": {"type": "string"}},
+    "roles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "line", "description"],
+        "properties": {
+          "id": {"type": "string"}, "name": {"type": "string"},
+          "line": {"type": "string"}, "description": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "lifecycle_role_ids": {"type": "array", "items": {"type": "string"}},
+    "governance_role_ids": {"type": "array", "items": {"type": "string"}},
+    "stages": {
+      "type": "array",
+      "items": {"type": "object", "required": ["id", "name"],
+                "properties": {"id": {"type": "string"}, "name": {"type": "string"}}}
+    },
+    "lifecycle_activities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "stage", "activity", "artifacts_documentation", "filter_predictive_ai_ml",
+                     "filter_generative_ai", "filter_agentic_ai", "explanation", "raci", "notes"],
+        "properties": {
+          "id": {"type": "string"}, "stage": {"type": "string"}, "activity": {"type": "string"},
+          "artifacts_documentation": {"type": ["string", "null"]},
+          "filter_predictive_ai_ml": {"type": ["string", "null"]},
+          "filter_generative_ai": {"type": ["string", "null"]},
+          "filter_agentic_ai": {"type": ["string", "null"]},
+          "explanation": {"type": ["string", "null"]},
+          "raci": {"type": "object", "additionalProperties": {"type": "string"}},
+          "notes": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "governance_responsibilities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "responsibility", "raci", "legacy", "mapping_note"],
+        "properties": {
+          "id": {"type": "string"}, "responsibility": {"type": "string"},
+          "raci": {"type": "object", "additionalProperties": {"type": "string"}},
+          "legacy": {"type": "object",
+                     "required": ["a", "r", "c", "i"],
+                     "additionalProperties": {"type": ["string", "null"]}},
+          "mapping_note": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}

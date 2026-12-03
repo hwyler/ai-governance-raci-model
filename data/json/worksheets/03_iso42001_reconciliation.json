@@ -1,0 +1,1280 @@
+{
+  "source_workbook": "AI_Governance_RACI_Model_v2.xlsx",
+  "source_workbook_sha256": "020a06d735c9ee44a122caeb8c213e8159808668242e3323dc965632bb08071f",
+  "sheet_name": "ISO42001 Reconciliation ",
+  "sheet_state": "visible",
+  "dimensions": "A1:H96",
+  "merged_ranges": [
+    "A1:D1",
+    "B3:D3",
+    "B4:D4",
+    "B5:D5"
+  ],
+  "formula_cell_count": 0,
+  "note": "cells[] is the complete lossless export (formula plus cached value). views{} regroups the same cells into tables; it adds no content.",
+  "views": {
+    "title": "ISO/IEC 42001:2023 Annex A Coverage Reconciliation: AI Governance RACI Lifecycle and Governance Layer",
+    "text_blocks": [
+      {
+        "_row": 3,
+        "label": "Scope and source basis",
+        "text": "This design-level traceability reconciling compares the intent of each Annex A control with control-related activity titles in the supplied RACI Lifecycle and Governance Layer tabs. Lifecycle links retain the source crosswalk’s Primary and Supporting labels; governance responsibilities are listed separately. Each activity is identified by its source ID and title, with a practitioner explanation of the relationship."
+      },
+      {
+        "_row": 4,
+        "label": "Technical description",
+        "text": "Scope: the 38 ISO/IEC 42001:2023 Annex A controls listed in the supplied AI Control Matrix. Activity IDs and titles come from the supplied AI Governance RACI Model v2, RACI Lifecycle tab (158 activities) and Governance Layer tab (27 responsibilities). The source model identifies ISO/IEC 22989:2022, ISO/IEC 23894:2023, ISO/IEC 5338:2023, NIST AI RMF 1.0, CRISP-DM, the EU AI Act and IEEE AI standards as broader design references. The mapping is anchored to the ISO/IEC 42001 control references and the supplied activity descriptions."
+      },
+      {
+        "_row": 5,
+        "label": "Method and coverage",
+        "text": "Each control intent was matched to the most direct related lifecycle activities by function and stage, with relevant organization-wide governance responsibilities added where they support policy, oversight, compliance or assurance. Source Primary and Supporting labels are retained. All 38 Annex A controls listed in the supplied matrix have one or more mapped activities. This demonstrates design-level traceability, not certification or proof of implementation or operating effectiveness."
+      }
+    ],
+    "mapping_table": {
+      "header_row": 7,
+      "columns": [
+        {
+          "cell_column": "A",
+          "key": "ISO/IEC 42001 Control with Reference"
+        },
+        {
+          "cell_column": "B",
+          "key": "RACI Lifecycle"
+        },
+        {
+          "cell_column": "C",
+          "key": "Governance Layer "
+        },
+        {
+          "cell_column": "D",
+          "key": "Alignment comment"
+        },
+        {
+          "cell_column": "H",
+          "key": "col_H"
+        }
+      ],
+      "records": [
+        {
+          "_row": 8,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.2.2 — AI policy",
+          "RACI Lifecycle": "GOV-01 — Define and communicate organizational AI governance authorities and decision rights; GOV-10 — Align cross-functional governance processes (cybersecurity, privacy,  ethics  legal, data) with the AI governance framework; GOV-18 — Enforce organizational policies regarding employee use of public AI tools",
+          "Governance Layer ": null,
+          "Alignment comment": null,
+          "col_H": "This is an organization-wide commitment, carried through clear decision rights, alignment across the functions that shape AI use, and practical rules for employees using public AI tools. The approved policy, its communication and related enforcement decisions form a usable evidence trail."
+        },
+        {
+          "_row": 9,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.2.3 — Alignment with other organizational policies",
+          "RACI Lifecycle": "BIZ-04 — Determine the applicable regulations, including bias, transparency, and human oversight requirements; Supporting: BIZ-05 — Classify the AI system under the EU AI Act risk categories to clarify compliance obligations",
+          "Governance Layer ": "GOV-10 — Align cross-functional governance processes (cybersecurity, privacy, ethics, legal, data) with the AI governance framework; GOV-11 — Monitor and ensure compliance with all applicable AI regulations (federal/state/local)",
+          "Alignment comment": "BIZ-04 and BIZ-05 establish the policy and regulatory context early, while GOV-10 and GOV-11 connect that context to related organizational policies and ongoing compliance. Together, they give teams a traceable route from applicable obligations to project requirements and review.",
+          "col_H": null
+        },
+        {
+          "_row": 10,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.2.4 — Review of the AI policy",
+          "RACI Lifecycle": null,
+          "Governance Layer ": "GOV-16 — Conduct annual reviews of organizational AI governance framework effectiveness; GOV-22 — Conduct biannual independent audits of AI governance processes and controls",
+          "Alignment comment": "A policy remains useful when it is revisited as the organization, its obligations or its technology changes. The scheduled framework review and independent audit provide a recurring way to assess suitability, record decisions and identify updates.",
+          "col_H": null
+        },
+        {
+          "_row": 11,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.3.2 — AI roles and responsibilities",
+          "RACI Lifecycle": " DEP-20 — Verify operational readiness, including infrastructure, personnel, access rights, and monitoring tools for handover",
+          "Governance Layer ": "GOV-01 — Define and communicate organizational AI governance authorities and decision rights; GOV-03 — Document risk ownership for each AI solution including risk management, business continuity, appeals processes, and evidence-based decision protocols; GOV-21 — Appoint a Chief AI Officer with enterprise-wide authority; GOV-19 — Establish cross-functional AI Advisory Board with quarterly oversight meetings",
+          "Alignment comment": "Accountability is established at the organizational level and checked again at operational handover. Governance responsibilities define decision rights, ownership and oversight; DEP-20 checks that the people, access and monitoring needed for the work are ready. Together, these make role allocation practical as well as documented.",
+          "col_H": null
+        },
+        {
+          "_row": 12,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.3.3 — Reporting of concerns",
+          "RACI Lifecycle": " OPS-06 — Collect user feedback for continuous improvement; OPS-20 — Investigate alerts or failures according to the incident response plan; Supporting: OPS-17 — Analyze feedback and monitoring results to identify new risks or issues; OPS-22 — Document alerts or failures and their handling; OPS-25 — Present consolidated reports on performance, risks, incidents, and audits to the governance body for strategic review",
+          "Governance Layer ": "GOV-24 — Develop and maintain incident response playbooks for medium/high-risk AI systems",
+          "Alignment comment": "The activities provide a practical route from raising a concern to investigating it, recording the outcome and escalating significant matters. User feedback and operational alerts supply entry points; the incident playbook helps teams respond consistently across the system lifecycle.",
+          "col_H": null
+        },
+        {
+          "_row": 13,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.4.2 — Resource documentation",
+          "RACI Lifecycle": " BIZ-08 — Plan the resources and budget for the AI project; Supporting: DEP-01 — Develop a detailed deployment plan covering infrastructure setup, rollback procedures, versioning, and integration points; DEP-20 — Verify operational readiness, including infrastructure, personnel, access rights, and monitoring tools for handover",
+          "Governance Layer ": "GOV-07 — Approve annual budget allocations for responsible AI initiatives including ethics advisory services",
+          "Alignment comment": "BIZ-08 identifies project needs, DEP-01 and DEP-20 connect those needs to deployment and handover, and GOV-07 provides an enterprise budget-approval mechanism. This links resource planning to funded capacity and operational readiness.",
+          "col_H": null
+        },
+        {
+          "_row": 14,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.4.3 — Data resources",
+          "RACI Lifecycle": " DAT-02 — Identify internal and external data sources; DES-04 — Specify data sources, quality standards, labeling procedures, retention policies, and access controls for the AI system lifecycle; DAT-03 — Document data lineage and metadata; Supporting: DAT-01 — Define detailed data requirements; DAT-09 — Document the data splits and dataset versions",
+          "Governance Layer ": "GOV-15 — Develop and enforce enterprise data governance standards specifically for AI training data and models",
+          "Alignment comment": "The activities build a data-resource record from source identification through requirements, lineage, metadata and dataset versions. GOV-15 adds organization-wide standards, helping teams understand which data is used, how it is managed and how it relates to the AI system.",
+          "col_H": null
+        },
+        {
+          "_row": 15,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.4.4 — Tooling resources",
+          "RACI Lifecycle": " DEV-02 — Document the rationale for the selected algorithms and modeling techniques; DEV-12 — Document the champion model’s architecture, parameters, and training process; OPS-10 — Maintain operational runbooks, the model registry, and documentation of all changes, incidents, and retraining; Supporting: DEP-12 — Deploy tools to monitor model performance, data drift, system health, and security events with automated alerts; DEP-18 — Implement version control for models, code, and deployment artifacts; DEP-19 — Document the versioning policy",
+          "Governance Layer ": null,
+          "Alignment comment": "Tooling is documented where it is selected,  deployed and operated. The algorithm and model records describe key technical choices; the registry and runbooks preserve operational context; monitoring and version-control activities show which supporting tools and versions are in use.",
+          "col_H": null
+        },
+        {
+          "_row": 16,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.4.5 — System and computing resources",
+          "RACI Lifecycle": " DEP-05 — Document the model serving infrastructure setup; DEP-01 — Develop a detailed deployment plan covering infrastructure setup, rollback procedures, versioning, and integration points; Supporting: DEP-03 — Validate the production environment for model deployment; DEP-20 — Verify operational readiness, including infrastructure, personnel, access rights, and monitoring tools for handover",
+          "Governance Layer ": null,
+          "Alignment comment": "The deployment plan and infrastructure record describe the computing environment, while DEP-03 and DEP-20 check that it is suitable and ready for use. This creates a practical trace from planned resources to a validated, supportable deployment.",
+          "col_H": null
+        },
+        {
+          "_row": 17,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.4.6 — Human resources",
+          "RACI Lifecycle": " DEP-20 — Verify operational readiness, including infrastructure, personnel, access rights, and monitoring tools for handover; Supporting: BIZ-08 — Plan the resources and budget for the AI project; VAL-09 — Prepare user training materials",
+          "Governance Layer ": "GOV-06 — Develop and implement AI risk management training programs for all employees; GOV-08 — Provide implementation toolkits and training for ethical AI development practices",
+          "Alignment comment": "The activities treat competence and staffing as planned resources. Organization-wide training and development toolkits are complemented by user materials and a readiness check before handover, helping confirm that people are prepared for their responsibilities.",
+          "col_H": null
+        },
+        {
+          "_row": 18,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.5.2 — AI system impact assessment process",
+          "RACI Lifecycle": " DES-10 — Assess potential impacts and harms of the AI system on users, groups, society, and the environment; Supporting: BIZ-11 — Present the business case, feasibility study, and initial risk/impact assessments to the governance body for formal approval to proceed; DAT-15 — Conduct a privacy impact assessment if processing personal data; OPS-17 — Analyze feedback and monitoring results to identify new risks or issues",
+          "Governance Layer ": "GOV-12 — Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks; GOV-26 — Conduct mandatory benefit-risk analyses for all AI deployments with documented outcomes",
+          "Alignment comment": "DES-10 provides the central assessment activity, while the privacy assessment and business-case review add important perspectives before approval. OPS-17 brings operational learning back into the assessment process; ethics review and benefit-risk analysis give the work an organization-wide governance route.",
+          "col_H": null
+        },
+        {
+          "_row": 19,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.5.3 — Documentation of AI system impact assessments",
+          "RACI Lifecycle": " VAL-08 — Compile all testing and validation reports into a single evidence package for governance review; RET-07 — Archive relevant models, code, and datasets per organizational and regulatory requirements; Supporting: RET-09 — Verify that data and models are retained or deleted according to legal, regulatory, and internal policies; BIZ-11 — Present the business case, feasibility study, and initial risk/impact assessments to the governance body for formal approval to proceed; DAT-15 — Conduct a privacy impact assessment if processing personal data",
+          "Governance Layer ": "GOV-26 — Conduct mandatory benefit-risk analyses for all AI deployments with documented outcomes; GOV-04 — Maintain auditable records of all AI risk management decisions and rationales",
+          "Alignment comment": "The evidence package brings assessment material together for review, and the governance responsibilities make the reasoning behind benefit-risk and risk decisions auditable. Archiving and retention checks help keep the assessment record available for the required period.",
+          "col_H": null
+        },
+        {
+          "_row": 20,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.5.4 — Assessing AI system impact on individuals or groups of individuals",
+          "RACI Lifecycle": " DES-10 — Assess potential impacts and harms of the AI system on users, groups, society, and the environment; DAT-15 — Conduct a privacy impact assessment if processing personal data; Supporting: DES-12 — Define fairness metrics, protected attributes, and testing procedures to evaluate and mitigate unintended model bias; DEV-09 — Test the model for performance disparities across demographic subgroups; VAL-02 — Audit model outputs for bias and fairness across relevant groups as required by policy and regulation; DAT-18 — Analyze the dataset for potential bias related to protected attributes; DEV-10 — Apply mitigation if fairness metrics are not met",
+          "Governance Layer ": "GOV-12 — Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks; GOV-26 — Conduct mandatory benefit-risk analyses for all AI deployments with documented outcomes",
+          "Alignment comment": "The impact assessment is supported by privacy work and by checks for bias and disparities at the data, development and validation stages. Governance reviews provide a place to consider findings and documented mitigations in light of the people and groups affected.",
+          "col_H": null
+        },
+        {
+          "_row": 21,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.5.5 — Assessing societal impacts of AI systems",
+          "RACI Lifecycle": " DES-10 — Assess potential impacts and harms of the AI system on users, groups, society, and the environment; Supporting: BIZ-03 — Identify all relevant stakeholders of the AI system; BIZ-05 — Classify the AI system under the EU AI Act risk categories to clarify compliance obligations",
+          "Governance Layer ": "GOV-12 — Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks; GOV-20 — Incorporate independent AI ethics experts into governance committees; GOV-26 — Conduct mandatory benefit-risk analyses for all AI deployments with documented outcomes",
+          "Alignment comment": "DES-10 explicitly brings society and the environment into the impact assessment; stakeholder identification and risk classification help place the system in context. Ethics review, independent expertise and benefit-risk analysis provide governance forums for considering broader consequences.",
+          "col_H": null
+        },
+        {
+          "_row": 22,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.6.1.2 — Objectives for responsible development of AI system",
+          "RACI Lifecycle": " BIZ-02 — Establish specific, measurable KPIs and success criteria for the AI project; DES-05 — Define explainability requirements for the AI system; DES-12 — Define fairness metrics, protected attributes, and testing procedures to evaluate and mitigate unintended model bias; Supporting: DES-11 — Design workflows and triggers for human review, oversight, and intervention, especially for high-risk or low-confidence AI outputs; BIZ-09 — Define project boundaries, constraints (budget, timeline), key deliverables, and detailed acceptance criteria",
+          "Governance Layer ": "GOV-08 — Provide implementation toolkits and training for ethical AI development practices; GOV-12 — Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks",
+          "Alignment comment": "Measurable success criteria, explainability and fairness requirements turn responsible-development aims into design and evaluation criteria. Human-oversight workflows and governance review help teams carry those objectives into the work rather than leaving them as high-level statements.",
+          "col_H": null
+        },
+        {
+          "_row": 23,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.6.1.3 — Processes for responsible AI system design and development",
+          "RACI Lifecycle": " DES-14 — Conduct a formal review of the complete AI system design (technical, ethical, security) to ensure all requirements are met before development; DEV-17 — Conduct a formal approval review of the selected champion model, confirming it meets all development-stage criteria; BIZ-11 — Present the business case, feasibility study, and initial risk/impact assessments to the governance body for formal approval to proceed; Supporting: DAT-20 — Conduct a final approval review of the prepared training and testing datasets, confirming quality, compliance, and ethics; VAL-10 — Submit the complete evidence package for governance approval; DEV-15 — Apply cross-validation to ensure model generalizability and prevent overfitting",
+          "Governance Layer ": "GOV-08 — Provide implementation toolkits and training for ethical AI development practices; GOV-12 — Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks; GOV-13 — Mandate AI Review Board (AIRC) assessments for all high-risk AI projects prior to deployment",
+          "Alignment comment": "The activities establish review and approval points from the initial business case through design, data and model development. Toolkits and ethics review support consistent practice, while the review-board responsibility adds a formal assessment route for high-risk projects.",
+          "col_H": null
+        },
+        {
+          "_row": 24,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.6.2.2 — AI system requirements and specification",
+          "RACI Lifecycle": " BIZ-09 — Define project boundaries, constraints (budget, timeline), key deliverables, and detailed acceptance criteria; BIZ-04 — Determine the applicable regulations, including bias, transparency, and human oversight requirements; DAT-01 — Define detailed data requirements; Supporting: DES-05 — Define explainability requirements for the AI system; DES-04 — Specify data sources, quality standards, labeling procedures, retention policies, and access controls for the AI system lifecycle; BIZ-02 — Establish specific, measurable KPIs and success criteria for the AI project; DES-11 — Design workflows and triggers for human review, oversight, and intervention, especially for high-risk or low-confidence AI outputs",
+          "Governance Layer ": null,
+          "Alignment comment": "The project boundaries and applicable obligations establish the starting specification. Data, explainability and oversight requirements then make the specification more concrete and traceable, giving design and delivery teams criteria they can use in later reviews.",
+          "col_H": null
+        },
+        {
+          "_row": 25,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.6.2.3 — Documentation of AI system design and development",
+          "RACI Lifecycle": " DEV-12 — Document the champion model’s architecture, parameters, and training process; EDA-09 — Formally document the final set of features, including definitions, transformations, and rationale for inclusion; DEV-02 — Document the rationale for the selected algorithms and modeling techniques; Supporting: DES-14 — Conduct a formal review of the complete AI system design (technical, ethical, security) to ensure all requirements are met before development; DES-07 — Document methods for explaining model decisions to stakeholders; EDA-05 — Document the feature engineering process; EDA-07 — Document the modeling assumptions; DEV-14 — Document the optimization process; DEV-16 — Document the cross-validation methodology and results; DEV-08 — Document benchmarking results",
+          "Governance Layer ": null,
+          "Alignment comment": "The records cover key design choices, model construction, features and evaluation methods. They are complemented by review and process documentation, so the development history can explain not only what was built but why key choices were made.",
+          "col_H": null
+        },
+        {
+          "_row": 26,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.6.2.4 — AI system verification and validation",
+          "RACI Lifecycle": " DES-13 — Develop a model validation plan covering performance, robustness, and security tests with defined acceptance criteria; VAL-01 — Evaluate the champion model’s performance metrics (accuracy, precision, recall, etc.) using the holdout test dataset; VAL-03 — Validate that model outputs and behavior align with business objectives, constraints, and acceptance criteria; VAL-04 — Test model resilience to data drift, adversarial inputs, and edge cases; Supporting: VAL-02 — Audit model outputs for bias and fairness across relevant groups as required by policy and regulation; DEV-15 — Apply cross-validation to ensure model generalizability and prevent overfitting; DEV-09 — Test the model for performance disparities across demographic subgroups; DEV-16 — Document the cross-validation methodology and results; VAL-05 — Document robustness results and mitigation actions; VAL-08 — Compile all testing and validation reports into a single evidence package for governance review; OPS-01 — Conduct post-deployment validation to confirm model stability and performance in production; RTN-06 — Perform initial validation of the challenger model to confirm improved performance; RTN-07 — Re-run evaluation tests (performance, fairness, robustness) on the challenger model to ensure no new biases or vulnerabilities; DEV-03 — Partition data into training, validation, and test sets to ensure unbiased model evaluation and prevent data leakage",
+          "Governance Layer ": "GOV-13 — Mandate AI Review Board (AIRC) assessments for all high-risk AI projects prior to deployment",
+          "Alignment comment": "The validation plan defines what must be tested and against which criteria; performance, alignment and resilience checks then provide the results. Fairness, cross-validation and post-deployment or retraining checks extend that evidence as the system changes, with review-board assessment supporting high-risk release decisions.",
+          "col_H": null
+        },
+        {
+          "_row": 27,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.6.2.5 — AI system deployment",
+          "RACI Lifecycle": " DEP-01 — Develop a detailed deployment plan covering infrastructure setup, rollback procedures, versioning, and integration points; DEP-09 — Release the model into production following deployment protocols and change management procedures; DEP-20 — Verify operational readiness, including infrastructure, personnel, access rights, and monitoring tools for handover; Supporting: DEP-03 — Validate the production environment for model deployment; DEP-11 — Validate the integration of the deployed model; DEP-13 — Implement security, privacy, and compliance controls for access, encryption, and audit trails; DEP-14 — Verify the security, privacy, and compliance controls for access, encryption, and audit trails; VAL-10 — Submit the complete evidence package for governance approval; RTN-10 — Roll out the updated model incrementally using canary or blue/green deployment to minimize risk; RTN-13 — Conduct a final governance review to approve the challenger model as the new production champion",
+          "Governance Layer ": "GOV-13 — Mandate AI Review Board (AIRC) assessments for all high-risk AI projects prior to deployment",
+          "Alignment comment": "The deployment plan, controlled release and readiness check make deployment a managed stage rather than a technical handoff alone. Environment, integration and security checks add pre-release evidence; the governance review provides an approval route for high-risk systems and material model updates.",
+          "col_H": null
+        },
+        {
+          "_row": 28,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.6.2.6 — AI system operation and monitoring",
+          "RACI Lifecycle": " OPS-02 — Continuously monitor model accuracy, latency, and key metrics in the production environment; OPS-03 — Detect data drift or model degradation that may impact performance; OPS-10 — Maintain operational runbooks, the model registry, and documentation of all changes, incidents, and retraining; OPS-11 — Apply security patches to the AI system and supporting infrastructure; Supporting: DEP-06 — Establish real-time monitoring, logging, and alerting systems for model performance and system health; DEP-12 — Deploy tools to monitor model performance, data drift, system health, and security events with automated alerts; OPS-05 — Trigger alerts when data drift or model degradation is detected; OPS-01 — Conduct post-deployment validation to confirm model stability and performance in production; OPS-12 — Verify the applied security patches; OPS-23 — Periodically review monitoring data and audit results to drive continuous improvement; OPS-04 — Document the detected data drift or model degradation; OPS-13 — Document the security updates; RTN-01 — Formally confirm that a predefined trigger for retraining has been met (e.g., performance drop, data drift)",
+          "Governance Layer ": "GOV-09 — Implement continuous monitoring systems for AI risk indicators with automated alerts",
+          "Alignment comment": "The operating activities describe a continuing cycle of monitoring, detection, response, maintenance and review. Runbooks preserve the operational record, while automated alerts and retraining triggers help teams act when performance or risk indicators change.",
+          "col_H": null
+        },
+        {
+          "_row": 29,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.6.2.7 — AI system technical documentation",
+          "RACI Lifecycle": " DEP-16 — Document the APIs and integration points for model access and use; VAL-06 — Document how model decisions can be explained to users, auditors, and regulators; VAL-11 — Handle external audit, regulator notification, or conformity assessment as needed; DEV-12 — Document the champion model’s architecture, parameters, and training process; Supporting: VAL-08 — Compile all testing and validation reports into a single evidence package for governance review; DEP-05 — Document the model serving infrastructure setup; OPS-10 — Maintain operational runbooks, the model registry, and documentation of all changes, incidents, and retraining; VAL-07 — Communicate how model decisions can be explained to users, auditors, and regulators; DES-07 — Document methods for explaining model decisions to stakeholders",
+          "Governance Layer ": "GOV-02 — Review and approve AI Assessment Framework (AIAF) compliance documentation; GOV-05 — Publish quarterly transparency reports for high-risk AI systems detailing use cases, performance metrics, governance controls and incident reports",
+          "Alignment comment": "The linked records address technical interfaces, model design, explanations and operational changes, with activities for communicating information to users and handling external scrutiny. Governance review and transparency reporting help organize that material for the audiences who need it.",
+          "col_H": null
+        },
+        {
+          "_row": 30,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.6.2.8 — AI system recording of event logs",
+          "RACI Lifecycle": " OPS-14 — Record model decisions and actions for traceability; DEP-06 — Establish real-time monitoring, logging, and alerting systems for model performance and system health; DEP-13 — Implement security, privacy, and compliance controls for access, encryption, and audit trails; Supporting: OPS-15 — Audit recorded model decisions and actions for regulatory compliance; RTN-12 — Record all retraining activities, model changes, and observed improvements for traceability and compliance; OPS-10 — Maintain operational runbooks, the model registry, and documentation of all changes, incidents, and retraining; OPS-22 — Document alerts or failures and their handling",
+          "Governance Layer ": "GOV-25 — Require explainability features and decision audit trails for all high-risk AI systems; GOV-04 — Maintain auditable records of all AI risk management decisions and rationales",
+          "Alignment comment": "The activities cover logging in operation, traceability of decisions and actions, and records of changes and incidents. Audit and governance responsibilities help ensure logs serve a purpose: reconstructing what happened and supporting review of high-risk decisions.",
+          "col_H": null
+        },
+        {
+          "_row": 31,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.7.2 — Data for development and enhancement of AI system",
+          "RACI Lifecycle": " DES-04 — Specify data sources, quality standards, labeling procedures, retention policies, and access controls for the AI system lifecycle; DAT-20 — Conduct a final approval review of the prepared training and testing datasets, confirming quality, compliance, and ethics; DAT-07 — Assess training and testing data for completeness, accuracy, consistency, and relevance; Supporting: DAT-01 — Define detailed data requirements; DAT-17 — Enforce access controls on personal data; DAT-14 — Verify compliance with data privacy (GDPR, CCPA) and security requirements; DAT-10 — Preprocess the data for modeling, removing duplicates and errors and standardizing formats",
+          "Governance Layer ": "GOV-15 — Develop and enforce enterprise data governance standards specifically for AI training data and models",
+          "Alignment comment": "The data-management requirements are set in design, checked through quality assessment and preparation, and reviewed before dataset approval. Privacy, security and enterprise data-governance responsibilities add safeguards for how development data is managed.",
+          "col_H": null
+        },
+        {
+          "_row": 32,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.7.3 — Acquisition of data",
+          "RACI Lifecycle": " DAT-02 — Identify internal and external data sources; DAT-04 — Confirm that all legal, IP, copyright, regulatory, and ethical consents and authorizations, and the legal basis for processing, are in place before data collection; DAT-19 — Verify that the dataset is representative of the target population; Supporting: DAT-01 — Define detailed data requirements; DAT-14 — Verify compliance with data privacy (GDPR, CCPA) and security requirements; RTN-03 — Validate the new data samples",
+          "Governance Layer ": null,
+          "Alignment comment": "The activities identify where data comes from, confirm that it may be used, and check its relevance to the intended population. The same checks can be applied to new samples introduced during retraining, keeping acquisition decisions traceable.",
+          "col_H": null
+        },
+        {
+          "_row": 33,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.7.4 — Quality of data for AI systems",
+          "RACI Lifecycle": " DAT-07 — Assess training and testing data for completeness, accuracy, consistency, and relevance; DAT-11 — Detect missing data and outliers using statistical or domain-specific methods; DAT-12 — Address missing data and outliers; Supporting: DAT-20 — Conduct a final approval review of the prepared training and testing datasets, confirming quality, compliance, and ethics; DAT-19 — Verify that the dataset is representative of the target population; DES-04 — Specify data sources, quality standards, labeling procedures, retention policies, and access controls for the AI system lifecycle; RTN-03 — Validate the new data samples; DAT-10 — Preprocess the data for modeling, removing duplicates and errors and standardizing formats; RTN-04 — Document the data quality of the new data samples",
+          "Governance Layer ": null,
+          "Alignment comment": "Data quality is specified and then assessed through profiling, checks for missing values and outliers, and documented treatment. Dataset approval, representativeness and retraining-data checks extend the quality record beyond the initial development set.",
+          "col_H": null
+        },
+        {
+          "_row": 34,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.7.5 — Data provenance",
+          "RACI Lifecycle": " DAT-03 — Document data lineage and metadata; Supporting: DAT-09 — Document the data splits and dataset versions; DEP-18 — Implement version control for models, code, and deployment artifacts; OPS-10 — Maintain operational runbooks, the model registry, and documentation of all changes, incidents, and retraining",
+          "Governance Layer ": null,
+          "Alignment comment": "DAT-03 provides the direct lineage and metadata record; dataset versioning and the model registry connect that record to the system versions that use the data. This supports a traceable account of data across preparation, release and operation.",
+          "col_H": null
+        },
+        {
+          "_row": 35,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.7.6 — Data preparation",
+          "RACI Lifecycle": " DAT-10 — Preprocess the data for modeling, removing duplicates and errors and standardizing formats; DAT-13 — Document imputation strategies; EDA-05 — Document the feature engineering process; Supporting: DAT-12 — Address missing data and outliers; DAT-09 — Document the data splits and dataset versions; EDA-08 — Analyze engineered features to ensure they do not introduce or amplify bias or act as proxies for protected attributes; DAT-16 — Apply anonymization, pseudonymization, or other privacy-enhancing techniques to personal data; EDA-09 — Formally document the final set of features, including definitions, transformations, and rationale for inclusion",
+          "Governance Layer ": null,
+          "Alignment comment": "Preparation methods are visible in the preprocessing, imputation and feature-engineering records. Checks for bias, privacy and dataset versions help practitioners explain what was transformed, why it was transformed and which resulting data version was used.",
+          "col_H": null
+        },
+        {
+          "_row": 36,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.8.2 — System documentation and information for users",
+          "RACI Lifecycle": " VAL-07 — Communicate how model decisions can be explained to users, auditors, and regulators; VAL-09 — Prepare user training materials; VAL-06 — Document how model decisions can be explained to users, auditors, and regulators; Supporting: DES-07 — Document methods for explaining model decisions to stakeholders; DEP-16 — Document the APIs and integration points for model access and use; DES-05 — Define explainability requirements for the AI system",
+          "Governance Layer ": "GOV-25 — Require explainability features and decision audit trails for all high-risk AI systems; GOV-05 — Publish quarterly transparency reports for high-risk AI systems detailing use cases, performance metrics, governance controls and incident reports",
+          "Alignment comment": "The activities distinguish between information prepared for users, technical interface documentation and explanations of model decisions. Governance requirements for explainability and transparency help ensure that useful information is prepared and communicated to relevant audiences.",
+          "col_H": null
+        },
+        {
+          "_row": 37,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.8.3 — External reporting",
+          "RACI Lifecycle": " OPS-06 — Collect user feedback for continuous improvement; Supporting: OPS-17 — Analyze feedback and monitoring results to identify new risks or issues; OPS-20 — Investigate alerts or failures according to the incident response plan; OPS-07 — Document edge cases and unexpected model behaviors for continuous improvement",
+          "Governance Layer ": "GOV-24 — Develop and maintain incident response playbooks for medium/high-risk AI systems; GOV-05 — Publish quarterly transparency reports for high-risk AI systems detailing use cases, performance metrics, governance controls and incident reports",
+          "Alignment comment": "Feedback and incident activities give interested parties a route to raise adverse impacts and give the organization a way to examine and record what is reported. Incident playbooks and transparency reporting support a consistent response and governance visibility.",
+          "col_H": null
+        },
+        {
+          "_row": 38,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.8.4 — Communication of incidents",
+          "RACI Lifecycle": " OPS-20 — Investigate alerts or failures according to the incident response plan; OPS-21 — Resolve alerts or failures according to the incident response plan; Supporting: OPS-22 — Document alerts or failures and their handling; OPS-25 — Present consolidated reports on performance, risks, incidents, and audits to the governance body for strategic review; VAL-11 — Handle external audit, regulator notification, or conformity assessment as needed",
+          "Governance Layer ": "GOV-24 — Develop and maintain incident response playbooks for medium/high-risk AI systems; GOV-05 — Publish quarterly transparency reports for high-risk AI systems detailing use cases, performance metrics, governance controls and incident reports",
+          "Alignment comment": "The incident plan and operational response activities support investigation, resolution and recordkeeping, while regulator-facing work addresses external communication where needed. Consolidated governance reporting and playbooks help teams coordinate what is communicated and when.",
+          "col_H": null
+        },
+        {
+          "_row": 39,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.8.5 — Information for interested parties",
+          "RACI Lifecycle": " BIZ-04 — Determine the applicable regulations, including bias, transparency, and human oversight requirements; VAL-11 — Handle external audit, regulator notification, or conformity assessment as needed; BIZ-03 — Identify all relevant stakeholders of the AI system; Supporting: OPS-25 — Present consolidated reports on performance, risks, incidents, and audits to the governance body for strategic review; VAL-07 — Communicate how model decisions can be explained to users, auditors, and regulators; RET-02 — Inform stakeholders about the decommissioning process, timelines, and impacts",
+          "Governance Layer ": "GOV-05 — Publish quarterly transparency reports for high-risk AI systems detailing use cases, performance metrics, governance controls and incident reports; GOV-11 — Monitor and ensure compliance with all applicable AI regulations (federal/state/local); GOV-02 — Review and approve AI Assessment Framework (AIAF) compliance documentation",
+          "Alignment comment": "Stakeholder identification and regulatory review help determine who needs information and what obligations apply. Explanations, regulator-facing work, governance reports and retirement notices provide ways to meet those needs at different points in the system lifecycle.",
+          "col_H": null
+        },
+        {
+          "_row": 40,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.9.2 — Processes for responsible use of AI systems",
+          "RACI Lifecycle": " DES-11 — Design workflows and triggers for human review, oversight, and intervention, especially for high-risk or low-confidence AI outputs; OPS-10 — Maintain operational runbooks, the model registry, and documentation of all changes, incidents, and retraining; VAL-09 — Prepare user training materials; Supporting: OPS-08 — Conduct scheduled audits of model performance, compliance, and ethical standards; DEP-13 — Implement security, privacy, and compliance controls for access, encryption, and audit trails",
+          "Governance Layer ": "GOV-18 — Enforce organizational policies regarding employee use of public AI tools; GOV-23 — Implement human oversight protocols for all AI systems affecting material decisions; GOV-12 — Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks",
+          "Alignment comment": "Responsible use is translated into oversight workflows, operational instructions and user preparation, then checked through scheduled audits and access safeguards. Governance responsibilities establish expectations for human oversight, ethical review and employee use of public AI tools.",
+          "col_H": null
+        },
+        {
+          "_row": 41,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.9.3 — Objectives for responsible use of AI system",
+          "RACI Lifecycle": " BIZ-02 — Establish specific, measurable KPIs and success criteria for the AI project; BIZ-09 — Define project boundaries, constraints (budget, timeline), key deliverables, and detailed acceptance criteria; Supporting: DES-11 — Design workflows and triggers for human review, oversight, and intervention, especially for high-risk or low-confidence AI outputs; DES-12 — Define fairness metrics, protected attributes, and testing procedures to evaluate and mitigate unintended model bias; OPS-08 — Conduct scheduled audits of model performance, compliance, and ethical standards",
+          "Governance Layer ": "GOV-12 — Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks; GOV-23 — Implement human oversight protocols for all AI systems affecting material decisions",
+          "Alignment comment": "The measurable project objectives and acceptance criteria define what responsible use should look like in context. Fairness measures, oversight workflows and scheduled audits give teams practical ways to check whether those objectives continue to guide use.",
+          "col_H": null
+        },
+        {
+          "_row": 42,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.9.4 — Intended use of the AI system",
+          "RACI Lifecycle": " BIZ-09 — Define project boundaries, constraints (budget, timeline), key deliverables, and detailed acceptance criteria; OPS-08 — Conduct scheduled audits of model performance, compliance, and ethical standards; VAL-03 — Validate that model outputs and behavior align with business objectives, constraints, and acceptance criteria; Supporting: OPS-02 — Continuously monitor model accuracy, latency, and key metrics in the production environment; DEP-13 — Implement security, privacy, and compliance controls for access, encryption, and audit trails; OPS-15 — Audit recorded model decisions and actions for regulatory compliance; DES-11 — Design workflows and triggers for human review, oversight, and intervention, especially for high-risk or low-confidence AI outputs; OPS-09 — Document audit findings and actions",
+          "Governance Layer ": "GOV-23 — Implement human oversight protocols for all AI systems affecting material decisions; GOV-18 — Enforce organizational policies regarding employee use of public AI tools",
+          "Alignment comment": "The intended boundaries are set in the project definition and checked against actual behavior during validation and operation. Monitoring, audit records, human oversight and usage policies help teams spot and address divergence from the documented purpose.",
+          "col_H": null
+        },
+        {
+          "_row": 43,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.10.2 — Allocating responsibilities",
+          "RACI Lifecycle": " BIZ-03 — Identify all relevant stakeholders of the AI system; DEP-17 — Verify that vendor documentation is complete",
+          "Governance Layer ": "GOV-17 — Perform vendor due diligence for third-party AI solutions including compliance verification; GOV-01 — Define and communicate organizational AI governance authorities and decision rights; GOV-03 — Document risk ownership for each AI solution including risk management, business continuity, appeals processes, and evidence-based decision protocols",
+          "Alignment comment": "Stakeholder identification establishes who is involved, while vendor documentation and due diligence help clarify the supplier’s contribution. Governance decision rights and system-level risk ownership make responsibilities visible across organizational and third-party boundaries.",
+          "col_H": null
+        },
+        {
+          "_row": 44,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.10.3 — Suppliers",
+          "RACI Lifecycle": " DEP-17 — Verify that vendor documentation is complete; DAT-04 — Confirm that all legal, IP, copyright, regulatory, and ethical consents and authorizations, and the legal basis for processing, are in place before data collection; Supporting: DAT-02 — Identify internal and external data sources",
+          "Governance Layer ": "GOV-17 — Perform vendor due diligence for third-party AI solutions including compliance verification",
+          "Alignment comment": "Supplier due diligence and documentation checks address the provider relationship, while data-source and rights checks help ensure external materials can be used appropriately. Together, these activities support a documented review of supplier services and inputs before they enter the AI system.",
+          "col_H": null
+        },
+        {
+          "_row": 45,
+          "ISO/IEC 42001 Control with Reference": "ISO/IEC 42001:2023 Annex A.10.4 — Customers",
+          "RACI Lifecycle": " BIZ-03 — Identify all relevant stakeholders of the AI system; OPS-06 — Collect user feedback for continuous improvement; BIZ-09 — Define project boundaries, constraints (budget, timeline), key deliverables, and detailed acceptance criteria; Supporting: VAL-03 — Validate that model outputs and behavior align with business objectives, constraints, and acceptance criteria; VAL-07 — Communicate how model decisions can be explained to users, auditors, and regulators; VAL-09 — Prepare user training materials",
+          "Governance Layer ": null,
+          "Alignment comment": "Customer and user expectations enter through stakeholder identification, project requirements and feedback. Validation checks whether the system behaves as expected, while explanations and training help customers understand how to use it and what to expect.",
+          "col_H": null
+        }
+      ]
+    }
+  },
+  "cells": [
+    {
+      "ref": "A1",
+      "row": 1,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A Coverage Reconciliation: AI Governance RACI Lifecycle and Governance Layer"
+    },
+    {
+      "ref": "A3",
+      "row": 3,
+      "col": "A",
+      "value": "Scope and source basis"
+    },
+    {
+      "ref": "B3",
+      "row": 3,
+      "col": "B",
+      "value": "This design-level traceability reconciling compares the intent of each Annex A control with control-related activity titles in the supplied RACI Lifecycle and Governance Layer tabs. Lifecycle links retain the source crosswalk’s Primary and Supporting labels; governance responsibilities are listed separately. Each activity is identified by its source ID and title, with a practitioner explanation of the relationship."
+    },
+    {
+      "ref": "A4",
+      "row": 4,
+      "col": "A",
+      "value": "Technical description"
+    },
+    {
+      "ref": "B4",
+      "row": 4,
+      "col": "B",
+      "value": "Scope: the 38 ISO/IEC 42001:2023 Annex A controls listed in the supplied AI Control Matrix. Activity IDs and titles come from the supplied AI Governance RACI Model v2, RACI Lifecycle tab (158 activities) and Governance Layer tab (27 responsibilities). The source model identifies ISO/IEC 22989:2022, ISO/IEC 23894:2023, ISO/IEC 5338:2023, NIST AI RMF 1.0, CRISP-DM, the EU AI Act and IEEE AI standards as broader design references. The mapping is anchored to the ISO/IEC 42001 control references and the supplied activity descriptions."
+    },
+    {
+      "ref": "A5",
+      "row": 5,
+      "col": "A",
+      "value": "Method and coverage"
+    },
+    {
+      "ref": "B5",
+      "row": 5,
+      "col": "B",
+      "value": "Each control intent was matched to the most direct related lifecycle activities by function and stage, with relevant organization-wide governance responsibilities added where they support policy, oversight, compliance or assurance. Source Primary and Supporting labels are retained. All 38 Annex A controls listed in the supplied matrix have one or more mapped activities. This demonstrates design-level traceability, not certification or proof of implementation or operating effectiveness."
+    },
+    {
+      "ref": "A7",
+      "row": 7,
+      "col": "A",
+      "value": "ISO/IEC 42001 Control with Reference"
+    },
+    {
+      "ref": "B7",
+      "row": 7,
+      "col": "B",
+      "value": "RACI Lifecycle"
+    },
+    {
+      "ref": "C7",
+      "row": 7,
+      "col": "C",
+      "value": "Governance Layer "
+    },
+    {
+      "ref": "D7",
+      "row": 7,
+      "col": "D",
+      "value": "Alignment comment"
+    },
+    {
+      "ref": "A8",
+      "row": 8,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.2.2 — AI policy"
+    },
+    {
+      "ref": "B8",
+      "row": 8,
+      "col": "B",
+      "value": "GOV-01 — Define and communicate organizational AI governance authorities and decision rights; GOV-10 — Align cross-functional governance processes (cybersecurity, privacy,  ethics  legal, data) with the AI governance framework; GOV-18 — Enforce organizational policies regarding employee use of public AI tools"
+    },
+    {
+      "ref": "H8",
+      "row": 8,
+      "col": "H",
+      "value": "This is an organization-wide commitment, carried through clear decision rights, alignment across the functions that shape AI use, and practical rules for employees using public AI tools. The approved policy, its communication and related enforcement decisions form a usable evidence trail."
+    },
+    {
+      "ref": "A9",
+      "row": 9,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.2.3 — Alignment with other organizational policies"
+    },
+    {
+      "ref": "B9",
+      "row": 9,
+      "col": "B",
+      "value": "BIZ-04 — Determine the applicable regulations, including bias, transparency, and human oversight requirements; Supporting: BIZ-05 — Classify the AI system under the EU AI Act risk categories to clarify compliance obligations"
+    },
+    {
+      "ref": "C9",
+      "row": 9,
+      "col": "C",
+      "value": "GOV-10 — Align cross-functional governance processes (cybersecurity, privacy, ethics, legal, data) with the AI governance framework; GOV-11 — Monitor and ensure compliance with all applicable AI regulations (federal/state/local)"
+    },
+    {
+      "ref": "D9",
+      "row": 9,
+      "col": "D",
+      "value": "BIZ-04 and BIZ-05 establish the policy and regulatory context early, while GOV-10 and GOV-11 connect that context to related organizational policies and ongoing compliance. Together, they give teams a traceable route from applicable obligations to project requirements and review."
+    },
+    {
+      "ref": "A10",
+      "row": 10,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.2.4 — Review of the AI policy"
+    },
+    {
+      "ref": "C10",
+      "row": 10,
+      "col": "C",
+      "value": "GOV-16 — Conduct annual reviews of organizational AI governance framework effectiveness; GOV-22 — Conduct biannual independent audits of AI governance processes and controls"
+    },
+    {
+      "ref": "D10",
+      "row": 10,
+      "col": "D",
+      "value": "A policy remains useful when it is revisited as the organization, its obligations or its technology changes. The scheduled framework review and independent audit provide a recurring way to assess suitability, record decisions and identify updates."
+    },
+    {
+      "ref": "A11",
+      "row": 11,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.3.2 — AI roles and responsibilities"
+    },
+    {
+      "ref": "B11",
+      "row": 11,
+      "col": "B",
+      "value": " DEP-20 — Verify operational readiness, including infrastructure, personnel, access rights, and monitoring tools for handover"
+    },
+    {
+      "ref": "C11",
+      "row": 11,
+      "col": "C",
+      "value": "GOV-01 — Define and communicate organizational AI governance authorities and decision rights; GOV-03 — Document risk ownership for each AI solution including risk management, business continuity, appeals processes, and evidence-based decision protocols; GOV-21 — Appoint a Chief AI Officer with enterprise-wide authority; GOV-19 — Establish cross-functional AI Advisory Board with quarterly oversight meetings"
+    },
+    {
+      "ref": "D11",
+      "row": 11,
+      "col": "D",
+      "value": "Accountability is established at the organizational level and checked again at operational handover. Governance responsibilities define decision rights, ownership and oversight; DEP-20 checks that the people, access and monitoring needed for the work are ready. Together, these make role allocation practical as well as documented."
+    },
+    {
+      "ref": "A12",
+      "row": 12,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.3.3 — Reporting of concerns"
+    },
+    {
+      "ref": "B12",
+      "row": 12,
+      "col": "B",
+      "value": " OPS-06 — Collect user feedback for continuous improvement; OPS-20 — Investigate alerts or failures according to the incident response plan; Supporting: OPS-17 — Analyze feedback and monitoring results to identify new risks or issues; OPS-22 — Document alerts or failures and their handling; OPS-25 — Present consolidated reports on performance, risks, incidents, and audits to the governance body for strategic review"
+    },
+    {
+      "ref": "C12",
+      "row": 12,
+      "col": "C",
+      "value": "GOV-24 — Develop and maintain incident response playbooks for medium/high-risk AI systems"
+    },
+    {
+      "ref": "D12",
+      "row": 12,
+      "col": "D",
+      "value": "The activities provide a practical route from raising a concern to investigating it, recording the outcome and escalating significant matters. User feedback and operational alerts supply entry points; the incident playbook helps teams respond consistently across the system lifecycle."
+    },
+    {
+      "ref": "A13",
+      "row": 13,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.4.2 — Resource documentation"
+    },
+    {
+      "ref": "B13",
+      "row": 13,
+      "col": "B",
+      "value": " BIZ-08 — Plan the resources and budget for the AI project; Supporting: DEP-01 — Develop a detailed deployment plan covering infrastructure setup, rollback procedures, versioning, and integration points; DEP-20 — Verify operational readiness, including infrastructure, personnel, access rights, and monitoring tools for handover"
+    },
+    {
+      "ref": "C13",
+      "row": 13,
+      "col": "C",
+      "value": "GOV-07 — Approve annual budget allocations for responsible AI initiatives including ethics advisory services"
+    },
+    {
+      "ref": "D13",
+      "row": 13,
+      "col": "D",
+      "value": "BIZ-08 identifies project needs, DEP-01 and DEP-20 connect those needs to deployment and handover, and GOV-07 provides an enterprise budget-approval mechanism. This links resource planning to funded capacity and operational readiness."
+    },
+    {
+      "ref": "A14",
+      "row": 14,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.4.3 — Data resources"
+    },
+    {
+      "ref": "B14",
+      "row": 14,
+      "col": "B",
+      "value": " DAT-02 — Identify internal and external data sources; DES-04 — Specify data sources, quality standards, labeling procedures, retention policies, and access controls for the AI system lifecycle; DAT-03 — Document data lineage and metadata; Supporting: DAT-01 — Define detailed data requirements; DAT-09 — Document the data splits and dataset versions"
+    },
+    {
+      "ref": "C14",
+      "row": 14,
+      "col": "C",
+      "value": "GOV-15 — Develop and enforce enterprise data governance standards specifically for AI training data and models"
+    },
+    {
+      "ref": "D14",
+      "row": 14,
+      "col": "D",
+      "value": "The activities build a data-resource record from source identification through requirements, lineage, metadata and dataset versions. GOV-15 adds organization-wide standards, helping teams understand which data is used, how it is managed and how it relates to the AI system."
+    },
+    {
+      "ref": "A15",
+      "row": 15,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.4.4 — Tooling resources"
+    },
+    {
+      "ref": "B15",
+      "row": 15,
+      "col": "B",
+      "value": " DEV-02 — Document the rationale for the selected algorithms and modeling techniques; DEV-12 — Document the champion model’s architecture, parameters, and training process; OPS-10 — Maintain operational runbooks, the model registry, and documentation of all changes, incidents, and retraining; Supporting: DEP-12 — Deploy tools to monitor model performance, data drift, system health, and security events with automated alerts; DEP-18 — Implement version control for models, code, and deployment artifacts; DEP-19 — Document the versioning policy"
+    },
+    {
+      "ref": "D15",
+      "row": 15,
+      "col": "D",
+      "value": "Tooling is documented where it is selected,  deployed and operated. The algorithm and model records describe key technical choices; the registry and runbooks preserve operational context; monitoring and version-control activities show which supporting tools and versions are in use."
+    },
+    {
+      "ref": "A16",
+      "row": 16,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.4.5 — System and computing resources"
+    },
+    {
+      "ref": "B16",
+      "row": 16,
+      "col": "B",
+      "value": " DEP-05 — Document the model serving infrastructure setup; DEP-01 — Develop a detailed deployment plan covering infrastructure setup, rollback procedures, versioning, and integration points; Supporting: DEP-03 — Validate the production environment for model deployment; DEP-20 — Verify operational readiness, including infrastructure, personnel, access rights, and monitoring tools for handover"
+    },
+    {
+      "ref": "D16",
+      "row": 16,
+      "col": "D",
+      "value": "The deployment plan and infrastructure record describe the computing environment, while DEP-03 and DEP-20 check that it is suitable and ready for use. This creates a practical trace from planned resources to a validated, supportable deployment."
+    },
+    {
+      "ref": "A17",
+      "row": 17,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.4.6 — Human resources"
+    },
+    {
+      "ref": "B17",
+      "row": 17,
+      "col": "B",
+      "value": " DEP-20 — Verify operational readiness, including infrastructure, personnel, access rights, and monitoring tools for handover; Supporting: BIZ-08 — Plan the resources and budget for the AI project; VAL-09 — Prepare user training materials"
+    },
+    {
+      "ref": "C17",
+      "row": 17,
+      "col": "C",
+      "value": "GOV-06 — Develop and implement AI risk management training programs for all employees; GOV-08 — Provide implementation toolkits and training for ethical AI development practices"
+    },
+    {
+      "ref": "D17",
+      "row": 17,
+      "col": "D",
+      "value": "The activities treat competence and staffing as planned resources. Organization-wide training and development toolkits are complemented by user materials and a readiness check before handover, helping confirm that people are prepared for their responsibilities."
+    },
+    {
+      "ref": "A18",
+      "row": 18,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.5.2 — AI system impact assessment process"
+    },
+    {
+      "ref": "B18",
+      "row": 18,
+      "col": "B",
+      "value": " DES-10 — Assess potential impacts and harms of the AI system on users, groups, society, and the environment; Supporting: BIZ-11 — Present the business case, feasibility study, and initial risk/impact assessments to the governance body for formal approval to proceed; DAT-15 — Conduct a privacy impact assessment if processing personal data; OPS-17 — Analyze feedback and monitoring results to identify new risks or issues"
+    },
+    {
+      "ref": "C18",
+      "row": 18,
+      "col": "C",
+      "value": "GOV-12 — Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks; GOV-26 — Conduct mandatory benefit-risk analyses for all AI deployments with documented outcomes"
+    },
+    {
+      "ref": "D18",
+      "row": 18,
+      "col": "D",
+      "value": "DES-10 provides the central assessment activity, while the privacy assessment and business-case review add important perspectives before approval. OPS-17 brings operational learning back into the assessment process; ethics review and benefit-risk analysis give the work an organization-wide governance route."
+    },
+    {
+      "ref": "A19",
+      "row": 19,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.5.3 — Documentation of AI system impact assessments"
+    },
+    {
+      "ref": "B19",
+      "row": 19,
+      "col": "B",
+      "value": " VAL-08 — Compile all testing and validation reports into a single evidence package for governance review; RET-07 — Archive relevant models, code, and datasets per organizational and regulatory requirements; Supporting: RET-09 — Verify that data and models are retained or deleted according to legal, regulatory, and internal policies; BIZ-11 — Present the business case, feasibility study, and initial risk/impact assessments to the governance body for formal approval to proceed; DAT-15 — Conduct a privacy impact assessment if processing personal data"
+    },
+    {
+      "ref": "C19",
+      "row": 19,
+      "col": "C",
+      "value": "GOV-26 — Conduct mandatory benefit-risk analyses for all AI deployments with documented outcomes; GOV-04 — Maintain auditable records of all AI risk management decisions and rationales"
+    },
+    {
+      "ref": "D19",
+      "row": 19,
+      "col": "D",
+      "value": "The evidence package brings assessment material together for review, and the governance responsibilities make the reasoning behind benefit-risk and risk decisions auditable. Archiving and retention checks help keep the assessment record available for the required period."
+    },
+    {
+      "ref": "A20",
+      "row": 20,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.5.4 — Assessing AI system impact on individuals or groups of individuals"
+    },
+    {
+      "ref": "B20",
+      "row": 20,
+      "col": "B",
+      "value": " DES-10 — Assess potential impacts and harms of the AI system on users, groups, society, and the environment; DAT-15 — Conduct a privacy impact assessment if processing personal data; Supporting: DES-12 — Define fairness metrics, protected attributes, and testing procedures to evaluate and mitigate unintended model bias; DEV-09 — Test the model for performance disparities across demographic subgroups; VAL-02 — Audit model outputs for bias and fairness across relevant groups as required by policy and regulation; DAT-18 — Analyze the dataset for potential bias related to protected attributes; DEV-10 — Apply mitigation if fairness metrics are not met"
+    },
+    {
+      "ref": "C20",
+      "row": 20,
+      "col": "C",
+      "value": "GOV-12 — Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks; GOV-26 — Conduct mandatory benefit-risk analyses for all AI deployments with documented outcomes"
+    },
+    {
+      "ref": "D20",
+      "row": 20,
+      "col": "D",
+      "value": "The impact assessment is supported by privacy work and by checks for bias and disparities at the data, development and validation stages. Governance reviews provide a place to consider findings and documented mitigations in light of the people and groups affected."
+    },
+    {
+      "ref": "A21",
+      "row": 21,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.5.5 — Assessing societal impacts of AI systems"
+    },
+    {
+      "ref": "B21",
+      "row": 21,
+      "col": "B",
+      "value": " DES-10 — Assess potential impacts and harms of the AI system on users, groups, society, and the environment; Supporting: BIZ-03 — Identify all relevant stakeholders of the AI system; BIZ-05 — Classify the AI system under the EU AI Act risk categories to clarify compliance obligations"
+    },
+    {
+      "ref": "C21",
+      "row": 21,
+      "col": "C",
+      "value": "GOV-12 — Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks; GOV-20 — Incorporate independent AI ethics experts into governance committees; GOV-26 — Conduct mandatory benefit-risk analyses for all AI deployments with documented outcomes"
+    },
+    {
+      "ref": "D21",
+      "row": 21,
+      "col": "D",
+      "value": "DES-10 explicitly brings society and the environment into the impact assessment; stakeholder identification and risk classification help place the system in context. Ethics review, independent expertise and benefit-risk analysis provide governance forums for considering broader consequences."
+    },
+    {
+      "ref": "A22",
+      "row": 22,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.6.1.2 — Objectives for responsible development of AI system"
+    },
+    {
+      "ref": "B22",
+      "row": 22,
+      "col": "B",
+      "value": " BIZ-02 — Establish specific, measurable KPIs and success criteria for the AI project; DES-05 — Define explainability requirements for the AI system; DES-12 — Define fairness metrics, protected attributes, and testing procedures to evaluate and mitigate unintended model bias; Supporting: DES-11 — Design workflows and triggers for human review, oversight, and intervention, especially for high-risk or low-confidence AI outputs; BIZ-09 — Define project boundaries, constraints (budget, timeline), key deliverables, and detailed acceptance criteria"
+    },
+    {
+      "ref": "C22",
+      "row": 22,
+      "col": "C",
+      "value": "GOV-08 — Provide implementation toolkits and training for ethical AI development practices; GOV-12 — Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks"
+    },
+    {
+      "ref": "D22",
+      "row": 22,
+      "col": "D",
+      "value": "Measurable success criteria, explainability and fairness requirements turn responsible-development aims into design and evaluation criteria. Human-oversight workflows and governance review help teams carry those objectives into the work rather than leaving them as high-level statements."
+    },
+    {
+      "ref": "A23",
+      "row": 23,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.6.1.3 — Processes for responsible AI system design and development"
+    },
+    {
+      "ref": "B23",
+      "row": 23,
+      "col": "B",
+      "value": " DES-14 — Conduct a formal review of the complete AI system design (technical, ethical, security) to ensure all requirements are met before development; DEV-17 — Conduct a formal approval review of the selected champion model, confirming it meets all development-stage criteria; BIZ-11 — Present the business case, feasibility study, and initial risk/impact assessments to the governance body for formal approval to proceed; Supporting: DAT-20 — Conduct a final approval review of the prepared training and testing datasets, confirming quality, compliance, and ethics; VAL-10 — Submit the complete evidence package for governance approval; DEV-15 — Apply cross-validation to ensure model generalizability and prevent overfitting"
+    },
+    {
+      "ref": "C23",
+      "row": 23,
+      "col": "C",
+      "value": "GOV-08 — Provide implementation toolkits and training for ethical AI development practices; GOV-12 — Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks; GOV-13 — Mandate AI Review Board (AIRC) assessments for all high-risk AI projects prior to deployment"
+    },
+    {
+      "ref": "D23",
+      "row": 23,
+      "col": "D",
+      "value": "The activities establish review and approval points from the initial business case through design, data and model development. Toolkits and ethics review support consistent practice, while the review-board responsibility adds a formal assessment route for high-risk projects."
+    },
+    {
+      "ref": "A24",
+      "row": 24,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.6.2.2 — AI system requirements and specification"
+    },
+    {
+      "ref": "B24",
+      "row": 24,
+      "col": "B",
+      "value": " BIZ-09 — Define project boundaries, constraints (budget, timeline), key deliverables, and detailed acceptance criteria; BIZ-04 — Determine the applicable regulations, including bias, transparency, and human oversight requirements; DAT-01 — Define detailed data requirements; Supporting: DES-05 — Define explainability requirements for the AI system; DES-04 — Specify data sources, quality standards, labeling procedures, retention policies, and access controls for the AI system lifecycle; BIZ-02 — Establish specific, measurable KPIs and success criteria for the AI project; DES-11 — Design workflows and triggers for human review, oversight, and intervention, especially for high-risk or low-confidence AI outputs"
+    },
+    {
+      "ref": "D24",
+      "row": 24,
+      "col": "D",
+      "value": "The project boundaries and applicable obligations establish the starting specification. Data, explainability and oversight requirements then make the specification more concrete and traceable, giving design and delivery teams criteria they can use in later reviews."
+    },
+    {
+      "ref": "A25",
+      "row": 25,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.6.2.3 — Documentation of AI system design and development"
+    },
+    {
+      "ref": "B25",
+      "row": 25,
+      "col": "B",
+      "value": " DEV-12 — Document the champion model’s architecture, parameters, and training process; EDA-09 — Formally document the final set of features, including definitions, transformations, and rationale for inclusion; DEV-02 — Document the rationale for the selected algorithms and modeling techniques; Supporting: DES-14 — Conduct a formal review of the complete AI system design (technical, ethical, security) to ensure all requirements are met before development; DES-07 — Document methods for explaining model decisions to stakeholders; EDA-05 — Document the feature engineering process; EDA-07 — Document the modeling assumptions; DEV-14 — Document the optimization process; DEV-16 — Document the cross-validation methodology and results; DEV-08 — Document benchmarking results"
+    },
+    {
+      "ref": "D25",
+      "row": 25,
+      "col": "D",
+      "value": "The records cover key design choices, model construction, features and evaluation methods. They are complemented by review and process documentation, so the development history can explain not only what was built but why key choices were made."
+    },
+    {
+      "ref": "A26",
+      "row": 26,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.6.2.4 — AI system verification and validation"
+    },
+    {
+      "ref": "B26",
+      "row": 26,
+      "col": "B",
+      "value": " DES-13 — Develop a model validation plan covering performance, robustness, and security tests with defined acceptance criteria; VAL-01 — Evaluate the champion model’s performance metrics (accuracy, precision, recall, etc.) using the holdout test dataset; VAL-03 — Validate that model outputs and behavior align with business objectives, constraints, and acceptance criteria; VAL-04 — Test model resilience to data drift, adversarial inputs, and edge cases; Supporting: VAL-02 — Audit model outputs for bias and fairness across relevant groups as required by policy and regulation; DEV-15 — Apply cross-validation to ensure model generalizability and prevent overfitting; DEV-09 — Test the model for performance disparities across demographic subgroups; DEV-16 — Document the cross-validation methodology and results; VAL-05 — Document robustness results and mitigation actions; VAL-08 — Compile all testing and validation reports into a single evidence package for governance review; OPS-01 — Conduct post-deployment validation to confirm model stability and performance in production; RTN-06 — Perform initial validation of the challenger model to confirm improved performance; RTN-07 — Re-run evaluation tests (performance, fairness, robustness) on the challenger model to ensure no new biases or vulnerabilities; DEV-03 — Partition data into training, validation, and test sets to ensure unbiased model evaluation and prevent data leakage"
+    },
+    {
+      "ref": "C26",
+      "row": 26,
+      "col": "C",
+      "value": "GOV-13 — Mandate AI Review Board (AIRC) assessments for all high-risk AI projects prior to deployment"
+    },
+    {
+      "ref": "D26",
+      "row": 26,
+      "col": "D",
+      "value": "The validation plan defines what must be tested and against which criteria; performance, alignment and resilience checks then provide the results. Fairness, cross-validation and post-deployment or retraining checks extend that evidence as the system changes, with review-board assessment supporting high-risk release decisions."
+    },
+    {
+      "ref": "A27",
+      "row": 27,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.6.2.5 — AI system deployment"
+    },
+    {
+      "ref": "B27",
+      "row": 27,
+      "col": "B",
+      "value": " DEP-01 — Develop a detailed deployment plan covering infrastructure setup, rollback procedures, versioning, and integration points; DEP-09 — Release the model into production following deployment protocols and change management procedures; DEP-20 — Verify operational readiness, including infrastructure, personnel, access rights, and monitoring tools for handover; Supporting: DEP-03 — Validate the production environment for model deployment; DEP-11 — Validate the integration of the deployed model; DEP-13 — Implement security, privacy, and compliance controls for access, encryption, and audit trails; DEP-14 — Verify the security, privacy, and compliance controls for access, encryption, and audit trails; VAL-10 — Submit the complete evidence package for governance approval; RTN-10 — Roll out the updated model incrementally using canary or blue/green deployment to minimize risk; RTN-13 — Conduct a final governance review to approve the challenger model as the new production champion"
+    },
+    {
+      "ref": "C27",
+      "row": 27,
+      "col": "C",
+      "value": "GOV-13 — Mandate AI Review Board (AIRC) assessments for all high-risk AI projects prior to deployment"
+    },
+    {
+      "ref": "D27",
+      "row": 27,
+      "col": "D",
+      "value": "The deployment plan, controlled release and readiness check make deployment a managed stage rather than a technical handoff alone. Environment, integration and security checks add pre-release evidence; the governance review provides an approval route for high-risk systems and material model updates."
+    },
+    {
+      "ref": "A28",
+      "row": 28,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.6.2.6 — AI system operation and monitoring"
+    },
+    {
+      "ref": "B28",
+      "row": 28,
+      "col": "B",
+      "value": " OPS-02 — Continuously monitor model accuracy, latency, and key metrics in the production environment; OPS-03 — Detect data drift or model degradation that may impact performance; OPS-10 — Maintain operational runbooks, the model registry, and documentation of all changes, incidents, and retraining; OPS-11 — Apply security patches to the AI system and supporting infrastructure; Supporting: DEP-06 — Establish real-time monitoring, logging, and alerting systems for model performance and system health; DEP-12 — Deploy tools to monitor model performance, data drift, system health, and security events with automated alerts; OPS-05 — Trigger alerts when data drift or model degradation is detected; OPS-01 — Conduct post-deployment validation to confirm model stability and performance in production; OPS-12 — Verify the applied security patches; OPS-23 — Periodically review monitoring data and audit results to drive continuous improvement; OPS-04 — Document the detected data drift or model degradation; OPS-13 — Document the security updates; RTN-01 — Formally confirm that a predefined trigger for retraining has been met (e.g., performance drop, data drift)"
+    },
+    {
+      "ref": "C28",
+      "row": 28,
+      "col": "C",
+      "value": "GOV-09 — Implement continuous monitoring systems for AI risk indicators with automated alerts"
+    },
+    {
+      "ref": "D28",
+      "row": 28,
+      "col": "D",
+      "value": "The operating activities describe a continuing cycle of monitoring, detection, response, maintenance and review. Runbooks preserve the operational record, while automated alerts and retraining triggers help teams act when performance or risk indicators change."
+    },
+    {
+      "ref": "A29",
+      "row": 29,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.6.2.7 — AI system technical documentation"
+    },
+    {
+      "ref": "B29",
+      "row": 29,
+      "col": "B",
+      "value": " DEP-16 — Document the APIs and integration points for model access and use; VAL-06 — Document how model decisions can be explained to users, auditors, and regulators; VAL-11 — Handle external audit, regulator notification, or conformity assessment as needed; DEV-12 — Document the champion model’s architecture, parameters, and training process; Supporting: VAL-08 — Compile all testing and validation reports into a single evidence package for governance review; DEP-05 — Document the model serving infrastructure setup; OPS-10 — Maintain operational runbooks, the model registry, and documentation of all changes, incidents, and retraining; VAL-07 — Communicate how model decisions can be explained to users, auditors, and regulators; DES-07 — Document methods for explaining model decisions to stakeholders"
+    },
+    {
+      "ref": "C29",
+      "row": 29,
+      "col": "C",
+      "value": "GOV-02 — Review and approve AI Assessment Framework (AIAF) compliance documentation; GOV-05 — Publish quarterly transparency reports for high-risk AI systems detailing use cases, performance metrics, governance controls and incident reports"
+    },
+    {
+      "ref": "D29",
+      "row": 29,
+      "col": "D",
+      "value": "The linked records address technical interfaces, model design, explanations and operational changes, with activities for communicating information to users and handling external scrutiny. Governance review and transparency reporting help organize that material for the audiences who need it."
+    },
+    {
+      "ref": "A30",
+      "row": 30,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.6.2.8 — AI system recording of event logs"
+    },
+    {
+      "ref": "B30",
+      "row": 30,
+      "col": "B",
+      "value": " OPS-14 — Record model decisions and actions for traceability; DEP-06 — Establish real-time monitoring, logging, and alerting systems for model performance and system health; DEP-13 — Implement security, privacy, and compliance controls for access, encryption, and audit trails; Supporting: OPS-15 — Audit recorded model decisions and actions for regulatory compliance; RTN-12 — Record all retraining activities, model changes, and observed improvements for traceability and compliance; OPS-10 — Maintain operational runbooks, the model registry, and documentation of all changes, incidents, and retraining; OPS-22 — Document alerts or failures and their handling"
+    },
+    {
+      "ref": "C30",
+      "row": 30,
+      "col": "C",
+      "value": "GOV-25 — Require explainability features and decision audit trails for all high-risk AI systems; GOV-04 — Maintain auditable records of all AI risk management decisions and rationales"
+    },
+    {
+      "ref": "D30",
+      "row": 30,
+      "col": "D",
+      "value": "The activities cover logging in operation, traceability of decisions and actions, and records of changes and incidents. Audit and governance responsibilities help ensure logs serve a purpose: reconstructing what happened and supporting review of high-risk decisions."
+    },
+    {
+      "ref": "A31",
+      "row": 31,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.7.2 — Data for development and enhancement of AI system"
+    },
+    {
+      "ref": "B31",
+      "row": 31,
+      "col": "B",
+      "value": " DES-04 — Specify data sources, quality standards, labeling procedures, retention policies, and access controls for the AI system lifecycle; DAT-20 — Conduct a final approval review of the prepared training and testing datasets, confirming quality, compliance, and ethics; DAT-07 — Assess training and testing data for completeness, accuracy, consistency, and relevance; Supporting: DAT-01 — Define detailed data requirements; DAT-17 — Enforce access controls on personal data; DAT-14 — Verify compliance with data privacy (GDPR, CCPA) and security requirements; DAT-10 — Preprocess the data for modeling, removing duplicates and errors and standardizing formats"
+    },
+    {
+      "ref": "C31",
+      "row": 31,
+      "col": "C",
+      "value": "GOV-15 — Develop and enforce enterprise data governance standards specifically for AI training data and models"
+    },
+    {
+      "ref": "D31",
+      "row": 31,
+      "col": "D",
+      "value": "The data-management requirements are set in design, checked through quality assessment and preparation, and reviewed before dataset approval. Privacy, security and enterprise data-governance responsibilities add safeguards for how development data is managed."
+    },
+    {
+      "ref": "A32",
+      "row": 32,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.7.3 — Acquisition of data"
+    },
+    {
+      "ref": "B32",
+      "row": 32,
+      "col": "B",
+      "value": " DAT-02 — Identify internal and external data sources; DAT-04 — Confirm that all legal, IP, copyright, regulatory, and ethical consents and authorizations, and the legal basis for processing, are in place before data collection; DAT-19 — Verify that the dataset is representative of the target population; Supporting: DAT-01 — Define detailed data requirements; DAT-14 — Verify compliance with data privacy (GDPR, CCPA) and security requirements; RTN-03 — Validate the new data samples"
+    },
+    {
+      "ref": "D32",
+      "row": 32,
+      "col": "D",
+      "value": "The activities identify where data comes from, confirm that it may be used, and check its relevance to the intended population. The same checks can be applied to new samples introduced during retraining, keeping acquisition decisions traceable."
+    },
+    {
+      "ref": "A33",
+      "row": 33,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.7.4 — Quality of data for AI systems"
+    },
+    {
+      "ref": "B33",
+      "row": 33,
+      "col": "B",
+      "value": " DAT-07 — Assess training and testing data for completeness, accuracy, consistency, and relevance; DAT-11 — Detect missing data and outliers using statistical or domain-specific methods; DAT-12 — Address missing data and outliers; Supporting: DAT-20 — Conduct a final approval review of the prepared training and testing datasets, confirming quality, compliance, and ethics; DAT-19 — Verify that the dataset is representative of the target population; DES-04 — Specify data sources, quality standards, labeling procedures, retention policies, and access controls for the AI system lifecycle; RTN-03 — Validate the new data samples; DAT-10 — Preprocess the data for modeling, removing duplicates and errors and standardizing formats; RTN-04 — Document the data quality of the new data samples"
+    },
+    {
+      "ref": "D33",
+      "row": 33,
+      "col": "D",
+      "value": "Data quality is specified and then assessed through profiling, checks for missing values and outliers, and documented treatment. Dataset approval, representativeness and retraining-data checks extend the quality record beyond the initial development set."
+    },
+    {
+      "ref": "A34",
+      "row": 34,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.7.5 — Data provenance"
+    },
+    {
+      "ref": "B34",
+      "row": 34,
+      "col": "B",
+      "value": " DAT-03 — Document data lineage and metadata; Supporting: DAT-09 — Document the data splits and dataset versions; DEP-18 — Implement version control for models, code, and deployment artifacts; OPS-10 — Maintain operational runbooks, the model registry, and documentation of all changes, incidents, and retraining"
+    },
+    {
+      "ref": "D34",
+      "row": 34,
+      "col": "D",
+      "value": "DAT-03 provides the direct lineage and metadata record; dataset versioning and the model registry connect that record to the system versions that use the data. This supports a traceable account of data across preparation, release and operation."
+    },
+    {
+      "ref": "A35",
+      "row": 35,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.7.6 — Data preparation"
+    },
+    {
+      "ref": "B35",
+      "row": 35,
+      "col": "B",
+      "value": " DAT-10 — Preprocess the data for modeling, removing duplicates and errors and standardizing formats; DAT-13 — Document imputation strategies; EDA-05 — Document the feature engineering process; Supporting: DAT-12 — Address missing data and outliers; DAT-09 — Document the data splits and dataset versions; EDA-08 — Analyze engineered features to ensure they do not introduce or amplify bias or act as proxies for protected attributes; DAT-16 — Apply anonymization, pseudonymization, or other privacy-enhancing techniques to personal data; EDA-09 — Formally document the final set of features, including definitions, transformations, and rationale for inclusion"
+    },
+    {
+      "ref": "D35",
+      "row": 35,
+      "col": "D",
+      "value": "Preparation methods are visible in the preprocessing, imputation and feature-engineering records. Checks for bias, privacy and dataset versions help practitioners explain what was transformed, why it was transformed and which resulting data version was used."
+    },
+    {
+      "ref": "A36",
+      "row": 36,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.8.2 — System documentation and information for users"
+    },
+    {
+      "ref": "B36",
+      "row": 36,
+      "col": "B",
+      "value": " VAL-07 — Communicate how model decisions can be explained to users, auditors, and regulators; VAL-09 — Prepare user training materials; VAL-06 — Document how model decisions can be explained to users, auditors, and regulators; Supporting: DES-07 — Document methods for explaining model decisions to stakeholders; DEP-16 — Document the APIs and integration points for model access and use; DES-05 — Define explainability requirements for the AI system"
+    },
+    {
+      "ref": "C36",
+      "row": 36,
+      "col": "C",
+      "value": "GOV-25 — Require explainability features and decision audit trails for all high-risk AI systems; GOV-05 — Publish quarterly transparency reports for high-risk AI systems detailing use cases, performance metrics, governance controls and incident reports"
+    },
+    {
+      "ref": "D36",
+      "row": 36,
+      "col": "D",
+      "value": "The activities distinguish between information prepared for users, technical interface documentation and explanations of model decisions. Governance requirements for explainability and transparency help ensure that useful information is prepared and communicated to relevant audiences."
+    },
+    {
+      "ref": "A37",
+      "row": 37,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.8.3 — External reporting"
+    },
+    {
+      "ref": "B37",
+      "row": 37,
+      "col": "B",
+      "value": " OPS-06 — Collect user feedback for continuous improvement; Supporting: OPS-17 — Analyze feedback and monitoring results to identify new risks or issues; OPS-20 — Investigate alerts or failures according to the incident response plan; OPS-07 — Document edge cases and unexpected model behaviors for continuous improvement"
+    },
+    {
+      "ref": "C37",
+      "row": 37,
+      "col": "C",
+      "value": "GOV-24 — Develop and maintain incident response playbooks for medium/high-risk AI systems; GOV-05 — Publish quarterly transparency reports for high-risk AI systems detailing use cases, performance metrics, governance controls and incident reports"
+    },
+    {
+      "ref": "D37",
+      "row": 37,
+      "col": "D",
+      "value": "Feedback and incident activities give interested parties a route to raise adverse impacts and give the organization a way to examine and record what is reported. Incident playbooks and transparency reporting support a consistent response and governance visibility."
+    },
+    {
+      "ref": "A38",
+      "row": 38,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.8.4 — Communication of incidents"
+    },
+    {
+      "ref": "B38",
+      "row": 38,
+      "col": "B",
+      "value": " OPS-20 — Investigate alerts or failures according to the incident response plan; OPS-21 — Resolve alerts or failures according to the incident response plan; Supporting: OPS-22 — Document alerts or failures and their handling; OPS-25 — Present consolidated reports on performance, risks, incidents, and audits to the governance body for strategic review; VAL-11 — Handle external audit, regulator notification, or conformity assessment as needed"
+    },
+    {
+      "ref": "C38",
+      "row": 38,
+      "col": "C",
+      "value": "GOV-24 — Develop and maintain incident response playbooks for medium/high-risk AI systems; GOV-05 — Publish quarterly transparency reports for high-risk AI systems detailing use cases, performance metrics, governance controls and incident reports"
+    },
+    {
+      "ref": "D38",
+      "row": 38,
+      "col": "D",
+      "value": "The incident plan and operational response activities support investigation, resolution and recordkeeping, while regulator-facing work addresses external communication where needed. Consolidated governance reporting and playbooks help teams coordinate what is communicated and when."
+    },
+    {
+      "ref": "A39",
+      "row": 39,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.8.5 — Information for interested parties"
+    },
+    {
+      "ref": "B39",
+      "row": 39,
+      "col": "B",
+      "value": " BIZ-04 — Determine the applicable regulations, including bias, transparency, and human oversight requirements; VAL-11 — Handle external audit, regulator notification, or conformity assessment as needed; BIZ-03 — Identify all relevant stakeholders of the AI system; Supporting: OPS-25 — Present consolidated reports on performance, risks, incidents, and audits to the governance body for strategic review; VAL-07 — Communicate how model decisions can be explained to users, auditors, and regulators; RET-02 — Inform stakeholders about the decommissioning process, timelines, and impacts"
+    },
+    {
+      "ref": "C39",
+      "row": 39,
+      "col": "C",
+      "value": "GOV-05 — Publish quarterly transparency reports for high-risk AI systems detailing use cases, performance metrics, governance controls and incident reports; GOV-11 — Monitor and ensure compliance with all applicable AI regulations (federal/state/local); GOV-02 — Review and approve AI Assessment Framework (AIAF) compliance documentation"
+    },
+    {
+      "ref": "D39",
+      "row": 39,
+      "col": "D",
+      "value": "Stakeholder identification and regulatory review help determine who needs information and what obligations apply. Explanations, regulator-facing work, governance reports and retirement notices provide ways to meet those needs at different points in the system lifecycle."
+    },
+    {
+      "ref": "A40",
+      "row": 40,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.9.2 — Processes for responsible use of AI systems"
+    },
+    {
+      "ref": "B40",
+      "row": 40,
+      "col": "B",
+      "value": " DES-11 — Design workflows and triggers for human review, oversight, and intervention, especially for high-risk or low-confidence AI outputs; OPS-10 — Maintain operational runbooks, the model registry, and documentation of all changes, incidents, and retraining; VAL-09 — Prepare user training materials; Supporting: OPS-08 — Conduct scheduled audits of model performance, compliance, and ethical standards; DEP-13 — Implement security, privacy, and compliance controls for access, encryption, and audit trails"
+    },
+    {
+      "ref": "C40",
+      "row": 40,
+      "col": "C",
+      "value": "GOV-18 — Enforce organizational policies regarding employee use of public AI tools; GOV-23 — Implement human oversight protocols for all AI systems affecting material decisions; GOV-12 — Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks"
+    },
+    {
+      "ref": "D40",
+      "row": 40,
+      "col": "D",
+      "value": "Responsible use is translated into oversight workflows, operational instructions and user preparation, then checked through scheduled audits and access safeguards. Governance responsibilities establish expectations for human oversight, ethical review and employee use of public AI tools."
+    },
+    {
+      "ref": "A41",
+      "row": 41,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.9.3 — Objectives for responsible use of AI system"
+    },
+    {
+      "ref": "B41",
+      "row": 41,
+      "col": "B",
+      "value": " BIZ-02 — Establish specific, measurable KPIs and success criteria for the AI project; BIZ-09 — Define project boundaries, constraints (budget, timeline), key deliverables, and detailed acceptance criteria; Supporting: DES-11 — Design workflows and triggers for human review, oversight, and intervention, especially for high-risk or low-confidence AI outputs; DES-12 — Define fairness metrics, protected attributes, and testing procedures to evaluate and mitigate unintended model bias; OPS-08 — Conduct scheduled audits of model performance, compliance, and ethical standards"
+    },
+    {
+      "ref": "C41",
+      "row": 41,
+      "col": "C",
+      "value": "GOV-12 — Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks; GOV-23 — Implement human oversight protocols for all AI systems affecting material decisions"
+    },
+    {
+      "ref": "D41",
+      "row": 41,
+      "col": "D",
+      "value": "The measurable project objectives and acceptance criteria define what responsible use should look like in context. Fairness measures, oversight workflows and scheduled audits give teams practical ways to check whether those objectives continue to guide use."
+    },
+    {
+      "ref": "A42",
+      "row": 42,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.9.4 — Intended use of the AI system"
+    },
+    {
+      "ref": "B42",
+      "row": 42,
+      "col": "B",
+      "value": " BIZ-09 — Define project boundaries, constraints (budget, timeline), key deliverables, and detailed acceptance criteria; OPS-08 — Conduct scheduled audits of model performance, compliance, and ethical standards; VAL-03 — Validate that model outputs and behavior align with business objectives, constraints, and acceptance criteria; Supporting: OPS-02 — Continuously monitor model accuracy, latency, and key metrics in the production environment; DEP-13 — Implement security, privacy, and compliance controls for access, encryption, and audit trails; OPS-15 — Audit recorded model decisions and actions for regulatory compliance; DES-11 — Design workflows and triggers for human review, oversight, and intervention, especially for high-risk or low-confidence AI outputs; OPS-09 — Document audit findings and actions"
+    },
+    {
+      "ref": "C42",
+      "row": 42,
+      "col": "C",
+      "value": "GOV-23 — Implement human oversight protocols for all AI systems affecting material decisions; GOV-18 — Enforce organizational policies regarding employee use of public AI tools"
+    },
+    {
+      "ref": "D42",
+      "row": 42,
+      "col": "D",
+      "value": "The intended boundaries are set in the project definition and checked against actual behavior during validation and operation. Monitoring, audit records, human oversight and usage policies help teams spot and address divergence from the documented purpose."
+    },
+    {
+      "ref": "A43",
+      "row": 43,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.10.2 — Allocating responsibilities"
+    },
+    {
+      "ref": "B43",
+      "row": 43,
+      "col": "B",
+      "value": " BIZ-03 — Identify all relevant stakeholders of the AI system; DEP-17 — Verify that vendor documentation is complete"
+    },
+    {
+      "ref": "C43",
+      "row": 43,
+      "col": "C",
+      "value": "GOV-17 — Perform vendor due diligence for third-party AI solutions including compliance verification; GOV-01 — Define and communicate organizational AI governance authorities and decision rights; GOV-03 — Document risk ownership for each AI solution including risk management, business continuity, appeals processes, and evidence-based decision protocols"
+    },
+    {
+      "ref": "D43",
+      "row": 43,
+      "col": "D",
+      "value": "Stakeholder identification establishes who is involved, while vendor documentation and due diligence help clarify the supplier’s contribution. Governance decision rights and system-level risk ownership make responsibilities visible across organizational and third-party boundaries."
+    },
+    {
+      "ref": "A44",
+      "row": 44,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.10.3 — Suppliers"
+    },
+    {
+      "ref": "B44",
+      "row": 44,
+      "col": "B",
+      "value": " DEP-17 — Verify that vendor documentation is complete; DAT-04 — Confirm that all legal, IP, copyright, regulatory, and ethical consents and authorizations, and the legal basis for processing, are in place before data collection; Supporting: DAT-02 — Identify internal and external data sources"
+    },
+    {
+      "ref": "C44",
+      "row": 44,
+      "col": "C",
+      "value": "GOV-17 — Perform vendor due diligence for third-party AI solutions including compliance verification"
+    },
+    {
+      "ref": "D44",
+      "row": 44,
+      "col": "D",
+      "value": "Supplier due diligence and documentation checks address the provider relationship, while data-source and rights checks help ensure external materials can be used appropriately. Together, these activities support a documented review of supplier services and inputs before they enter the AI system."
+    },
+    {
+      "ref": "A45",
+      "row": 45,
+      "col": "A",
+      "value": "ISO/IEC 42001:2023 Annex A.10.4 — Customers"
+    },
+    {
+      "ref": "B45",
+      "row": 45,
+      "col": "B",
+      "value": " BIZ-03 — Identify all relevant stakeholders of the AI system; OPS-06 — Collect user feedback for continuous improvement; BIZ-09 — Define project boundaries, constraints (budget, timeline), key deliverables, and detailed acceptance criteria; Supporting: VAL-03 — Validate that model outputs and behavior align with business objectives, constraints, and acceptance criteria; VAL-07 — Communicate how model decisions can be explained to users, auditors, and regulators; VAL-09 — Prepare user training materials"
+    },
+    {
+      "ref": "D45",
+      "row": 45,
+      "col": "D",
+      "value": "Customer and user expectations enter through stakeholder identification, project requirements and feedback. Validation checks whether the system behaves as expected, while explanations and training help customers understand how to use it and what to expect."
+    }
+  ]
+}

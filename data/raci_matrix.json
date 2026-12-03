@@ -1,0 +1,3573 @@
+{
+  "schema_version": "1.0.0",
+  "title": "RACI matrix: AI lifecycle activities",
+  "source_workbook": {
+    "file": "AI_Governance_RACI_Model_v2.xlsx",
+    "sha256": "020a06d735c9ee44a122caeb8c213e8159808668242e3323dc965632bb08071f"
+  },
+  "codes": {
+    "R": "Responsible",
+    "A": "Accountable",
+    "C": "Consulted",
+    "I": "Informed"
+  },
+  "role_lines": [
+    "First",
+    "Second",
+    "Third",
+    "Governance",
+    "External"
+  ],
+  "roles": [
+    {
+      "id": "AAO",
+      "name": "AI Asset Owner",
+      "line": "First",
+      "description": "Owns and manages the business aspects of AI systems, ensures alignment with business objectives, approves major decisions, and maintains accountability for AI system performance and outcomes"
+    },
+    {
+      "id": "PO",
+      "name": "Product Owner",
+      "line": "First",
+      "description": "Defines product requirements and priorities, manages stakeholder expectations, ensures AI solutions meet business needs, and drives product roadmap decisions"
+    },
+    {
+      "id": "DO",
+      "name": "Data Owner",
+      "line": "First",
+      "description": "Provides and governs data used for AI development, ensures data quality and availability, authorizes data access, and maintains accountability for data assets"
+    },
+    {
+      "id": "DS",
+      "name": "Data Scientist",
+      "line": "First",
+      "description": "Develops and trains AI models, performs data analysis and feature engineering, validates model performance, and implements machine learning algorithms"
+    },
+    {
+      "id": "MLE",
+      "name": "AI/ML Engineer",
+      "line": "First",
+      "description": "Implements and deploys AI models into production, builds scalable ML pipelines, optimizes model performance, and maintains model infrastructure"
+    },
+    {
+      "id": "DE",
+      "name": "Data Engineer",
+      "line": "First",
+      "description": "Manages data pipelines and infrastructure, ensures data flow and integration, implements data quality controls, and maintains data processing systems"
+    },
+    {
+      "id": "ARCH",
+      "name": "AI Architect",
+      "line": "First",
+      "description": "Designs technical architecture for AI systems, defines technology standards, ensures scalability and integration, and guides technical implementation decisions"
+    },
+    {
+      "id": "ITOM",
+      "name": "IT Operation Manager",
+      "line": "First",
+      "description": "Ensures the stability, availability, and performance of IT systems supporting AI infrastructure, manages incident response and system monitoring"
+    },
+    {
+      "id": "CAIO",
+      "name": "Chief AI Officer",
+      "line": "Second",
+      "description": "Oversees overall AI strategy and governance, drives AI adoption across the organization, ensures ethical AI practices, and aligns AI initiatives with business strategy"
+    },
+    {
+      "id": "RISK",
+      "name": "AI Risk Manager",
+      "line": "Second",
+      "description": "Identifies and manages AI-specific risks, develops risk mitigation strategies, monitors risk indicators, and ensures compliance with risk frameworks"
+    },
+    {
+      "id": "COMP",
+      "name": "AI Compliance Manager",
+      "line": "Second",
+      "description": "Ensures regulatory compliance for AI systems, monitors evolving regulations, implements compliance controls, and manages audit requirements"
+    },
+    {
+      "id": "DPO",
+      "name": "Data Protection Officer",
+      "line": "Second",
+      "description": "Manages privacy and data protection requirements, ensures GDPR and privacy law compliance, conducts privacy impact assessments, and handles data subject requests"
+    },
+    {
+      "id": "CISO",
+      "name": "Chief Information Security Officer",
+      "line": "Second",
+      "description": "Oversees security for AI systems, defines security standards and controls, manages cybersecurity risks, and ensures data and model protection"
+    },
+    {
+      "id": "PROC",
+      "name": "AI Procurement Category Manager",
+      "line": "Second",
+      "description": "Manages vendor relationships for AI solutions, negotiates contracts and SLAs, evaluates vendor capabilities, and ensures procurement compliance"
+    },
+    {
+      "id": "COE",
+      "name": "AI Center of Excellence",
+      "line": "Second",
+      "description": "Establishes AI standards and best practices, provides technical guidance and training, promotes knowledge sharing, and drives AI capability development"
+    },
+    {
+      "id": "AUD",
+      "name": "AI Internal Auditor",
+      "line": "Third",
+      "description": "Conducts technical auditing of AI systems, validates model performance and compliance, identifies control gaps, and provides independent assurance"
+    },
+    {
+      "id": "AIC",
+      "name": "AI Committee",
+      "line": "Governance",
+      "description": "Provides strategic oversight for AI initiatives, ensures ethical and responsible AI development, approves major AI investments, and governs AI policies and standards"
+    },
+    {
+      "id": "MRC",
+      "name": "AI/Model Risk Committee",
+      "line": "Governance",
+      "description": "Approvals and monitors AI and model risks and performance."
+    },
+    {
+      "id": "BOARD",
+      "name": "Board of Directors",
+      "line": "External",
+      "description": "External context role from the source overview sheet. Not part of the 18-role model; treated as governance for rule R5."
+    },
+    {
+      "id": "CEO",
+      "name": "Chief Executive Officer",
+      "line": "External",
+      "description": "External context role from the source overview sheet. Not part of the 18-role model; treated as governance for rule R5."
+    }
+  ],
+  "lifecycle_role_ids": [
+    "AAO",
+    "PO",
+    "DO",
+    "DS",
+    "MLE",
+    "DE",
+    "ARCH",
+    "ITOM",
+    "CAIO",
+    "RISK",
+    "COMP",
+    "DPO",
+    "CISO",
+    "PROC",
+    "COE",
+    "AUD",
+    "AIC",
+    "MRC"
+  ],
+  "governance_role_ids": [
+    "AAO",
+    "PO",
+    "DO",
+    "DS",
+    "MLE",
+    "DE",
+    "ARCH",
+    "ITOM",
+    "CAIO",
+    "RISK",
+    "COMP",
+    "DPO",
+    "CISO",
+    "PROC",
+    "COE",
+    "AUD",
+    "AIC",
+    "MRC",
+    "BOARD",
+    "CEO"
+  ],
+  "stages": [
+    {
+      "id": "BIZ",
+      "name": "Business case identification and planning"
+    },
+    {
+      "id": "DES",
+      "name": "AI system design"
+    },
+    {
+      "id": "DAT",
+      "name": "Data collection and preparation"
+    },
+    {
+      "id": "EDA",
+      "name": "Data analysis and exploration"
+    },
+    {
+      "id": "DEV",
+      "name": "Model development and training"
+    },
+    {
+      "id": "VAL",
+      "name": "Model evaluation and validation"
+    },
+    {
+      "id": "DEP",
+      "name": "Model deployment"
+    },
+    {
+      "id": "OPS",
+      "name": "Model operation, monitoring and maintenance"
+    },
+    {
+      "id": "RTN",
+      "name": "Model retraining and updates"
+    },
+    {
+      "id": "RET",
+      "name": "Model retirement"
+    }
+  ],
+  "lifecycle_activities": [
+    {
+      "id": "BIZ-01",
+      "stage": "Business case identification and planning",
+      "activity": "Define the business problem or opportunity for the AI project.",
+      "artifacts_documentation": "business case analysis; stakeholder value proposition",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "CAIO": "C",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "BIZ-02",
+      "stage": "Business case identification and planning",
+      "activity": "Establish specific, measurable KPIs and success criteria for the AI project.",
+      "artifacts_documentation": "objectives and KPIs document; success criteria checklist",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Use type-appropriate success measures: prediction quality, generation quality and safety, or reliable task completion and bounded actions for agents.",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "CAIO": "C",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "BIZ-03",
+      "stage": "Business case identification and planning",
+      "activity": "Identify all relevant stakeholders of the AI system.",
+      "artifacts_documentation": "stakeholder map",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agentic systems, include the owners of affected processes and connected tools or APIs.",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "CAIO": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "BIZ-04",
+      "stage": "Business case identification and planning",
+      "activity": "Determine the applicable regulations, including bias, transparency, and human oversight requirements.",
+      "artifacts_documentation": "regulatory requirements register; compliance requirements checklist; AI compliance gap analysis; regulatory impact summary",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Obligations depend on intended use, jurisdiction, deployment context, and risk—not the technology label alone.",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "CAIO": "C",
+        "COMP": "C",
+        "DPO": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "BIZ-05",
+      "stage": "Business case identification and planning",
+      "activity": "Classify the AI system under the EU AI Act risk categories to clarify compliance obligations.",
+      "artifacts_documentation": "EU AI Act risk classification memo",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "EU AI Act classification depends on the system's intended purpose and context; the AI type alone does not determine its category.",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "CAIO": "C",
+        "COMP": "C",
+        "DPO": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "BIZ-06",
+      "stage": "Business case identification and planning",
+      "activity": "Conduct a technical, operational, and financial feasibility study for the AI project.",
+      "artifacts_documentation": "feasibility assessment report; technical architecture overview; technology stack assessment; build-vs-buy analysis; vendor risk assessment",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For generative and agentic systems, include dependencies on external model services, vendors, APIs, and tools.",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "DO": "C",
+        "ARCH": "C",
+        "CAIO": "C",
+        "PROC": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "BIZ-07",
+      "stage": "Business case identification and planning",
+      "activity": "Estimate the ROI of the AI project.",
+      "artifacts_documentation": "ROI projection",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "CAIO": "C",
+        "PROC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "BIZ-08",
+      "stage": "Business case identification and planning",
+      "activity": "Plan the resources and budget for the AI project.",
+      "artifacts_documentation": "budget plan; resource allocation plan",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "ARCH": "C",
+        "CAIO": "C",
+        "PROC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "BIZ-09",
+      "stage": "Business case identification and planning",
+      "activity": "Define project boundaries, constraints (budget, timeline), key deliverables, and detailed acceptance criteria.",
+      "artifacts_documentation": "AI project charter; scope statement",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agentic systems, define permitted actions, connected systems, and operating limits.",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "DO": "C",
+        "ARCH": "C",
+        "CAIO": "C",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "BIZ-10",
+      "stage": "Business case identification and planning",
+      "activity": "Communicate workflow changes to stakeholders.",
+      "artifacts_documentation": "change management plan; user training plan; communication plan",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agentic systems, make delegated tasks, human hand-offs, and escalation points explicit.",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "CAIO": "C",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "BIZ-11",
+      "stage": "Business case identification and planning",
+      "activity": "Present the business case, feasibility study, and initial risk/impact assessments to the governance body for formal approval to proceed.",
+      "artifacts_documentation": "approved project charter; governance meeting minutes; approval record; board presentation deck",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Approval should cover intended use, operating limits, residual risk, and oversight.",
+      "raci": {
+        "PO": "R",
+        "CAIO": "C",
+        "COMP": "C",
+        "COE": "I",
+        "AUD": "I",
+        "AIC": "A"
+      },
+      "notes": "Source annotated the Chief AI Officer cell 'eventually A'. Accountability may move to this role in a later maturity stage. Cell value set to a single code; the note is not machine-checked."
+    },
+    {
+      "id": "DES-01",
+      "stage": "AI system design",
+      "activity": "Evaluate potential AI/ML models and algorithms against business, data, and regulatory requirements.",
+      "artifacts_documentation": "evaluation matrix; model suitability assessment",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Compare the whole solution, not just its base model; agentic designs also require assessment of the orchestration and tool-use approach.",
+      "raci": {
+        "PO": "C",
+        "DS": "R",
+        "ARCH": "A",
+        "CAIO": "I",
+        "COE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DES-02",
+      "stage": "AI system design",
+      "activity": "Select the initial AI/ML models and algorithms for development.",
+      "artifacts_documentation": "model selection rationale; algorithm shortlist; incident response plan",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For generative systems, consider hosted or foundation-model choices; for agents, include the model, framework, tools, and execution policy.",
+      "raci": {
+        "PO": "C",
+        "DS": "R",
+        "ARCH": "A",
+        "CAIO": "I",
+        "COE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DES-03",
+      "stage": "AI system design",
+      "activity": "Design the technical architecture, specifying system components, interfaces, data pipelines, and integration points with existing systems.",
+      "artifacts_documentation": "system architecture diagrams; interface specifications; integration plan; vendor integration requirements; architecture review record",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Agentic designs need explicit boundaries for tool and API interfaces, including how failures are contained.",
+      "raci": {
+        "PO": "A",
+        "MLE": "C",
+        "DE": "C",
+        "ARCH": "R",
+        "CAIO": "I",
+        "PROC": "I",
+        "COE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DES-04",
+      "stage": "AI system design",
+      "activity": "Specify data sources, quality standards, labeling procedures, retention policies, and access controls for the AI system lifecycle.",
+      "artifacts_documentation": "data management plan; data governance policy; data access control matrix",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Consider training, fine-tuning, prompt, retrieval, and agent-context data where relevant.",
+      "raci": {
+        "DO": "A",
+        "DE": "R",
+        "ARCH": "C",
+        "CAIO": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DES-05",
+      "stage": "AI system design",
+      "activity": "Define explainability requirements for the AI system.",
+      "artifacts_documentation": "XAI requirements checklist",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Suitable explanation methods differ: feature attribution may help with predictive models, while output provenance and action traces may matter more for generative and agentic systems.",
+      "raci": {
+        "PO": "A",
+        "DS": "R",
+        "CAIO": "I",
+        "RISK": "C",
+        "COMP": "C",
+        "COE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DES-06",
+      "stage": "AI system design",
+      "activity": "Select interpretable models that meet the explainability requirements.",
+      "artifacts_documentation": "model interpretability documentation",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Interpretability is often limited for foundation models and agents; where it is not feasible, specify system-level explanations, limits, and traceability.",
+      "raci": {
+        "DS": "R",
+        "ARCH": "A",
+        "CAIO": "I",
+        "RISK": "C",
+        "COE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DES-07",
+      "stage": "AI system design",
+      "activity": "Document methods for explaining model decisions to stakeholders.",
+      "artifacts_documentation": "explainability design document; user communication guidelines",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agents, explain and retain relevant decision and action sequences; a log is not automatically a faithful explanation.",
+      "raci": {
+        "PO": "A",
+        "DS": "R",
+        "CAIO": "I",
+        "COMP": "C",
+        "COE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DES-08",
+      "stage": "AI system design",
+      "activity": "Identify AI-specific risks, threat vectors, and vulnerabilities impacting business and compliance objectives.",
+      "artifacts_documentation": "threat model documentation; vulnerability log; risk register",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Consider poor predictions, unsafe or misleading generated content, prompt injection, and unauthorized tool use where relevant.",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "DS": "C",
+        "MLE": "C",
+        "DE": "C",
+        "ARCH": "C",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C",
+        "CISO": "I",
+        "COE": "C",
+        "AUD": "I",
+        "AIC": "I"
+      },
+      "notes": "Source annotated the Chief AI Officer cell 'eventually A'. Accountability may move to this role in a later maturity stage. Cell value set to a single code; the note is not machine-checked."
+    },
+    {
+      "id": "DES-09",
+      "stage": "AI system design",
+      "activity": "Assess the identified AI-specific risks, threat vectors, and vulnerabilities for their impact on business and compliance objectives.",
+      "artifacts_documentation": "AI risk assessment report; risk control plan; adversarial testing results",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "DS": "C",
+        "MLE": "C",
+        "DE": "C",
+        "ARCH": "C",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C",
+        "CISO": "I",
+        "COE": "C",
+        "AUD": "I",
+        "AIC": "I"
+      },
+      "notes": "Source annotated the Chief AI Officer cell 'eventually A'. Accountability may move to this role in a later maturity stage. Cell value set to a single code; the note is not machine-checked."
+    },
+    {
+      "id": "DES-10",
+      "stage": "AI system design",
+      "activity": "Assess potential impacts and harms of the AI system on users, groups, society, and the environment.",
+      "artifacts_documentation": "AI impact assessment report; impact mitigation plan; stakeholder impact analysis",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "DS": "C",
+        "MLE": "C",
+        "DE": "C",
+        "ARCH": "C",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C",
+        "CISO": "I",
+        "COE": "C",
+        "AUD": "I",
+        "AIC": "I"
+      },
+      "notes": "Source annotated the Chief AI Officer cell 'eventually A'. Accountability may move to this role in a later maturity stage. Cell value set to a single code; the note is not machine-checked."
+    },
+    {
+      "id": "DES-11",
+      "stage": "AI system design",
+      "activity": "Design workflows and triggers for human review, oversight, and intervention, especially for high-risk or low-confidence AI outputs.",
+      "artifacts_documentation": "human oversight protocol; intervention workflow documentation; escalation matrix",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agents, oversight should cover actions and tool calls, not only review of generated text.",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "CAIO": "C",
+        "COMP": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DES-12",
+      "stage": "AI system design",
+      "activity": "Define fairness metrics, protected attributes, and testing procedures to evaluate and mitigate unintended model bias.",
+      "artifacts_documentation": "bias and fairness testing plan; protected attribute register; fairness metric definitions",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Choose measures suited to the outcome: prediction disparities, generated-content harms, or disparate effects of agent actions.",
+      "raci": {
+        "PO": "A",
+        "DS": "R",
+        "MLE": "C",
+        "DE": "C",
+        "CAIO": "C",
+        "RISK": "C",
+        "COE": "C",
+        "AUD": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "DES-13",
+      "stage": "AI system design",
+      "activity": "Develop a model validation plan covering performance, robustness, and security tests with defined acceptance criteria.",
+      "artifacts_documentation": "model validation plan; robustness acceptance criteria; red teaming scope approval; test case library",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Set acceptance tests for the specific outputs, model behavior, and actions in scope.",
+      "raci": {
+        "DS": "R",
+        "MLE": "C",
+        "ARCH": "A",
+        "RISK": "C",
+        "CISO": "C",
+        "AUD": "I",
+        "MRC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "DES-14",
+      "stage": "AI system design",
+      "activity": "Conduct a formal review of the complete AI system design (technical, ethical, security) to ensure all requirements are met before development.",
+      "artifacts_documentation": "signed design review approval; design review meeting minutes; design compliance checklist",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "I",
+        "PO": "I",
+        "ARCH": "R",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C",
+        "CISO": "I",
+        "COE": "C",
+        "AIC": "A"
+      },
+      "notes": "Source annotated the Chief AI Officer cell 'eventually A'. Accountability may move to this role in a later maturity stage. Cell value set to a single code; the note is not machine-checked."
+    },
+    {
+      "id": "DAT-01",
+      "stage": "Data collection and preparation",
+      "activity": "Define detailed data requirements.",
+      "artifacts_documentation": "data requirements specification; data dictionary",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "C",
+        "DO": "R",
+        "DS": "C",
+        "MLE": "C",
+        "DE": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-02",
+      "stage": "Data collection and preparation",
+      "activity": "Identify internal and external data sources.",
+      "artifacts_documentation": "data source inventory",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "I",
+        "DO": "R",
+        "DS": "C",
+        "MLE": "C",
+        "DE": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-03",
+      "stage": "Data collection and preparation",
+      "activity": "Document data lineage and metadata.",
+      "artifacts_documentation": "data lineage documentation; datasheets for training datasets",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "I",
+        "DO": "R",
+        "DS": "C",
+        "MLE": "C",
+        "DE": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-04",
+      "stage": "Data collection and preparation",
+      "activity": "Confirm that all legal, IP, copyright, regulatory, and ethical consents and authorizations, and the legal basis for processing, are in place before data collection.",
+      "artifacts_documentation": "consent forms; data access authorizations; legal basis assessment; data processing agreements; vendor data requirements",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For generative systems, check rights and licences for training, retrieval, and supplied content; for agents, check authorization to use context and tool data.",
+      "raci": {
+        "AAO": "A",
+        "PO": "I",
+        "DO": "R",
+        "COMP": "C",
+        "DPO": "C",
+        "PROC": "C"
+      },
+      "notes": "R moved from Data Engineer to Data Owner: confirming consents and legal basis is a data-governance task, not an engineering task."
+    },
+    {
+      "id": "DAT-05",
+      "stage": "Data collection and preparation",
+      "activity": "Collect data from the authorized sources.",
+      "artifacts_documentation": "data collection log; public summary of training content",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DE": "R",
+        "COMP": "I",
+        "DPO": "I",
+        "PROC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-06",
+      "stage": "Data collection and preparation",
+      "activity": "Implement technical processes (ETL scripts, API calls) to ingest raw data into a secure staging environment.",
+      "artifacts_documentation": "data ingestion logs; staging database records; chain of custody documentation; ETL process documentation",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "DO": "A",
+        "DS": "I",
+        "DE": "R",
+        "ARCH": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-07",
+      "stage": "Data collection and preparation",
+      "activity": "Assess training and testing data for completeness, accuracy, consistency, and relevance.",
+      "artifacts_documentation": "data quality assessment report; data profiling results",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Most directly applies to datasets used for training or testing; use provider evidence where a hosted foundation model's data is not available to the project team.",
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DS": "R",
+        "DE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-08",
+      "stage": "Data collection and preparation",
+      "activity": "Create data splits for training and testing.",
+      "artifacts_documentation": "data split plan; stratification analysis report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Data splits are relevant when training or fine-tuning models or building evaluation datasets; they do not imply that the project trains a hosted foundation model.",
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DS": "R",
+        "DE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-09",
+      "stage": "Data collection and preparation",
+      "activity": "Document the data splits and dataset versions.",
+      "artifacts_documentation": "data card; dataset version control log",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Document splits and versions when the project creates training, fine-tuning, or evaluation datasets.",
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DS": "R",
+        "DE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-10",
+      "stage": "Data collection and preparation",
+      "activity": "Preprocess the data for modeling, removing duplicates and errors and standardizing formats.",
+      "artifacts_documentation": "data cleaning log; transformation scripts; preprocessing documentation; cleaned dataset version; data quality improvement log",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Preprocessing applies when preparing training, fine-tuning, or retrieval data; it is not automatically a task for API-only model use.",
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DS": "R",
+        "MLE": "C",
+        "DE": "C"
+      },
+      "notes": "Source verbs 'clean, transform, and preprocess' merged under the single verb 'preprocess'."
+    },
+    {
+      "id": "DAT-11",
+      "stage": "Data collection and preparation",
+      "activity": "Detect missing data and outliers using statistical or domain-specific methods.",
+      "artifacts_documentation": "missing value report; data integrity report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Missingness and outlier checks are most direct for structured data; adapt them for retrieved context or evaluation data where appropriate.",
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DS": "R",
+        "DE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-12",
+      "stage": "Data collection and preparation",
+      "activity": "Address missing data and outliers.",
+      "artifacts_documentation": "outlier handling documentation",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "The treatment of missing values and outliers depends on the data type and the model or system using it.",
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DS": "R",
+        "DE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-13",
+      "stage": "Data collection and preparation",
+      "activity": "Document imputation strategies.",
+      "artifacts_documentation": "imputation method memo",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Imputation is mainly relevant to structured-data modeling; document it only where the data and method support it.",
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DS": "R",
+        "DE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-14",
+      "stage": "Data collection and preparation",
+      "activity": "Verify compliance with data privacy (GDPR, CCPA) and security requirements.",
+      "artifacts_documentation": "data privacy compliance checklist; data security review; data minimization assessment; retention policy",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Apply privacy and security controls to personal, sensitive, or otherwise protected data used in training, prompts, retrieval, logs, or operation.",
+      "raci": {
+        "AAO": "A",
+        "DO": "R",
+        "CAIO": "I",
+        "RISK": "I",
+        "COMP": "C",
+        "DPO": "C",
+        "CISO": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-15",
+      "stage": "Data collection and preparation",
+      "activity": "Conduct a privacy impact assessment if processing personal data.",
+      "artifacts_documentation": "privacy impact assessment report; anonymization plan; privacy risk mitigation plan",
+      "filter_predictive_ai_ml": "Conditional",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "A privacy impact assessment is conditional on processing personal data; the AI type alone does not trigger it.",
+      "raci": {
+        "AAO": "A",
+        "DO": "R",
+        "CAIO": "I",
+        "RISK": "C",
+        "COMP": "C",
+        "DPO": "C",
+        "CISO": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-16",
+      "stage": "Data collection and preparation",
+      "activity": "Apply anonymization, pseudonymization, or other privacy-enhancing techniques to personal data.",
+      "artifacts_documentation": "anonymization log; privacy enhancement report",
+      "filter_predictive_ai_ml": "Conditional",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Applies where personal data is processed and anonymization or another privacy-enhancing method is appropriate; assess re-identification risk as well.",
+      "raci": {
+        "DO": "A",
+        "DS": "R",
+        "DPO": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-17",
+      "stage": "Data collection and preparation",
+      "activity": "Enforce access controls on personal data.",
+      "artifacts_documentation": "access control records",
+      "filter_predictive_ai_ml": "Conditional",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Applies when personal data is involved; agentic systems also need appropriately scoped permissions for tools, APIs, and data sources.",
+      "raci": {
+        "DO": "A",
+        "DE": "R",
+        "DPO": "I"
+      },
+      "notes": "R moved from Data Scientist to Data Engineer: enforcing access controls is an infrastructure task."
+    },
+    {
+      "id": "DAT-18",
+      "stage": "Data collection and preparation",
+      "activity": "Analyze the dataset for potential bias related to protected attributes.",
+      "artifacts_documentation": "data bias assessment; demographic analysis; bias audit report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "For generative and agentic systems, assess bias in available training or context data and in outputs or downstream actions—not only in feature columns.",
+      "raci": {
+        "DO": "A",
+        "DS": "R",
+        "DE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-19",
+      "stage": "Data collection and preparation",
+      "activity": "Verify that the dataset is representative of the target population.",
+      "artifacts_documentation": "representativeness analysis",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "For generative and agentic systems, assess coverage of users, tasks, languages, and contexts rather than class labels alone.",
+      "raci": {
+        "DO": "A",
+        "DS": "R",
+        "DE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DAT-20",
+      "stage": "Data collection and preparation",
+      "activity": "Conduct a final approval review of the prepared training and testing datasets, confirming quality, compliance, and ethics.",
+      "artifacts_documentation": "fitness for data use assessment; data quality certification; signed dataset approval form; vendor data handling requirements",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Where a provider controls foundation-model training data, review available provider evidence and approve the datasets used for project-specific fine-tuning or evaluation.",
+      "raci": {
+        "AAO": "I",
+        "PO": "I",
+        "DO": "R",
+        "CAIO": "C",
+        "COMP": "I",
+        "DPO": "I",
+        "PROC": "I",
+        "COE": "C",
+        "AIC": "I",
+        "MRC": "A"
+      },
+      "notes": "Review and sign-off kept as one governance gate."
+    },
+    {
+      "id": "EDA-01",
+      "stage": "Data analysis and exploration",
+      "activity": "Apply statistical and visualization techniques to understand data structure, distributions, and key characteristics.",
+      "artifacts_documentation": "exploratory data analysis (EDA) report; data visualization outputs; summary statistics; data profiling notebook",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Most direct for structured model-development data; for generative or agentic systems, use when analyzing fine-tuning, retrieval, or evaluation data.",
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DS": "R",
+        "DE": "C",
+        "ARCH": "C",
+        "COE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "EDA-02",
+      "stage": "Data analysis and exploration",
+      "activity": "Identify significant relationships, trends, and outliers in the data using statistical or unsupervised learning methods.",
+      "artifacts_documentation": "pattern analysis report; anomaly detection log; correlation matrix; feature relationship analysis",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Most direct for structured data; for generative or agentic systems, apply where relationships or outliers in training, retrieval, or evaluation data matter.",
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DS": "R",
+        "DE": "C",
+        "ARCH": "C",
+        "COE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "EDA-03",
+      "stage": "Data analysis and exploration",
+      "activity": "Engineer features from raw data for use as model inputs.",
+      "artifacts_documentation": "transformation scripts",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Feature engineering is most direct for predictive models; it applies to generative or agentic systems when they include relevant structured or predictive components.",
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DS": "R",
+        "MLE": "C",
+        "DE": "C",
+        "ARCH": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "EDA-04",
+      "stage": "Data analysis and exploration",
+      "activity": "Select the features to use as model inputs.",
+      "artifacts_documentation": "feature selection rationale; feature importance analysis",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Feature selection is most direct for predictive models; use it for generative or agentic systems only where their components have selected features.",
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DS": "R",
+        "MLE": "C",
+        "DE": "C",
+        "ARCH": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "EDA-05",
+      "stage": "Data analysis and exploration",
+      "activity": "Document the feature engineering process.",
+      "artifacts_documentation": "feature engineering documentation",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Document feature engineering where it is part of the model or system pipeline.",
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DS": "R",
+        "MLE": "C",
+        "DE": "C",
+        "ARCH": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "EDA-06",
+      "stage": "Data analysis and exploration",
+      "activity": "Test the assumptions required for modeling (e.g., normality, independence) with statistical tests.",
+      "artifacts_documentation": "assumption validation report; statistical test results",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Normality and independence tests apply only when the selected statistical method relies on those assumptions; they are not general-purpose LLM or agent tests.",
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DS": "R",
+        "DE": "C",
+        "ARCH": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "EDA-07",
+      "stage": "Data analysis and exploration",
+      "activity": "Document the modeling assumptions.",
+      "artifacts_documentation": "modeling assumptions log",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Record relevant assumptions about data, model behavior, tools, environment, and human oversight.",
+      "raci": {
+        "PO": "I",
+        "DO": "A",
+        "DS": "R",
+        "DE": "C",
+        "ARCH": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "EDA-08",
+      "stage": "Data analysis and exploration",
+      "activity": "Analyze engineered features to ensure they do not introduce or amplify bias or act as proxies for protected attributes.",
+      "artifacts_documentation": "feature bias assessment report; proxy variable analysis; fairness impact memo",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Proxy analysis is direct for engineered features; for generative and agentic systems, also inspect relevant inputs, prompts, retrieval, and outcomes.",
+      "raci": {
+        "DO": "A",
+        "DS": "R",
+        "DE": "C",
+        "ARCH": "C",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "EDA-09",
+      "stage": "Data analysis and exploration",
+      "activity": "Formally document the final set of features, including definitions, transformations, and rationale for inclusion.",
+      "artifacts_documentation": "final feature set documentation; feature approval record; feature catalog",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Document the feature set where one is used; generative or agentic systems may not have a conventional feature set.",
+      "raci": {
+        "AAO": "I",
+        "PO": "I",
+        "DS": "R",
+        "ARCH": "C",
+        "CAIO": "I",
+        "RISK": "C",
+        "COE": "I",
+        "MRC": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-01",
+      "stage": "Model development and training",
+      "activity": "Select final algorithms and modeling techniques based on data characteristics and business objectives.",
+      "artifacts_documentation": "model development plan; technique evaluation report; performance target definition",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agentic AI, compare the agent architecture and complete task system, not only the underlying model.",
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "MLE": "C",
+        "DE": "C",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-02",
+      "stage": "Model development and training",
+      "activity": "Document the rationale for the selected algorithms and modeling techniques.",
+      "artifacts_documentation": "algorithm selection rationale",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "MLE": "C",
+        "DE": "C",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-03",
+      "stage": "Model development and training",
+      "activity": "Partition data into training, validation, and test sets to ensure unbiased model evaluation and prevent data leakage.",
+      "artifacts_documentation": "data partitioning documentation; data split scripts; data leakage prevention checklist",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Training and test splits apply where the project trains or fine-tunes a model; for agents, also guard against leakage between task and evaluation data.",
+      "raci": {
+        "DS": "R",
+        "MLE": "C",
+        "DE": "C",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-04",
+      "stage": "Model development and training",
+      "activity": "Develop model candidates, including coding and training, using approved training data.",
+      "artifacts_documentation": "training scripts; code repository; model training report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "A project using a hosted foundation model may configure it rather than train it; document that boundary and any fine-tuning.",
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "MLE": "C",
+        "DE": "C",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-05",
+      "stage": "Model development and training",
+      "activity": "Iterate on model candidates based on performance feedback.",
+      "artifacts_documentation": "model development logs",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "MLE": "C",
+        "DE": "C",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-06",
+      "stage": "Model development and training",
+      "activity": "Develop multiple models for comparison.",
+      "artifacts_documentation": "candidate model logs",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agents, compare complete configurations, including models, tools, prompts, permissions, and orchestration.",
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "MLE": "C",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-07",
+      "stage": "Model development and training",
+      "activity": "Compare the models to identify the best-performing approach.",
+      "artifacts_documentation": "model comparison report; initial performance metrics",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Use measures suited to the system and risk; avoid selecting a model on one score alone.",
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "MLE": "C",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-08",
+      "stage": "Model development and training",
+      "activity": "Document benchmarking results.",
+      "artifacts_documentation": "benchmark analysis",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "MLE": "C",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-09",
+      "stage": "Model development and training",
+      "activity": "Test the model for performance disparities across demographic subgroups.",
+      "artifacts_documentation": "model validation report; fairness audit; subgroup performance analysis",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For generative and agentic systems, assess subgroup differences in outputs and downstream effects, not only prediction accuracy.",
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "ARCH": "A",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C"
+      },
+      "notes": "Source annotated the Chief AI Officer cell 'eventually A'. Accountability may move to this role in a later maturity stage. Cell value set to a single code; the note is not machine-checked."
+    },
+    {
+      "id": "DEV-10",
+      "stage": "Model development and training",
+      "activity": "Apply mitigation if fairness metrics are not met.",
+      "artifacts_documentation": "mitigation action plan",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "ARCH": "A",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C"
+      },
+      "notes": "Source annotated the Chief AI Officer cell 'eventually A'. Accountability may move to this role in a later maturity stage. Cell value set to a single code; the note is not machine-checked."
+    },
+    {
+      "id": "DEV-11",
+      "stage": "Model development and training",
+      "activity": "Select the best-performing and most robust model ('champion model').",
+      "artifacts_documentation": "champion model selection document",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agents, select the champion at the system level, including its permissions and tool configuration.",
+      "raci": {
+        "DS": "R",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-12",
+      "stage": "Model development and training",
+      "activity": "Document the champion model's architecture, parameters, and training process.",
+      "artifacts_documentation": "model architecture record; training process documentation; model parameter log",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agents, record material orchestration, prompt, tool, policy, and version details as well as model information.",
+      "raci": {
+        "DS": "R",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-13",
+      "stage": "Model development and training",
+      "activity": "Tune model hyperparameters to optimize performance, fairness, and robustness.",
+      "artifacts_documentation": "hyperparameter tuning logs; fairness and robustness assessment",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Hyperparameter tuning is direct for trained models; agentic systems may instead tune prompts, policies, or workflows, which should also be recorded.",
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "MLE": "C",
+        "ARCH": "A",
+        "RISK": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-14",
+      "stage": "Model development and training",
+      "activity": "Document the optimization process.",
+      "artifacts_documentation": "optimization report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Record model optimization or equivalent changes to prompts, agent policies, and system configuration.",
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "MLE": "C",
+        "ARCH": "A",
+        "RISK": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-15",
+      "stage": "Model development and training",
+      "activity": "Apply cross-validation to ensure model generalizability and prevent overfitting.",
+      "artifacts_documentation": "cross-validation results; overfitting prevention report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Cross-validation suits conventional statistical models; generative and agentic systems may need repeated, task-specific evaluation instead.",
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "MLE": "C",
+        "ARCH": "A",
+        "COE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-16",
+      "stage": "Model development and training",
+      "activity": "Document the cross-validation methodology and results.",
+      "artifacts_documentation": "training methodology documentation",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Document cross-validation when used; record the alternative evaluation method when it is not appropriate.",
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "MLE": "C",
+        "ARCH": "A",
+        "COE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEV-17",
+      "stage": "Model development and training",
+      "activity": "Conduct a formal approval review of the selected champion model, confirming it meets all development-stage criteria.",
+      "artifacts_documentation": "signed model approval; model review meeting minutes; model validation checklist",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agentic systems, approve the complete workflow and permissions, not only the underlying model.",
+      "raci": {
+        "PO": "I",
+        "DS": "I",
+        "ARCH": "R",
+        "AIC": "I",
+        "MRC": "A"
+      },
+      "notes": "Review and approval kept as one governance gate."
+    },
+    {
+      "id": "VAL-01",
+      "stage": "Model evaluation and validation",
+      "activity": "Evaluate the champion model's performance metrics (accuracy, precision, recall, etc.) using the holdout test dataset.",
+      "artifacts_documentation": "model performance evaluation report; metric dashboard; test dataset results",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Use type-appropriate measures: predictive accuracy or calibration, generative quality or safety, and agent task completion or action safety.",
+      "raci": {
+        "PO": "C",
+        "DS": "R",
+        "MLE": "C",
+        "ARCH": "A",
+        "RISK": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "VAL-02",
+      "stage": "Model evaluation and validation",
+      "activity": "Audit model outputs for bias and fairness across relevant groups as required by policy and regulation.",
+      "artifacts_documentation": "bias and fairness audit report; group performance analysis; compliance audit memo",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For generative and agentic systems, assess group differences in content and downstream decisions or actions.",
+      "raci": {
+        "DS": "R",
+        "MLE": "C",
+        "ARCH": "A",
+        "RISK": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "VAL-03",
+      "stage": "Model evaluation and validation",
+      "activity": "Validate that model outputs and behavior align with business objectives, constraints, and acceptance criteria.",
+      "artifacts_documentation": "business acceptance testing (BAT) report; validation report; stakeholder sign-off",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Agent validation should include permitted and prohibited actions, side effects, and escalation behavior.",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "DS": "C",
+        "MLE": "C",
+        "DE": "C",
+        "ARCH": "C",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "VAL-04",
+      "stage": "Model evaluation and validation",
+      "activity": "Test model resilience to data drift, adversarial inputs, and edge cases.",
+      "artifacts_documentation": "robustness testing report; adversarial test results; stress test documentation; red team attack logs; confusion matrices",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Include adversarial inputs; for generative systems consider jailbreaks, and for agents consider prompt injection and unsafe tool use.",
+      "raci": {
+        "MLE": "R",
+        "ARCH": "A",
+        "COMP": "I",
+        "CISO": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "VAL-05",
+      "stage": "Model evaluation and validation",
+      "activity": "Document robustness results and mitigation actions.",
+      "artifacts_documentation": "mitigation action plan",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "MLE": "R",
+        "ARCH": "A",
+        "COMP": "I",
+        "CISO": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "VAL-06",
+      "stage": "Model evaluation and validation",
+      "activity": "Document how model decisions can be explained to users, auditors, and regulators.",
+      "artifacts_documentation": "explainability analysis report; interpretability documentation; model system card; disclaimer and assumptions memo",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Distinguish an explanation of model behavior from a trace of prompts, tool calls, or actions.",
+      "raci": {
+        "DS": "R",
+        "ARCH": "A",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C",
+        "COE": "I",
+        "AUD": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "VAL-07",
+      "stage": "Model evaluation and validation",
+      "activity": "Communicate how model decisions can be explained to users, auditors, and regulators.",
+      "artifacts_documentation": "user manual",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "DS": "C",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C",
+        "COE": "I",
+        "AUD": "I"
+      },
+      "notes": "R moved from Data Scientist to Product Owner: communicating to users, auditors and regulators is a product task."
+    },
+    {
+      "id": "VAL-08",
+      "stage": "Model evaluation and validation",
+      "activity": "Compile all testing and validation reports into a single evidence package for governance review.",
+      "artifacts_documentation": "model validation evidence package; model card",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C",
+        "COE": "I",
+        "AUD": "I",
+        "AIC": "I",
+        "MRC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "VAL-09",
+      "stage": "Model evaluation and validation",
+      "activity": "Prepare user training materials.",
+      "artifacts_documentation": "operator handbook; training curriculum; user FAQ",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "CAIO": "C",
+        "RISK": "I",
+        "COMP": "I",
+        "COE": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "VAL-10",
+      "stage": "Model evaluation and validation",
+      "activity": "Submit the complete evidence package for governance approval.",
+      "artifacts_documentation": "deployment approval form; staff training certification",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "I",
+        "PO": "R",
+        "CAIO": "C",
+        "COE": "C",
+        "AUD": "I",
+        "AIC": "I",
+        "MRC": "A"
+      },
+      "notes": "Source annotated the Chief AI Officer cell 'eventually A'. Accountability may move to this role in a later maturity stage. Cell value set to a single code; the note is not machine-checked."
+    },
+    {
+      "id": "VAL-11",
+      "stage": "Model evaluation and validation",
+      "activity": "Handle external audit, regulator notification, or conformity assessment as needed.",
+      "artifacts_documentation": "conformity assessment report; compliance dossier",
+      "filter_predictive_ai_ml": "Conditional",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "External audit, notification, or conformity assessment depends on applicable law, contract, or regulator—not the AI type alone.",
+      "raci": {
+        "AAO": "I",
+        "PO": "R",
+        "CAIO": "C",
+        "COE": "C",
+        "AUD": "I",
+        "AIC": "I",
+        "MRC": "A"
+      },
+      "notes": "Source annotated the Chief AI Officer cell 'eventually A'. Accountability may move to this role in a later maturity stage. Cell value set to a single code; the note is not machine-checked."
+    },
+    {
+      "id": "DEP-01",
+      "stage": "Model deployment",
+      "activity": "Develop a detailed deployment plan covering infrastructure setup, rollback procedures, versioning, and integration points.",
+      "artifacts_documentation": "deployment plan; rollback strategy; change management plan; user impact assessment; vendor integration checklist",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agents, include safe stopping, rollback, and revocation of tool permissions in the deployment plan.",
+      "raci": {
+        "MLE": "R",
+        "ARCH": "A",
+        "PROC": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-02",
+      "stage": "Model deployment",
+      "activity": "Set up the production environment for model deployment, including hardware, software, and cloud infrastructure.",
+      "artifacts_documentation": "configuration scripts; deployment environment checklist; security hardening report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "MLE": "R",
+        "DE": "C",
+        "ARCH": "C",
+        "ITOM": "A",
+        "PROC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-03",
+      "stage": "Model deployment",
+      "activity": "Validate the production environment for model deployment.",
+      "artifacts_documentation": "environment validation report; vendor readiness assessment",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "MLE": "R",
+        "DE": "C",
+        "ARCH": "C",
+        "ITOM": "A",
+        "PROC": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-04",
+      "stage": "Model deployment",
+      "activity": "Provision model serving infrastructure (containers, servers, orchestration), including its configuration.",
+      "artifacts_documentation": "configuration files; deployment scripts; model serving architecture",
+      "filter_predictive_ai_ml": "Conditional",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Applies when the project manages model-serving infrastructure; otherwise retain relevant provider configuration and assurance evidence.",
+      "raci": {
+        "PO": "I",
+        "MLE": "R",
+        "ARCH": "C",
+        "ITOM": "A"
+      },
+      "notes": "Source verbs 'build and configure' merged under the single verb 'provision'."
+    },
+    {
+      "id": "DEP-05",
+      "stage": "Model deployment",
+      "activity": "Document the model serving infrastructure setup.",
+      "artifacts_documentation": "infrastructure setup documentation",
+      "filter_predictive_ai_ml": "Conditional",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Applies to organization-managed model-serving infrastructure; for a hosted service, document the provider arrangement and available evidence.",
+      "raci": {
+        "PO": "I",
+        "MLE": "R",
+        "ARCH": "C",
+        "ITOM": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-06",
+      "stage": "Model deployment",
+      "activity": "Establish real-time monitoring, logging, and alerting systems for model performance and system health.",
+      "artifacts_documentation": "monitoring setup documentation; logging configuration; alerting protocols; monitoring dashboard",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agents, monitor tool calls and executed actions; for generative systems, monitor output safety as well as service health.",
+      "raci": {
+        "MLE": "C",
+        "ARCH": "A",
+        "ITOM": "R",
+        "RISK": "C",
+        "CISO": "C",
+        "AUD": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-07",
+      "stage": "Model deployment",
+      "activity": "Package the validated model as a deployable artifact.",
+      "artifacts_documentation": "deployed model artifact",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "MLE": "R",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-08",
+      "stage": "Model deployment",
+      "activity": "Configure API endpoints for integration.",
+      "artifacts_documentation": "API documentation; endpoint configuration record",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "MLE": "R",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-09",
+      "stage": "Model deployment",
+      "activity": "Release the model into production following deployment protocols and change management procedures.",
+      "artifacts_documentation": "deployment logs; change management records; deployment approval; production release checklist",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "C",
+        "MLE": "R",
+        "ARCH": "C",
+        "ITOM": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-10",
+      "stage": "Model deployment",
+      "activity": "Integrate the deployed model with business workflows, databases, and IT systems.",
+      "artifacts_documentation": "interface documentation",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Agent integrations can create action pathways; ensure these are limited to approved systems and permissions.",
+      "raci": {
+        "MLE": "R",
+        "DE": "C",
+        "ARCH": "A",
+        "ITOM": "C",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-11",
+      "stage": "Model deployment",
+      "activity": "Validate the integration of the deployed model.",
+      "artifacts_documentation": "integration test results; user acceptance test (UAT) report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "MLE": "R",
+        "DE": "C",
+        "ARCH": "A",
+        "ITOM": "C",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-12",
+      "stage": "Model deployment",
+      "activity": "Deploy tools to monitor model performance, data drift, system health, and security events with automated alerts.",
+      "artifacts_documentation": "monitoring dashboard; alert configuration; monitoring logs; anomaly detection report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "MLE": "R",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-13",
+      "stage": "Model deployment",
+      "activity": "Implement security, privacy, and compliance controls for access, encryption, and audit trails.",
+      "artifacts_documentation": "user permissions documentation",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agents, include least-privilege access, scoped credentials, action limits, and revocation.",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "ITOM": "C",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C",
+        "CISO": "C",
+        "PROC": "I",
+        "AUD": "I",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-14",
+      "stage": "Model deployment",
+      "activity": "Verify the security, privacy, and compliance controls for access, encryption, and audit trails.",
+      "artifacts_documentation": "security assessment report; AI control compliance checklist; vendor compliance report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "ITOM": "C",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C",
+        "CISO": "C",
+        "PROC": "I",
+        "AUD": "I",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-15",
+      "stage": "Model deployment",
+      "activity": "Develop APIs or integration points for model access and use.",
+      "artifacts_documentation": "endpoint test results",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "I",
+        "MLE": "R",
+        "DE": "C",
+        "ARCH": "A",
+        "ITOM": "C",
+        "PROC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-16",
+      "stage": "Model deployment",
+      "activity": "Document the APIs and integration points for model access and use.",
+      "artifacts_documentation": "API documentation; integration guide",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "I",
+        "MLE": "R",
+        "DE": "C",
+        "ARCH": "A",
+        "ITOM": "C",
+        "PROC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-17",
+      "stage": "Model deployment",
+      "activity": "Verify that vendor documentation is complete.",
+      "artifacts_documentation": "vendor documentation",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Especially relevant to hosted foundation models and third-party agent or tool providers; check version, limitations, data use, and incident terms.",
+      "raci": {
+        "PO": "I",
+        "MLE": "R",
+        "DE": "C",
+        "ARCH": "A",
+        "ITOM": "C",
+        "PROC": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-18",
+      "stage": "Model deployment",
+      "activity": "Implement version control for models, code, and deployment artifacts.",
+      "artifacts_documentation": "version control logs; repository records; vendor compliance check",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Version prompts, retrieval indexes, policies, tool configurations, and workflows as well as models and code where used.",
+      "raci": {
+        "PO": "C",
+        "MLE": "R",
+        "DE": "C",
+        "ARCH": "A",
+        "PROC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-19",
+      "stage": "Model deployment",
+      "activity": "Document the versioning policy.",
+      "artifacts_documentation": "versioning policy",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "C",
+        "MLE": "R",
+        "DE": "C",
+        "ARCH": "A",
+        "PROC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-20",
+      "stage": "Model deployment",
+      "activity": "Verify operational readiness, including infrastructure, personnel, access rights, and monitoring tools for handover.",
+      "artifacts_documentation": "operational readiness checklist; handover package; training completion logs; SOPs for model use",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agentic systems, include permissions, human escalation, and recovery responsibilities in the readiness check.",
+      "raci": {
+        "AAO": "R",
+        "DS": "C",
+        "MLE": "C",
+        "ITOM": "A",
+        "CAIO": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "DEP-21",
+      "stage": "Model deployment",
+      "activity": "Execute the final deployment of the model into the live production environment as per the approved plan.",
+      "artifacts_documentation": "stage deployment logs; go-live approvals; change management records; production deployment report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "I",
+        "PO": "C",
+        "MLE": "R",
+        "ARCH": "C",
+        "ITOM": "A",
+        "AUD": "I",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-01",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Conduct post-deployment validation to confirm model stability and performance in production.",
+      "artifacts_documentation": "post-deployment verification report; performance benchmarking; stability assessment",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "C",
+        "MLE": "R",
+        "RISK": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-02",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Continuously monitor model accuracy, latency, and key metrics in the production environment.",
+      "artifacts_documentation": "performance monitoring dashboard; periodic performance report; ROI realization report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Monitor type-appropriate outcomes: prediction performance, generated-output quality and safety, or agent task and action outcomes.",
+      "raci": {
+        "AAO": "A",
+        "DS": "C",
+        "MLE": "R",
+        "ITOM": "C",
+        "RISK": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-03",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Detect data drift or model degradation that may impact performance.",
+      "artifacts_documentation": "data drift report; drift detection analysis",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Drift may involve data or model changes, user context, provider updates, or changes to tools and operating environments.",
+      "raci": {
+        "PO": "A",
+        "DS": "C",
+        "MLE": "R",
+        "RISK": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-04",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Document the detected data drift or model degradation.",
+      "artifacts_documentation": "model degradation log",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "A",
+        "DS": "C",
+        "MLE": "R",
+        "RISK": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-05",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Trigger alerts when data drift or model degradation is detected.",
+      "artifacts_documentation": "alert record",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "A",
+        "DS": "C",
+        "MLE": "R",
+        "RISK": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-06",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Collect user feedback for continuous improvement.",
+      "artifacts_documentation": "user feedback log; support ticket analysis; user experience report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "DS": "C",
+        "ITOM": "C",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-07",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Document edge cases and unexpected model behaviors for continuous improvement.",
+      "artifacts_documentation": "edge case documentation",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Capture relevant output failures and agent actions or side effects, subject to privacy and retention controls.",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "DS": "C",
+        "ITOM": "C",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-08",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Conduct scheduled audits of model performance, compliance, and ethical standards.",
+      "artifacts_documentation": "compliance control audit; red team re-test report; threat model update",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "C",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C",
+        "CISO": "C",
+        "COE": "I",
+        "AUD": "R",
+        "AIC": "A",
+        "MRC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-09",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Document audit findings and actions.",
+      "artifacts_documentation": "AI audit report; audit log",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "I",
+        "CAIO": "I",
+        "RISK": "I",
+        "COMP": "I",
+        "CISO": "I",
+        "COE": "I",
+        "AUD": "R",
+        "AIC": "A",
+        "MRC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-10",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Maintain operational runbooks, the model registry, and documentation of all changes, incidents, and retraining.",
+      "artifacts_documentation": "updated runbook; change log; model registry; version history; training material",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agents, include tool permissions, escalation, stop and recovery steps, and configuration changes in operational documentation.",
+      "raci": {
+        "PO": "C",
+        "MLE": "R",
+        "DE": "C",
+        "ARCH": "A",
+        "CAIO": "C",
+        "COMP": "C",
+        "COE": "I",
+        "AUD": "I"
+      },
+      "notes": "Source verbs 'maintain and update' merged under the single verb 'maintain'."
+    },
+    {
+      "id": "OPS-11",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Apply security patches to the AI system and supporting infrastructure.",
+      "artifacts_documentation": "patch management log",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "I",
+        "ITOM": "R",
+        "CISO": "C",
+        "COE": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-12",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Verify the applied security patches.",
+      "artifacts_documentation": "vulnerability remediation report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "I",
+        "ITOM": "R",
+        "CISO": "C",
+        "COE": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-13",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Document the security updates.",
+      "artifacts_documentation": "security update record",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "I",
+        "ITOM": "R",
+        "CISO": "C",
+        "COE": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-14",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Record model decisions and actions for traceability.",
+      "artifacts_documentation": "decision log; access log; audit trail",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "For agents, capture actions and tool calls; for all types, control the logging and retention of sensitive inputs.",
+      "raci": {
+        "PO": "I",
+        "MLE": "R",
+        "ARCH": "A",
+        "COMP": "C",
+        "DPO": "C",
+        "CISO": "C",
+        "COE": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-15",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Audit recorded model decisions and actions for regulatory compliance.",
+      "artifacts_documentation": "compliance monitoring report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "I",
+        "MLE": "R",
+        "ARCH": "A",
+        "COMP": "C",
+        "DPO": "C",
+        "CISO": "C",
+        "COE": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-16",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Retrain or update models as needed to address drift, improve performance, or incorporate new data.",
+      "artifacts_documentation": "retraining log; updated model documentation; performance improvement report; retraining trigger record",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Retraining applies when model weights or training data are updated; agentic or API-based systems may instead need review of prompts, tools, policies, or provider changes.",
+      "raci": {
+        "DS": "R",
+        "MLE": "C",
+        "DE": "C",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-17",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Analyze feedback and monitoring results to identify new risks or issues.",
+      "artifacts_documentation": "feedback analysis report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "DS": "C",
+        "MLE": "C",
+        "RISK": "C",
+        "COE": "C",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-18",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Mitigate the identified new risks or issues.",
+      "artifacts_documentation": "risk mitigation log",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "DS": "C",
+        "MLE": "C",
+        "RISK": "C",
+        "COE": "C",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-19",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Document the actions taken to address new risks or issues.",
+      "artifacts_documentation": "incident response record",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "DS": "C",
+        "MLE": "C",
+        "RISK": "C",
+        "COE": "C",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-20",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Investigate alerts or failures according to the incident response plan.",
+      "artifacts_documentation": "root cause analysis report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "MLE": "R",
+        "ITOM": "A",
+        "RISK": "C",
+        "COE": "C",
+        "AUD": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-21",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Resolve alerts or failures according to the incident response plan.",
+      "artifacts_documentation": "incident resolution memo",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "MLE": "R",
+        "ITOM": "A",
+        "RISK": "C",
+        "COE": "C",
+        "AUD": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-22",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Document alerts or failures and their handling.",
+      "artifacts_documentation": "incident response log",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "MLE": "R",
+        "ITOM": "A",
+        "RISK": "C",
+        "COE": "C",
+        "AUD": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-23",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Periodically review monitoring data and audit results to drive continuous improvement.",
+      "artifacts_documentation": "system review report; improvement action plan",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "C",
+        "DS": "C",
+        "MLE": "R",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-24",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Document the review outcomes.",
+      "artifacts_documentation": "continuous improvement log",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "C",
+        "DS": "C",
+        "MLE": "R",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "OPS-25",
+      "stage": "Model operation, monitoring and maintenance",
+      "activity": "Present consolidated reports on performance, risks, incidents, and audits to the governance body for strategic review.",
+      "artifacts_documentation": "quarterly business review; AI performance scorecard; governance report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "CAIO": "C",
+        "RISK": "C",
+        "COMP": "C",
+        "COE": "C",
+        "AUD": "I",
+        "AIC": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "RTN-01",
+      "stage": "Model retraining and updates",
+      "activity": "Formally confirm that a predefined trigger for retraining has been met (e.g., performance drop, data drift).",
+      "artifacts_documentation": "trigger definition document; performance monitoring log; alert record; threshold configuration matrix",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Retraining triggers apply where a model is retrained; agent updates may instead involve prompts, tools, policies, or provider changes and still require change review.",
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "ARCH": "A",
+        "CAIO": "I",
+        "RISK": "C"
+      },
+      "notes": "Source verbs 'identify and confirm' merged under the single verb 'confirm'."
+    },
+    {
+      "id": "RTN-02",
+      "stage": "Model retraining and updates",
+      "activity": "Collect new data samples relevant to the updated model context.",
+      "artifacts_documentation": "data collection log; consent record",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Collect samples for retraining, fine-tuning, or test refresh; do not assume access to a provider's foundation-model training corpus.",
+      "raci": {
+        "PO": "I",
+        "DO": "C",
+        "DS": "R",
+        "DE": "C",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "RTN-03",
+      "stage": "Model retraining and updates",
+      "activity": "Validate the new data samples.",
+      "artifacts_documentation": "new annotated dataset",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Validate data used for retraining, fine-tuning, or refreshed evaluation; agent systems may need validation of updated task or context data.",
+      "raci": {
+        "PO": "I",
+        "DO": "C",
+        "DS": "R",
+        "DE": "C",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "RTN-04",
+      "stage": "Model retraining and updates",
+      "activity": "Document the data quality of the new data samples.",
+      "artifacts_documentation": "data quality report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Document quality for the new dataset when one is used; provider-controlled training data may require separate evidence.",
+      "raci": {
+        "PO": "I",
+        "DO": "C",
+        "DS": "R",
+        "DE": "C",
+        "ARCH": "A"
+      },
+      "notes": null
+    },
+    {
+      "id": "RTN-05",
+      "stage": "Model retraining and updates",
+      "activity": "Retrain a new model version ('challenger') on updated data.",
+      "artifacts_documentation": "retraining needs assessment; retraining log; updated model file; training report",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Applies when a challenger model is retrained; an agent update may instead change prompts, tools, policies, or orchestration.",
+      "raci": {
+        "PO": "I",
+        "DO": "C",
+        "DS": "R",
+        "DE": "C",
+        "ARCH": "A",
+        "RISK": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "RTN-06",
+      "stage": "Model retraining and updates",
+      "activity": "Perform initial validation of the challenger model to confirm improved performance.",
+      "artifacts_documentation": "risk and impact assessment",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "For agents, validate the updated system and action policy, not only the underlying challenger model.",
+      "raci": {
+        "PO": "I",
+        "DO": "C",
+        "DS": "R",
+        "DE": "C",
+        "ARCH": "A",
+        "RISK": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "RTN-07",
+      "stage": "Model retraining and updates",
+      "activity": "Re-run evaluation tests (performance, fairness, robustness) on the challenger model to ensure no new biases or vulnerabilities.",
+      "artifacts_documentation": "regression test report; performance comparison; fairness and robustness validation",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "For agents, include task behavior, action safety, and vulnerabilities in regression testing when the system changes.",
+      "raci": {
+        "DS": "R",
+        "MLE": "C",
+        "ARCH": "A",
+        "RISK": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "RTN-08",
+      "stage": "Model retraining and updates",
+      "activity": "Deploy new and old model versions in parallel or to a subset of live traffic for A/B testing.",
+      "artifacts_documentation": "A/B test plan",
+      "filter_predictive_ai_ml": "Conditional",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Applies when parallel or A/B testing is selected; agent comparisons should include action outcomes and safety, not just response quality.",
+      "raci": {
+        "PO": "I",
+        "DS": "C",
+        "MLE": "R",
+        "ARCH": "A",
+        "ITOM": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "RTN-09",
+      "stage": "Model retraining and updates",
+      "activity": "Compare the real-world performance of the new and old model versions.",
+      "artifacts_documentation": "test results; performance comparison report; user impact assessment",
+      "filter_predictive_ai_ml": "Conditional",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Applies when comparing versions in parallel; compare system outcomes and side effects as well as model performance.",
+      "raci": {
+        "PO": "I",
+        "DS": "C",
+        "MLE": "R",
+        "ARCH": "A",
+        "ITOM": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "RTN-10",
+      "stage": "Model retraining and updates",
+      "activity": "Roll out the updated model incrementally using canary or blue/green deployment to minimize risk.",
+      "artifacts_documentation": "rollout plan; deployment log; rollback procedure",
+      "filter_predictive_ai_ml": "Conditional",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Applies when a staged rollout is selected; agentic changes also need a safe stop and rollback path.",
+      "raci": {
+        "PO": "I",
+        "MLE": "C",
+        "ARCH": "A",
+        "ITOM": "R"
+      },
+      "notes": null
+    },
+    {
+      "id": "RTN-11",
+      "stage": "Model retraining and updates",
+      "activity": "Document the incremental rollout process.",
+      "artifacts_documentation": "incremental deployment report",
+      "filter_predictive_ai_ml": "Conditional",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Applies when an incremental or canary rollout is used.",
+      "raci": {
+        "PO": "I",
+        "MLE": "C",
+        "ARCH": "A",
+        "ITOM": "R"
+      },
+      "notes": null
+    },
+    {
+      "id": "RTN-12",
+      "stage": "Model retraining and updates",
+      "activity": "Record all retraining activities, model changes, and observed improvements for traceability and compliance.",
+      "artifacts_documentation": "version change log; updated model card; improvement summary; retraining documentation",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Record model changes and, for generative or agentic systems, material prompt, policy, tool, and provider-version changes.",
+      "raci": {
+        "PO": "I",
+        "DS": "R",
+        "MLE": "A",
+        "ARCH": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "RTN-13",
+      "stage": "Model retraining and updates",
+      "activity": "Conduct a final governance review to approve the challenger model as the new production champion.",
+      "artifacts_documentation": "signed model promotion approval; governance review minutes",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "For agentic systems, approval should cover the updated agent configuration and action boundaries, not only the model.",
+      "raci": {
+        "AAO": "I",
+        "PO": "R",
+        "CAIO": "C",
+        "RISK": "C",
+        "AUD": "I",
+        "AIC": "A"
+      },
+      "notes": "Source annotated the Chief AI Officer cell 'eventually A'. Accountability may move to this role in a later maturity stage. Cell value set to a single code; the note is not machine-checked."
+    },
+    {
+      "id": "RTN-14",
+      "stage": "Model retraining and updates",
+      "activity": "Retire the previous model version.",
+      "artifacts_documentation": "model retirement record",
+      "filter_predictive_ai_ml": "Conditional",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Applies when a previous production version is replaced; agent versions may also include prompts, tools, policies, and credentials.",
+      "raci": {
+        "AAO": "I",
+        "PO": "C",
+        "MLE": "R",
+        "ARCH": "A"
+      },
+      "notes": "R moved from Product Owner to AI/ML Engineer and A from the AI Committee to AI Architect: retiring a version is a technical action, the governance approval is the preceding activity."
+    },
+    {
+      "id": "RET-01",
+      "stage": "Model retirement",
+      "activity": "Develop a detailed decommissioning/end-of-life plan, including timeline, technical steps, responsibilities, and data handling.",
+      "artifacts_documentation": "decommissioning plan; approval record; vendor offboarding plan; transition checklist",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "C",
+        "MLE": "C",
+        "ARCH": "R",
+        "RISK": "C",
+        "COMP": "C",
+        "PROC": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "RET-02",
+      "stage": "Model retirement",
+      "activity": "Inform stakeholders about the decommissioning process, timelines, and impacts.",
+      "artifacts_documentation": "communication plan; decommissioning announcement",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "DS": "C",
+        "ARCH": "C",
+        "COMP": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "RET-03",
+      "stage": "Model retirement",
+      "activity": "Document decommissioning communications.",
+      "artifacts_documentation": "stakeholder notification record",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "DS": "C",
+        "ARCH": "C",
+        "COMP": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "RET-04",
+      "stage": "Model retirement",
+      "activity": "Remove the AI model from production, including disabling its API endpoints.",
+      "artifacts_documentation": "change management record",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Disable endpoints and integrations; for agents, also revoke credentials and scheduled actions.",
+      "raci": {
+        "PO": "I",
+        "MLE": "A",
+        "ITOM": "R"
+      },
+      "notes": null
+    },
+    {
+      "id": "RET-05",
+      "stage": "Model retirement",
+      "activity": "Dismantle the infrastructure associated with the AI model.",
+      "artifacts_documentation": "infrastructure dismantling report",
+      "filter_predictive_ai_ml": "Conditional",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Applies to organization-managed infrastructure; otherwise confirm provider offboarding and data or service termination.",
+      "raci": {
+        "PO": "I",
+        "MLE": "A",
+        "ITOM": "R"
+      },
+      "notes": null
+    },
+    {
+      "id": "RET-06",
+      "stage": "Model retirement",
+      "activity": "Document the decommissioning actions.",
+      "artifacts_documentation": "technical decommissioning log",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "I",
+        "MLE": "A",
+        "ITOM": "R"
+      },
+      "notes": null
+    },
+    {
+      "id": "RET-07",
+      "stage": "Model retirement",
+      "activity": "Archive relevant models, code, and datasets per organizational and regulatory requirements.",
+      "artifacts_documentation": "data inventory; storage compliance report; vendor archiving checklist",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Retention decisions may cover models, fine-tuned weights, prompts, logs, datasets, tools, and related records.",
+      "raci": {
+        "PO": "A",
+        "MLE": "R",
+        "ARCH": "C",
+        "ITOM": "C",
+        "PROC": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "RET-08",
+      "stage": "Model retirement",
+      "activity": "Document the archiving.",
+      "artifacts_documentation": "archive log",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "A",
+        "MLE": "R",
+        "ARCH": "C",
+        "ITOM": "C",
+        "PROC": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "RET-09",
+      "stage": "Model retirement",
+      "activity": "Verify that data and models are retained or deleted according to legal, regulatory, and internal policies.",
+      "artifacts_documentation": "data retention compliance checklist; deletion certificate; retention policy review",
+      "filter_predictive_ai_ml": "Conditional",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Retention and deletion depend on legal, contractual, privacy, and hold requirements; consider provider copies, prompts, outputs, and logs.",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "MLE": "C",
+        "COMP": "C",
+        "DPO": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "RET-10",
+      "stage": "Model retirement",
+      "activity": "Document retention and deletion compliance.",
+      "artifacts_documentation": "audit trail",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Document the retention or deletion decisions made and the evidence supporting them.",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "MLE": "C",
+        "COMP": "C",
+        "DPO": "C"
+      },
+      "notes": null
+    },
+    {
+      "id": "RET-11",
+      "stage": "Model retirement",
+      "activity": "Document key insights, challenges, and best practices from the AI system's lifecycle for future initiatives.",
+      "artifacts_documentation": "lessons learned report; post-mortem analysis; best practices documentation",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "MLE": "C",
+        "ARCH": "C",
+        "CAIO": "C",
+        "RISK": "I",
+        "COMP": "I",
+        "COE": "C",
+        "AIC": "I"
+      },
+      "notes": "Source verbs 'capture and document' merged under the single verb 'document'."
+    },
+    {
+      "id": "RET-12",
+      "stage": "Model retirement",
+      "activity": "Securely delete or destroy sensitive data.",
+      "artifacts_documentation": "data destruction certificate; vendor destruction certificate",
+      "filter_predictive_ai_ml": "Conditional",
+      "filter_generative_ai": "Conditional",
+      "filter_agentic_ai": "Conditional",
+      "explanation": "Applies where sensitive data should be destroyed; preserve records subject to legal or retention holds.",
+      "raci": {
+        "PO": "C",
+        "DO": "A",
+        "MLE": "R",
+        "COMP": "C",
+        "COE": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "RET-13",
+      "stage": "Model retirement",
+      "activity": "Verify that no unauthorized access to the data is possible after decommissioning.",
+      "artifacts_documentation": "compliance audit",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": "Revoke credentials, API keys, scheduled jobs, and integrations; this is especially important for agentic systems.",
+      "raci": {
+        "PO": "C",
+        "DO": "A",
+        "MLE": "R",
+        "COMP": "C",
+        "COE": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "RET-14",
+      "stage": "Model retirement",
+      "activity": "Document the data disposal process.",
+      "artifacts_documentation": "disposal log",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "PO": "C",
+        "DO": "A",
+        "MLE": "R",
+        "COMP": "C",
+        "COE": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "RET-15",
+      "stage": "Model retirement",
+      "activity": "Document all decommissioning activities, including data and model disposal, for audit and compliance purposes.",
+      "artifacts_documentation": "decommissioning report; disposal documentation; audit trail; compliance review",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "A",
+        "MLE": "R",
+        "COMP": "C",
+        "AUD": "I"
+      },
+      "notes": null
+    },
+    {
+      "id": "RET-16",
+      "stage": "Model retirement",
+      "activity": "Present the final decommissioning report, including evidence of data disposal and archiving, to the governance body for project closure.",
+      "artifacts_documentation": "final project closure report; signed approval; decommissioning evidence pack",
+      "filter_predictive_ai_ml": "Yes",
+      "filter_generative_ai": "Yes",
+      "filter_agentic_ai": "Yes",
+      "explanation": null,
+      "raci": {
+        "AAO": "I",
+        "PO": "R",
+        "MLE": "C",
+        "CAIO": "C",
+        "COE": "I",
+        "AUD": "I",
+        "AIC": "A"
+      },
+      "notes": "Source annotated the Chief AI Officer cell 'eventually A'. Accountability may move to this role in a later maturity stage. Cell value set to a single code; the note is not machine-checked."
+    }
+  ],
+  "governance_responsibilities": [
+    {
+      "id": "GOV-01",
+      "responsibility": "Define and communicate organizational AI governance authorities and decision rights",
+      "raci": {
+        "CAIO": "R",
+        "AIC": "C",
+        "BOARD": "A"
+      },
+      "legacy": {
+        "a": "C-suite/Board",
+        "r": "Chief AI Officer",
+        "c": "Senior Leadership Team",
+        "i": "AI users"
+      },
+      "mapping_note": "C-suite/Board mapped to Board of Directors for A. Senior Leadership Team mapped to AI Committee. 'AI users' is not a role and is dropped."
+    },
+    {
+      "id": "GOV-02",
+      "responsibility": "Review and approve AI Assessment Framework (AIAF) compliance documentation",
+      "raci": {
+        "CAIO": "A",
+        "COMP": "R"
+      },
+      "legacy": {
+        "a": "Chief AI Officer",
+        "r": "Chief AI Officer",
+        "c": "Legal/Compliance",
+        "i": "AI users"
+      },
+      "mapping_note": "Legacy A and R were both the Chief AI Officer. R moved to the AI Compliance Manager, who reviews; the Chief AI Officer approves. Legal/Compliance mapped to AI Compliance Manager."
+    },
+    {
+      "id": "GOV-03",
+      "responsibility": "Document risk ownership for each AI solution including risk management, business continuity, appeals processes, and evidence-based decision protocols",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "CAIO": "C",
+        "RISK": "C",
+        "BOARD": "I"
+      },
+      "legacy": {
+        "a": "AI Product Director",
+        "r": "AI Product Managers, Chief AI Officer",
+        "c": "Risk Management Team",
+        "i": "C-suite/Board"
+      },
+      "mapping_note": "AI Product Director mapped to AI Asset Owner, AI Product Managers to Product Owner, Risk Management Team to AI Risk Manager. The legacy R named two roles; one R kept (Product Owner) and the Chief AI Officer moved to C."
+    },
+    {
+      "id": "GOV-04",
+      "responsibility": "Maintain auditable records of all AI risk management decisions and rationales",
+      "raci": {
+        "PO": "C",
+        "CAIO": "I",
+        "RISK": "A",
+        "COMP": "R"
+      },
+      "legacy": {
+        "a": "Chief Risk Officer",
+        "r": "AI Product Managers, Compliance Officers",
+        "c": "-",
+        "i": "Chief AI Officer"
+      },
+      "mapping_note": "Chief Risk Officer mapped to AI Risk Manager. The legacy R named two roles (AI Product Managers, Compliance Officers); one R kept (AI Compliance Manager) and the Product Owner moved to C."
+    },
+    {
+      "id": "GOV-05",
+      "responsibility": "Publish quarterly transparency reports for high-risk AI systems detailing use cases, performance metrics, governance controls and incident reports",
+      "raci": {
+        "PO": "C",
+        "CAIO": "R",
+        "AIC": "A"
+      },
+      "legacy": {
+        "a": "Chief Communications Officer",
+        "r": "Chief AI Officer",
+        "c": "AI Product Teams",
+        "i": "AI users"
+      },
+      "mapping_note": "Chief Communications Officer has no counterpart in the 18 roles. A mapped to the AI Committee, which approves publication."
+    },
+    {
+      "id": "GOV-06",
+      "responsibility": "Develop and implement AI risk management training programs for all employees",
+      "raci": {
+        "CAIO": "A",
+        "COE": "R"
+      },
+      "legacy": {
+        "a": "Chief Learning Officer",
+        "r": "Chief AI Officer, HR Training Team",
+        "c": null,
+        "i": "AI users"
+      },
+      "mapping_note": "Chief Learning Officer and HR Training Team have no counterpart. R mapped to the AI Center of Excellence, which provides training. The legacy R also named the Chief AI Officer, who becomes A."
+    },
+    {
+      "id": "GOV-07",
+      "responsibility": "Approve annual budget allocations for responsible AI initiatives including ethics advisory services",
+      "raci": {
+        "AAO": "C",
+        "CAIO": "R",
+        "AIC": "A"
+      },
+      "legacy": {
+        "a": "CFO",
+        "r": "Chief AI Officer",
+        "c": "AI Product Directors",
+        "i": "-"
+      },
+      "mapping_note": "CFO has no counterpart. A mapped to the AI Committee, which approves major AI investments. AI Product Directors mapped to AI Asset Owner."
+    },
+    {
+      "id": "GOV-08",
+      "responsibility": "Provide implementation toolkits and training for ethical AI development practices",
+      "raci": {
+        "MLE": "I",
+        "CAIO": "A",
+        "COE": "R"
+      },
+      "legacy": {
+        "a": "Chief AI Officer",
+        "r": "AI Engineering Leads",
+        "c": "-",
+        "i": "AI users"
+      },
+      "mapping_note": "AI Engineering Leads were R with the Chief AI Officer as A, a second-line A over first-line R (rule R5). R moved to the AI Center of Excellence, which provides toolkits and training; the engineers become I."
+    },
+    {
+      "id": "GOV-09",
+      "responsibility": "Implement continuous monitoring systems for AI risk indicators with automated alerts",
+      "raci": {
+        "AAO": "A",
+        "DS": "C",
+        "ITOM": "R",
+        "CAIO": "C",
+        "RISK": "C"
+      },
+      "legacy": {
+        "a": "Chief AI Officer, Chief Risk Officer",
+        "r": "AI Monitoring Team",
+        "c": "Data Scientists",
+        "i": "-"
+      },
+      "mapping_note": "The legacy A named two roles (Chief AI Officer, Chief Risk Officer). AI Monitoring Team is a first-line R, so A moved to the AI Asset Owner (rule R5); both executives become C. AI Monitoring Team mapped to IT Operation Manager."
+    },
+    {
+      "id": "GOV-10",
+      "responsibility": "Align cross-functional governance processes (cybersecurity, privacy, ethics, legal, data) with the AI governance framework",
+      "raci": {
+        "DO": "C",
+        "CAIO": "A",
+        "COMP": "C",
+        "DPO": "C",
+        "CISO": "C",
+        "AIC": "R"
+      },
+      "legacy": {
+        "a": "Chief AI Officer",
+        "r": "Cross-functional Steering Committee",
+        "c": "Domain SMEs",
+        "i": "AI users"
+      },
+      "mapping_note": "Cross-functional Steering Committee mapped to AI Committee. Domain SMEs mapped to CISO, DPO, AI Compliance Manager (legal) and Data Owner (data)."
+    },
+    {
+      "id": "GOV-11",
+      "responsibility": "Monitor and ensure compliance with all applicable AI regulations (federal/state/local)",
+      "raci": {
+        "PO": "C",
+        "CAIO": "A",
+        "COMP": "R"
+      },
+      "legacy": {
+        "a": "Chief AI Officer, General Counsel",
+        "r": "Compliance Team",
+        "c": "AI Product Teams",
+        "i": "-"
+      },
+      "mapping_note": "The legacy A named two roles (Chief AI Officer, General Counsel); one A kept. Compliance Team mapped to AI Compliance Manager."
+    },
+    {
+      "id": "GOV-12",
+      "responsibility": "Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks",
+      "raci": {
+        "CAIO": "A",
+        "AIC": "C",
+        "MRC": "R"
+      },
+      "legacy": {
+        "a": "Chief Ethics Officer",
+        "r": "AI Review Board",
+        "c": "Ethics Committee",
+        "i": "-"
+      },
+      "mapping_note": "Chief Ethics Officer has no counterpart; A mapped to the Chief AI Officer, who ensures ethical AI practices. AI Review Board mapped to AI/Model Risk Committee, Ethics Committee to AI Committee."
+    },
+    {
+      "id": "GOV-13",
+      "responsibility": "Mandate AI Review Board (AIRC) assessments for all high-risk AI projects prior to deployment",
+      "raci": {
+        "PO": "C",
+        "CAIO": "A",
+        "COMP": "R"
+      },
+      "legacy": {
+        "a": "Chief AI Officer",
+        "r": "AI Governance Manager",
+        "c": "AI Product Teams",
+        "i": "-"
+      },
+      "mapping_note": "AI Governance Manager has no counterpart; R mapped to the AI Compliance Manager."
+    },
+    {
+      "id": "GOV-14",
+      "responsibility": "Approve final risk classifications, mitigation strategies, and risk acceptance thresholds for AI projects",
+      "raci": {
+        "AIC": "A",
+        "MRC": "R",
+        "BOARD": "I"
+      },
+      "legacy": {
+        "a": "C-suite",
+        "r": "Risk Committee",
+        "c": "AI Review Board",
+        "i": "C-suite/Board"
+      },
+      "mapping_note": "C-suite mapped to AI Committee for A. Risk Committee mapped to AI/Model Risk Committee. The legacy C (AI Review Board) is the same body as R and is dropped."
+    },
+    {
+      "id": "GOV-15",
+      "responsibility": "Develop and enforce enterprise data governance standards specifically for AI training data and models",
+      "raci": {
+        "DO": "R",
+        "MLE": "C",
+        "AIC": "A"
+      },
+      "legacy": {
+        "a": "Chief Data Officer",
+        "r": "Data Governance Council",
+        "c": "AI Engineers",
+        "i": "AI users"
+      },
+      "mapping_note": "Chief Data Officer has no counterpart; A mapped to the AI Committee, which governs policies and standards. Data Governance Council mapped to Data Owner. AI Engineers mapped to AI/ML Engineer."
+    },
+    {
+      "id": "GOV-16",
+      "responsibility": "Conduct annual reviews of organizational AI governance framework effectiveness",
+      "raci": {
+        "CAIO": "I",
+        "AUD": "R",
+        "AIC": "A",
+        "BOARD": "I"
+      },
+      "legacy": {
+        "a": "Chief AI Officer",
+        "r": "Internal Audit",
+        "c": "External Auditors",
+        "i": "C-suite/Board"
+      },
+      "mapping_note": "Legacy A was the Chief AI Officer, whose own framework is being reviewed. A moved to the AI Committee to keep internal audit independent of the function it reviews. External Auditors are not a role."
+    },
+    {
+      "id": "GOV-17",
+      "responsibility": "Perform vendor due diligence for third-party AI solutions including compliance verification",
+      "raci": {
+        "AAO": "A",
+        "PROC": "R"
+      },
+      "legacy": {
+        "a": "Procurement Director",
+        "r": "Vendor Management Team",
+        "c": "-",
+        "i": "AI users"
+      },
+      "mapping_note": "Legacy A (Procurement Director) and R (Vendor Management Team) both map to AI Procurement Category Manager, which cannot hold both codes. R kept; A moved to the AI Asset Owner, who owns the third-party AI solution."
+    },
+    {
+      "id": "GOV-18",
+      "responsibility": "Enforce organizational policies regarding employee use of public AI tools",
+      "raci": {
+        "ITOM": "A",
+        "COMP": "C",
+        "CISO": "R"
+      },
+      "legacy": {
+        "a": "CIO",
+        "r": "IT Security Team",
+        "c": "Legal Department",
+        "i": "-"
+      },
+      "mapping_note": "CIO mapped to IT Operation Manager (closest first-line IT role) for A. IT Security Team mapped to CISO for R. Legal Department mapped to AI Compliance Manager."
+    },
+    {
+      "id": "GOV-19",
+      "responsibility": "Establish cross-functional AI Advisory Board with quarterly oversight meetings",
+      "raci": {
+        "BOARD": "R",
+        "CEO": "A"
+      },
+      "legacy": {
+        "a": "CEO",
+        "r": "Board of Directors",
+        "c": "-",
+        "i": "AI users"
+      },
+      "mapping_note": "Both roles are external context roles outside the 18-role model."
+    },
+    {
+      "id": "GOV-20",
+      "responsibility": "Incorporate independent AI ethics experts into governance committees",
+      "raci": {
+        "CAIO": "A",
+        "BOARD": "R"
+      },
+      "legacy": {
+        "a": "Chief Ethics Officer",
+        "r": "Nominating Committee",
+        "c": "-",
+        "i": "-"
+      },
+      "mapping_note": "Chief Ethics Officer mapped to Chief AI Officer for A. Nominating Committee is a board committee, mapped to Board of Directors for R."
+    },
+    {
+      "id": "GOV-21",
+      "responsibility": "Appoint a Chief AI Officer with enterprise-wide authority",
+      "raci": {
+        "AIC": "I",
+        "BOARD": "R",
+        "CEO": "A"
+      },
+      "legacy": {
+        "a": "CEO",
+        "r": "Board of Directors",
+        "c": "-",
+        "i": "Senior Leadership"
+      },
+      "mapping_note": "Senior Leadership mapped to AI Committee for I."
+    },
+    {
+      "id": "GOV-22",
+      "responsibility": "Conduct biannual independent audits of AI governance processes and controls",
+      "raci": {
+        "AUD": "R",
+        "AIC": "A"
+      },
+      "legacy": {
+        "a": "Chief Audit Executive",
+        "r": "Internal Audit",
+        "c": "Third-party Auditors",
+        "i": "AI users"
+      },
+      "mapping_note": "Chief Audit Executive heads the third line, and rule R4 forbids a third-line A. A moved to the AI Committee. Third-party Auditors and AI users are not roles."
+    },
+    {
+      "id": "GOV-23",
+      "responsibility": "Implement human oversight protocols for all AI systems affecting material decisions",
+      "raci": {
+        "AAO": "R",
+        "AIC": "A"
+      },
+      "legacy": {
+        "a": "Chief Operations Officer",
+        "r": "Process Owners",
+        "c": "End Users",
+        "i": "End Users"
+      },
+      "mapping_note": "Chief Operations Officer has no counterpart; A mapped to the AI Committee. Process Owners mapped to AI Asset Owner. End Users appeared in both C and I and are not a role."
+    },
+    {
+      "id": "GOV-24",
+      "responsibility": "Develop and maintain incident response playbooks for medium/high-risk AI systems",
+      "raci": {
+        "AAO": "A",
+        "PO": "C",
+        "ITOM": "R",
+        "CAIO": "C",
+        "CISO": "C"
+      },
+      "legacy": {
+        "a": "CISO",
+        "r": "AI Security Team",
+        "c": "Product Managers, Chief AI Officer",
+        "i": "-"
+      },
+      "mapping_note": "Legacy A was the CISO and R an AI Security Team (first line), a second-line A over first-line R (rule R5). A moved to the AI Asset Owner, R mapped to IT Operation Manager; the CISO becomes C."
+    },
+    {
+      "id": "GOV-25",
+      "responsibility": "Require explainability features and decision audit trails for all high-risk AI systems",
+      "raci": {
+        "AAO": "A",
+        "MLE": "R",
+        "CAIO": "C"
+      },
+      "legacy": {
+        "a": "AI Product Director, Chief AI Officer",
+        "r": "ML Engineers",
+        "c": "End Users",
+        "i": "End Users"
+      },
+      "mapping_note": "The legacy A named two roles (AI Product Director, Chief AI Officer). R is first line, so A is the AI Asset Owner (rule R5) and the Chief AI Officer becomes C."
+    },
+    {
+      "id": "GOV-26",
+      "responsibility": "Conduct mandatory benefit-risk analyses for all AI deployments with documented outcomes",
+      "raci": {
+        "AAO": "A",
+        "PO": "R",
+        "CAIO": "C",
+        "RISK": "C"
+      },
+      "legacy": {
+        "a": "Chief AI Officer, Chief Risk Manager",
+        "r": "Product Owners",
+        "c": "Subject Matter Experts",
+        "i": "-"
+      },
+      "mapping_note": "The legacy A named two roles (Chief AI Officer, Chief Risk Manager). R is first line, so A is the AI Asset Owner (rule R5); both executives become C. Subject Matter Experts are not a role."
+    },
+    {
+      "id": "GOV-27",
+      "responsibility": "Perform risk-based AI compliance audits with minimum annual frequency for high-risk systems",
+      "raci": {
+        "AUD": "R",
+        "AIC": "A"
+      },
+      "legacy": {
+        "a": "Chief AI Officer",
+        "r": "Audit Team",
+        "c": "Quality Assurance",
+        "i": "-"
+      },
+      "mapping_note": "Legacy A was the Chief AI Officer. A moved to the AI Committee to keep internal audit independent of the function it audits. Quality Assurance is not a role."
+    }
+  ]
+}

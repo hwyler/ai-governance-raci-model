@@ -1,0 +1,4352 @@
+{
+  "source_workbook": "AI_Governance_RACI_Model_v2.xlsx",
+  "source_workbook_sha256": "020a06d735c9ee44a122caeb8c213e8159808668242e3323dc965632bb08071f",
+  "sheet_name": "Governance Layer",
+  "sheet_state": "visible",
+  "dimensions": "A1:AF32",
+  "merged_ranges": [
+    "AB3:AF3",
+    "C3:J3",
+    "K3:Q3",
+    "S3:T3",
+    "U3:V3",
+    "W3:AA3"
+  ],
+  "formula_cell_count": 135,
+  "note": "cells[] is the complete lossless export (formula plus cached value). views{} regroups the same cells into tables; it adds no content.",
+  "views": {
+    "title": "RACI matrix: governance-level responsibilities",
+    "note": "The 27 responsibilities of the source overview sheet, mapped to the 18-role vocabulary plus two external context roles (Board of Directors, CEO). Legacy roles are kept on the right.",
+    "group_headers": {
+      "C3": "First line (operational management)",
+      "K3": "Second line (specialized support)",
+      "R3": "Third line",
+      "S3": "Governance bodies",
+      "U3": "External context",
+      "W3": "Rule checks",
+      "AB3": "Legacy roles in 3.1.1 and mapping"
+    },
+    "role_columns": [
+      {
+        "cell_column": "C",
+        "id": "AAO",
+        "name": "AI Asset Owner"
+      },
+      {
+        "cell_column": "D",
+        "id": "PO",
+        "name": "Product Owner"
+      },
+      {
+        "cell_column": "E",
+        "id": "DO",
+        "name": "Data Owner"
+      },
+      {
+        "cell_column": "F",
+        "id": "DS",
+        "name": "Data Scientist"
+      },
+      {
+        "cell_column": "G",
+        "id": "MLE",
+        "name": "AI/ML Engineer"
+      },
+      {
+        "cell_column": "H",
+        "id": "DE",
+        "name": "Data Engineer"
+      },
+      {
+        "cell_column": "I",
+        "id": "ARCH",
+        "name": "AI Architect"
+      },
+      {
+        "cell_column": "J",
+        "id": "ITOM",
+        "name": "IT Operation Manager"
+      },
+      {
+        "cell_column": "K",
+        "id": "CAIO",
+        "name": "Chief AI Officer"
+      },
+      {
+        "cell_column": "L",
+        "id": "RISK",
+        "name": "AI Risk Manager"
+      },
+      {
+        "cell_column": "M",
+        "id": "COMP",
+        "name": "AI Compliance Manager"
+      },
+      {
+        "cell_column": "N",
+        "id": "DPO",
+        "name": "Data Protection Officer"
+      },
+      {
+        "cell_column": "O",
+        "id": "CISO",
+        "name": "Chief Information Security Officer"
+      },
+      {
+        "cell_column": "P",
+        "id": "PROC",
+        "name": "AI Procurement Category Manager"
+      },
+      {
+        "cell_column": "Q",
+        "id": "COE",
+        "name": "AI Center of Excellence"
+      },
+      {
+        "cell_column": "R",
+        "id": "AUD",
+        "name": "AI Internal Auditor"
+      },
+      {
+        "cell_column": "S",
+        "id": "AIC",
+        "name": "AI Committee"
+      },
+      {
+        "cell_column": "T",
+        "id": "MRC",
+        "name": "AI/Model Risk Committee"
+      },
+      {
+        "cell_column": "U",
+        "id": "BOARD",
+        "name": "Board of Directors"
+      },
+      {
+        "cell_column": "V",
+        "id": "CEO",
+        "name": "Chief Executive Officer"
+      }
+    ],
+    "matrix": {
+      "header_row": 5,
+      "columns": [
+        {
+          "cell_column": "A",
+          "key": "ID"
+        },
+        {
+          "cell_column": "B",
+          "key": "Responsibility"
+        },
+        {
+          "cell_column": "C",
+          "key": "AAO"
+        },
+        {
+          "cell_column": "D",
+          "key": "PO"
+        },
+        {
+          "cell_column": "E",
+          "key": "DO"
+        },
+        {
+          "cell_column": "F",
+          "key": "DS"
+        },
+        {
+          "cell_column": "G",
+          "key": "MLE"
+        },
+        {
+          "cell_column": "H",
+          "key": "DE"
+        },
+        {
+          "cell_column": "I",
+          "key": "ARCH"
+        },
+        {
+          "cell_column": "J",
+          "key": "ITOM"
+        },
+        {
+          "cell_column": "K",
+          "key": "CAIO"
+        },
+        {
+          "cell_column": "L",
+          "key": "RISK"
+        },
+        {
+          "cell_column": "M",
+          "key": "COMP"
+        },
+        {
+          "cell_column": "N",
+          "key": "DPO"
+        },
+        {
+          "cell_column": "O",
+          "key": "CISO"
+        },
+        {
+          "cell_column": "P",
+          "key": "PROC"
+        },
+        {
+          "cell_column": "Q",
+          "key": "COE"
+        },
+        {
+          "cell_column": "R",
+          "key": "AUD"
+        },
+        {
+          "cell_column": "S",
+          "key": "AIC"
+        },
+        {
+          "cell_column": "T",
+          "key": "MRC"
+        },
+        {
+          "cell_column": "U",
+          "key": "BOARD"
+        },
+        {
+          "cell_column": "V",
+          "key": "CEO"
+        },
+        {
+          "cell_column": "W",
+          "key": "R1"
+        },
+        {
+          "cell_column": "X",
+          "key": "R2"
+        },
+        {
+          "cell_column": "Y",
+          "key": "R3"
+        },
+        {
+          "cell_column": "Z",
+          "key": "R4"
+        },
+        {
+          "cell_column": "AA",
+          "key": "R5"
+        },
+        {
+          "cell_column": "AB",
+          "key": "Legacy A"
+        },
+        {
+          "cell_column": "AC",
+          "key": "Legacy R"
+        },
+        {
+          "cell_column": "AD",
+          "key": "Legacy C"
+        },
+        {
+          "cell_column": "AE",
+          "key": "Legacy I"
+        },
+        {
+          "cell_column": "AF",
+          "key": "Mapping note"
+        }
+      ],
+      "records": [
+        {
+          "_row": 6,
+          "ID": "GOV-01",
+          "Responsibility": "Define and communicate organizational AI governance authorities and decision rights",
+          "AAO": null,
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "R",
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": "C",
+          "MRC": null,
+          "BOARD": "A",
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "C-suite/Board",
+          "Legacy R": "Chief AI Officer",
+          "Legacy C": "Senior Leadership Team",
+          "Legacy I": "AI users",
+          "Mapping note": "C-suite/Board mapped to Board of Directors for A. Senior Leadership Team mapped to AI Committee. 'AI users' is not a role and is dropped.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C6:V6,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C6:V6,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C6:V6)=COUNTIF(C6:V6,\"R\")+COUNTIF(C6:V6,\"A\")+COUNTIF(C6:V6,\"C\")+COUNTIF(C6:V6,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R6,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C6:J6,\"R\")=0,\"OK\",IF(COUNTIF(C6:J6,\"A\")+COUNTIF(S6:T6,\"A\")+COUNTIF(U6:V6,\"A\")=COUNTIF(C6:V6,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 7,
+          "ID": "GOV-02",
+          "Responsibility": "Review and approve AI Assessment Framework (AIAF) compliance documentation",
+          "AAO": null,
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "A",
+          "RISK": null,
+          "COMP": "R",
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief AI Officer",
+          "Legacy R": "Chief AI Officer",
+          "Legacy C": "Legal/Compliance",
+          "Legacy I": "AI users",
+          "Mapping note": "Legacy A and R were both the Chief AI Officer. R moved to the AI Compliance Manager, who reviews; the Chief AI Officer approves. Legal/Compliance mapped to AI Compliance Manager.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C7:V7,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C7:V7,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C7:V7)=COUNTIF(C7:V7,\"R\")+COUNTIF(C7:V7,\"A\")+COUNTIF(C7:V7,\"C\")+COUNTIF(C7:V7,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R7,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C7:J7,\"R\")=0,\"OK\",IF(COUNTIF(C7:J7,\"A\")+COUNTIF(S7:T7,\"A\")+COUNTIF(U7:V7,\"A\")=COUNTIF(C7:V7,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 8,
+          "ID": "GOV-03",
+          "Responsibility": "Document risk ownership for each AI solution including risk management, business continuity, appeals processes, and evidence-based decision protocols",
+          "AAO": "A",
+          "PO": "R",
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "C",
+          "RISK": "C",
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": "I",
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "AI Product Director",
+          "Legacy R": "AI Product Managers, Chief AI Officer",
+          "Legacy C": "Risk Management Team",
+          "Legacy I": "C-suite/Board",
+          "Mapping note": "AI Product Director mapped to AI Asset Owner, AI Product Managers to Product Owner, Risk Management Team to AI Risk Manager. The legacy R named two roles; one R kept (Product Owner) and the Chief AI Officer moved to C.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C8:V8,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C8:V8,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C8:V8)=COUNTIF(C8:V8,\"R\")+COUNTIF(C8:V8,\"A\")+COUNTIF(C8:V8,\"C\")+COUNTIF(C8:V8,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R8,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C8:J8,\"R\")=0,\"OK\",IF(COUNTIF(C8:J8,\"A\")+COUNTIF(S8:T8,\"A\")+COUNTIF(U8:V8,\"A\")=COUNTIF(C8:V8,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 9,
+          "ID": "GOV-04",
+          "Responsibility": "Maintain auditable records of all AI risk management decisions and rationales",
+          "AAO": null,
+          "PO": "C",
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "I",
+          "RISK": "A",
+          "COMP": "R",
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief Risk Officer",
+          "Legacy R": "AI Product Managers, Compliance Officers",
+          "Legacy C": "-",
+          "Legacy I": "Chief AI Officer",
+          "Mapping note": "Chief Risk Officer mapped to AI Risk Manager. The legacy R named two roles (AI Product Managers, Compliance Officers); one R kept (AI Compliance Manager) and the Product Owner moved to C.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C9:V9,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C9:V9,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C9:V9)=COUNTIF(C9:V9,\"R\")+COUNTIF(C9:V9,\"A\")+COUNTIF(C9:V9,\"C\")+COUNTIF(C9:V9,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R9,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C9:J9,\"R\")=0,\"OK\",IF(COUNTIF(C9:J9,\"A\")+COUNTIF(S9:T9,\"A\")+COUNTIF(U9:V9,\"A\")=COUNTIF(C9:V9,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 10,
+          "ID": "GOV-05",
+          "Responsibility": "Publish quarterly transparency reports for high-risk AI systems detailing use cases, performance metrics, governance controls and incident reports",
+          "AAO": null,
+          "PO": "C",
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "R",
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": "A",
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief Communications Officer",
+          "Legacy R": "Chief AI Officer",
+          "Legacy C": "AI Product Teams",
+          "Legacy I": "AI users",
+          "Mapping note": "Chief Communications Officer has no counterpart in the 18 roles. A mapped to the AI Committee, which approves publication.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C10:V10,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C10:V10,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C10:V10)=COUNTIF(C10:V10,\"R\")+COUNTIF(C10:V10,\"A\")+COUNTIF(C10:V10,\"C\")+COUNTIF(C10:V10,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R10,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C10:J10,\"R\")=0,\"OK\",IF(COUNTIF(C10:J10,\"A\")+COUNTIF(S10:T10,\"A\")+COUNTIF(U10:V10,\"A\")=COUNTIF(C10:V10,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 11,
+          "ID": "GOV-06",
+          "Responsibility": "Develop and implement AI risk management training programs for all employees",
+          "AAO": null,
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "A",
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": "R",
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief Learning Officer",
+          "Legacy R": "Chief AI Officer, HR Training Team",
+          "Legacy C": null,
+          "Legacy I": "AI users",
+          "Mapping note": "Chief Learning Officer and HR Training Team have no counterpart. R mapped to the AI Center of Excellence, which provides training. The legacy R also named the Chief AI Officer, who becomes A.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C11:V11,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C11:V11,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C11:V11)=COUNTIF(C11:V11,\"R\")+COUNTIF(C11:V11,\"A\")+COUNTIF(C11:V11,\"C\")+COUNTIF(C11:V11,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R11,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C11:J11,\"R\")=0,\"OK\",IF(COUNTIF(C11:J11,\"A\")+COUNTIF(S11:T11,\"A\")+COUNTIF(U11:V11,\"A\")=COUNTIF(C11:V11,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 12,
+          "ID": "GOV-07",
+          "Responsibility": "Approve annual budget allocations for responsible AI initiatives including ethics advisory services",
+          "AAO": "C",
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "R",
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": "A",
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "CFO",
+          "Legacy R": "Chief AI Officer",
+          "Legacy C": "AI Product Directors",
+          "Legacy I": "-",
+          "Mapping note": "CFO has no counterpart. A mapped to the AI Committee, which approves major AI investments. AI Product Directors mapped to AI Asset Owner.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C12:V12,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C12:V12,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C12:V12)=COUNTIF(C12:V12,\"R\")+COUNTIF(C12:V12,\"A\")+COUNTIF(C12:V12,\"C\")+COUNTIF(C12:V12,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R12,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C12:J12,\"R\")=0,\"OK\",IF(COUNTIF(C12:J12,\"A\")+COUNTIF(S12:T12,\"A\")+COUNTIF(U12:V12,\"A\")=COUNTIF(C12:V12,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 13,
+          "ID": "GOV-08",
+          "Responsibility": "Provide implementation toolkits and training for ethical AI development practices",
+          "AAO": null,
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": "I",
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "A",
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": "R",
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief AI Officer",
+          "Legacy R": "AI Engineering Leads",
+          "Legacy C": "-",
+          "Legacy I": "AI users",
+          "Mapping note": "AI Engineering Leads were R with the Chief AI Officer as A, a second-line A over first-line R (rule R5). R moved to the AI Center of Excellence, which provides toolkits and training; the engineers become I.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C13:V13,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C13:V13,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C13:V13)=COUNTIF(C13:V13,\"R\")+COUNTIF(C13:V13,\"A\")+COUNTIF(C13:V13,\"C\")+COUNTIF(C13:V13,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R13,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C13:J13,\"R\")=0,\"OK\",IF(COUNTIF(C13:J13,\"A\")+COUNTIF(S13:T13,\"A\")+COUNTIF(U13:V13,\"A\")=COUNTIF(C13:V13,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 14,
+          "ID": "GOV-09",
+          "Responsibility": "Implement continuous monitoring systems for AI risk indicators with automated alerts",
+          "AAO": "A",
+          "PO": null,
+          "DO": null,
+          "DS": "C",
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": "R",
+          "CAIO": "C",
+          "RISK": "C",
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief AI Officer, Chief Risk Officer",
+          "Legacy R": "AI Monitoring Team",
+          "Legacy C": "Data Scientists",
+          "Legacy I": "-",
+          "Mapping note": "The legacy A named two roles (Chief AI Officer, Chief Risk Officer). AI Monitoring Team is a first-line R, so A moved to the AI Asset Owner (rule R5); both executives become C. AI Monitoring Team mapped to IT Operation Manager.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C14:V14,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C14:V14,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C14:V14)=COUNTIF(C14:V14,\"R\")+COUNTIF(C14:V14,\"A\")+COUNTIF(C14:V14,\"C\")+COUNTIF(C14:V14,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R14,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C14:J14,\"R\")=0,\"OK\",IF(COUNTIF(C14:J14,\"A\")+COUNTIF(S14:T14,\"A\")+COUNTIF(U14:V14,\"A\")=COUNTIF(C14:V14,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 15,
+          "ID": "GOV-10",
+          "Responsibility": "Align cross-functional governance processes (cybersecurity, privacy, ethics, legal, data) with the AI governance framework",
+          "AAO": null,
+          "PO": null,
+          "DO": "C",
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "A",
+          "RISK": null,
+          "COMP": "C",
+          "DPO": "C",
+          "CISO": "C",
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": "R",
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief AI Officer",
+          "Legacy R": "Cross-functional Steering Committee",
+          "Legacy C": "Domain SMEs",
+          "Legacy I": "AI users",
+          "Mapping note": "Cross-functional Steering Committee mapped to AI Committee. Domain SMEs mapped to CISO, DPO, AI Compliance Manager (legal) and Data Owner (data).",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C15:V15,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C15:V15,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C15:V15)=COUNTIF(C15:V15,\"R\")+COUNTIF(C15:V15,\"A\")+COUNTIF(C15:V15,\"C\")+COUNTIF(C15:V15,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R15,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C15:J15,\"R\")=0,\"OK\",IF(COUNTIF(C15:J15,\"A\")+COUNTIF(S15:T15,\"A\")+COUNTIF(U15:V15,\"A\")=COUNTIF(C15:V15,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 16,
+          "ID": "GOV-11",
+          "Responsibility": "Monitor and ensure compliance with all applicable AI regulations (federal/state/local)",
+          "AAO": null,
+          "PO": "C",
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "A",
+          "RISK": null,
+          "COMP": "R",
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief AI Officer, General Counsel",
+          "Legacy R": "Compliance Team",
+          "Legacy C": "AI Product Teams",
+          "Legacy I": "-",
+          "Mapping note": "The legacy A named two roles (Chief AI Officer, General Counsel); one A kept. Compliance Team mapped to AI Compliance Manager.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C16:V16,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C16:V16,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C16:V16)=COUNTIF(C16:V16,\"R\")+COUNTIF(C16:V16,\"A\")+COUNTIF(C16:V16,\"C\")+COUNTIF(C16:V16,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R16,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C16:J16,\"R\")=0,\"OK\",IF(COUNTIF(C16:J16,\"A\")+COUNTIF(S16:T16,\"A\")+COUNTIF(U16:V16,\"A\")=COUNTIF(C16:V16,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 17,
+          "ID": "GOV-12",
+          "Responsibility": "Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks",
+          "AAO": null,
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "A",
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": "C",
+          "MRC": "R",
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief Ethics Officer",
+          "Legacy R": "AI Review Board",
+          "Legacy C": "Ethics Committee",
+          "Legacy I": "-",
+          "Mapping note": "Chief Ethics Officer has no counterpart; A mapped to the Chief AI Officer, who ensures ethical AI practices. AI Review Board mapped to AI/Model Risk Committee, Ethics Committee to AI Committee.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C17:V17,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C17:V17,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C17:V17)=COUNTIF(C17:V17,\"R\")+COUNTIF(C17:V17,\"A\")+COUNTIF(C17:V17,\"C\")+COUNTIF(C17:V17,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R17,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C17:J17,\"R\")=0,\"OK\",IF(COUNTIF(C17:J17,\"A\")+COUNTIF(S17:T17,\"A\")+COUNTIF(U17:V17,\"A\")=COUNTIF(C17:V17,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 18,
+          "ID": "GOV-13",
+          "Responsibility": "Mandate AI Review Board (AIRC) assessments for all high-risk AI projects prior to deployment",
+          "AAO": null,
+          "PO": "C",
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "A",
+          "RISK": null,
+          "COMP": "R",
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief AI Officer",
+          "Legacy R": "AI Governance Manager",
+          "Legacy C": "AI Product Teams",
+          "Legacy I": "-",
+          "Mapping note": "AI Governance Manager has no counterpart; R mapped to the AI Compliance Manager.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C18:V18,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C18:V18,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C18:V18)=COUNTIF(C18:V18,\"R\")+COUNTIF(C18:V18,\"A\")+COUNTIF(C18:V18,\"C\")+COUNTIF(C18:V18,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R18,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C18:J18,\"R\")=0,\"OK\",IF(COUNTIF(C18:J18,\"A\")+COUNTIF(S18:T18,\"A\")+COUNTIF(U18:V18,\"A\")=COUNTIF(C18:V18,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 19,
+          "ID": "GOV-14",
+          "Responsibility": "Approve final risk classifications, mitigation strategies, and risk acceptance thresholds for AI projects",
+          "AAO": null,
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": null,
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": "A",
+          "MRC": "R",
+          "BOARD": "I",
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "C-suite",
+          "Legacy R": "Risk Committee",
+          "Legacy C": "AI Review Board",
+          "Legacy I": "C-suite/Board",
+          "Mapping note": "C-suite mapped to AI Committee for A. Risk Committee mapped to AI/Model Risk Committee. The legacy C (AI Review Board) is the same body as R and is dropped.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C19:V19,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C19:V19,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C19:V19)=COUNTIF(C19:V19,\"R\")+COUNTIF(C19:V19,\"A\")+COUNTIF(C19:V19,\"C\")+COUNTIF(C19:V19,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R19,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C19:J19,\"R\")=0,\"OK\",IF(COUNTIF(C19:J19,\"A\")+COUNTIF(S19:T19,\"A\")+COUNTIF(U19:V19,\"A\")=COUNTIF(C19:V19,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 20,
+          "ID": "GOV-15",
+          "Responsibility": "Develop and enforce enterprise data governance standards specifically for AI training data and models",
+          "AAO": null,
+          "PO": null,
+          "DO": "R",
+          "DS": null,
+          "MLE": "C",
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": null,
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": "A",
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief Data Officer",
+          "Legacy R": "Data Governance Council",
+          "Legacy C": "AI Engineers",
+          "Legacy I": "AI users",
+          "Mapping note": "Chief Data Officer has no counterpart; A mapped to the AI Committee, which governs policies and standards. Data Governance Council mapped to Data Owner. AI Engineers mapped to AI/ML Engineer.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C20:V20,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C20:V20,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C20:V20)=COUNTIF(C20:V20,\"R\")+COUNTIF(C20:V20,\"A\")+COUNTIF(C20:V20,\"C\")+COUNTIF(C20:V20,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R20,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C20:J20,\"R\")=0,\"OK\",IF(COUNTIF(C20:J20,\"A\")+COUNTIF(S20:T20,\"A\")+COUNTIF(U20:V20,\"A\")=COUNTIF(C20:V20,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 21,
+          "ID": "GOV-16",
+          "Responsibility": "Conduct annual reviews of organizational AI governance framework effectiveness",
+          "AAO": null,
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "I",
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": "R",
+          "AIC": "A",
+          "MRC": null,
+          "BOARD": "I",
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief AI Officer",
+          "Legacy R": "Internal Audit",
+          "Legacy C": "External Auditors",
+          "Legacy I": "C-suite/Board",
+          "Mapping note": "Legacy A was the Chief AI Officer, whose own framework is being reviewed. A moved to the AI Committee to keep internal audit independent of the function it reviews. External Auditors are not a role.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C21:V21,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C21:V21,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C21:V21)=COUNTIF(C21:V21,\"R\")+COUNTIF(C21:V21,\"A\")+COUNTIF(C21:V21,\"C\")+COUNTIF(C21:V21,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R21,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C21:J21,\"R\")=0,\"OK\",IF(COUNTIF(C21:J21,\"A\")+COUNTIF(S21:T21,\"A\")+COUNTIF(U21:V21,\"A\")=COUNTIF(C21:V21,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 22,
+          "ID": "GOV-17",
+          "Responsibility": "Perform vendor due diligence for third-party AI solutions including compliance verification",
+          "AAO": "A",
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": null,
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": "R",
+          "COE": null,
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Procurement Director",
+          "Legacy R": "Vendor Management Team",
+          "Legacy C": "-",
+          "Legacy I": "AI users",
+          "Mapping note": "Legacy A (Procurement Director) and R (Vendor Management Team) both map to AI Procurement Category Manager, which cannot hold both codes. R kept; A moved to the AI Asset Owner, who owns the third-party AI solution.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C22:V22,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C22:V22,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C22:V22)=COUNTIF(C22:V22,\"R\")+COUNTIF(C22:V22,\"A\")+COUNTIF(C22:V22,\"C\")+COUNTIF(C22:V22,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R22,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C22:J22,\"R\")=0,\"OK\",IF(COUNTIF(C22:J22,\"A\")+COUNTIF(S22:T22,\"A\")+COUNTIF(U22:V22,\"A\")=COUNTIF(C22:V22,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 23,
+          "ID": "GOV-18",
+          "Responsibility": "Enforce organizational policies regarding employee use of public AI tools",
+          "AAO": null,
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": "A",
+          "CAIO": null,
+          "RISK": null,
+          "COMP": "C",
+          "DPO": null,
+          "CISO": "R",
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "CIO",
+          "Legacy R": "IT Security Team",
+          "Legacy C": "Legal Department",
+          "Legacy I": "-",
+          "Mapping note": "CIO mapped to IT Operation Manager (closest first-line IT role) for A. IT Security Team mapped to CISO for R. Legal Department mapped to AI Compliance Manager.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C23:V23,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C23:V23,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C23:V23)=COUNTIF(C23:V23,\"R\")+COUNTIF(C23:V23,\"A\")+COUNTIF(C23:V23,\"C\")+COUNTIF(C23:V23,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R23,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C23:J23,\"R\")=0,\"OK\",IF(COUNTIF(C23:J23,\"A\")+COUNTIF(S23:T23,\"A\")+COUNTIF(U23:V23,\"A\")=COUNTIF(C23:V23,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 24,
+          "ID": "GOV-19",
+          "Responsibility": "Establish cross-functional AI Advisory Board with quarterly oversight meetings",
+          "AAO": null,
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": null,
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": "R",
+          "CEO": "A",
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "CEO",
+          "Legacy R": "Board of Directors",
+          "Legacy C": "-",
+          "Legacy I": "AI users",
+          "Mapping note": "Both roles are external context roles outside the 18-role model.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C24:V24,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C24:V24,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C24:V24)=COUNTIF(C24:V24,\"R\")+COUNTIF(C24:V24,\"A\")+COUNTIF(C24:V24,\"C\")+COUNTIF(C24:V24,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R24,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C24:J24,\"R\")=0,\"OK\",IF(COUNTIF(C24:J24,\"A\")+COUNTIF(S24:T24,\"A\")+COUNTIF(U24:V24,\"A\")=COUNTIF(C24:V24,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 25,
+          "ID": "GOV-20",
+          "Responsibility": "Incorporate independent AI ethics experts into governance committees",
+          "AAO": null,
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "A",
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": "R",
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief Ethics Officer",
+          "Legacy R": "Nominating Committee",
+          "Legacy C": "-",
+          "Legacy I": "-",
+          "Mapping note": "Chief Ethics Officer mapped to Chief AI Officer for A. Nominating Committee is a board committee, mapped to Board of Directors for R.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C25:V25,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C25:V25,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C25:V25)=COUNTIF(C25:V25,\"R\")+COUNTIF(C25:V25,\"A\")+COUNTIF(C25:V25,\"C\")+COUNTIF(C25:V25,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R25,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C25:J25,\"R\")=0,\"OK\",IF(COUNTIF(C25:J25,\"A\")+COUNTIF(S25:T25,\"A\")+COUNTIF(U25:V25,\"A\")=COUNTIF(C25:V25,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 26,
+          "ID": "GOV-21",
+          "Responsibility": "Appoint a Chief AI Officer with enterprise-wide authority",
+          "AAO": null,
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": null,
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": "I",
+          "MRC": null,
+          "BOARD": "R",
+          "CEO": "A",
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "CEO",
+          "Legacy R": "Board of Directors",
+          "Legacy C": "-",
+          "Legacy I": "Senior Leadership",
+          "Mapping note": "Senior Leadership mapped to AI Committee for I.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C26:V26,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C26:V26,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C26:V26)=COUNTIF(C26:V26,\"R\")+COUNTIF(C26:V26,\"A\")+COUNTIF(C26:V26,\"C\")+COUNTIF(C26:V26,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R26,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C26:J26,\"R\")=0,\"OK\",IF(COUNTIF(C26:J26,\"A\")+COUNTIF(S26:T26,\"A\")+COUNTIF(U26:V26,\"A\")=COUNTIF(C26:V26,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 27,
+          "ID": "GOV-22",
+          "Responsibility": "Conduct biannual independent audits of AI governance processes and controls",
+          "AAO": null,
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": null,
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": "R",
+          "AIC": "A",
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief Audit Executive",
+          "Legacy R": "Internal Audit",
+          "Legacy C": "Third-party Auditors",
+          "Legacy I": "AI users",
+          "Mapping note": "Chief Audit Executive heads the third line, and rule R4 forbids a third-line A. A moved to the AI Committee. Third-party Auditors and AI users are not roles.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C27:V27,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C27:V27,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C27:V27)=COUNTIF(C27:V27,\"R\")+COUNTIF(C27:V27,\"A\")+COUNTIF(C27:V27,\"C\")+COUNTIF(C27:V27,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R27,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C27:J27,\"R\")=0,\"OK\",IF(COUNTIF(C27:J27,\"A\")+COUNTIF(S27:T27,\"A\")+COUNTIF(U27:V27,\"A\")=COUNTIF(C27:V27,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 28,
+          "ID": "GOV-23",
+          "Responsibility": "Implement human oversight protocols for all AI systems affecting material decisions",
+          "AAO": "R",
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": null,
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": "A",
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief Operations Officer",
+          "Legacy R": "Process Owners",
+          "Legacy C": "End Users",
+          "Legacy I": "End Users",
+          "Mapping note": "Chief Operations Officer has no counterpart; A mapped to the AI Committee. Process Owners mapped to AI Asset Owner. End Users appeared in both C and I and are not a role.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C28:V28,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C28:V28,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C28:V28)=COUNTIF(C28:V28,\"R\")+COUNTIF(C28:V28,\"A\")+COUNTIF(C28:V28,\"C\")+COUNTIF(C28:V28,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R28,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C28:J28,\"R\")=0,\"OK\",IF(COUNTIF(C28:J28,\"A\")+COUNTIF(S28:T28,\"A\")+COUNTIF(U28:V28,\"A\")=COUNTIF(C28:V28,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 29,
+          "ID": "GOV-24",
+          "Responsibility": "Develop and maintain incident response playbooks for medium/high-risk AI systems",
+          "AAO": "A",
+          "PO": "C",
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": "R",
+          "CAIO": "C",
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": "C",
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "CISO",
+          "Legacy R": "AI Security Team",
+          "Legacy C": "Product Managers, Chief AI Officer",
+          "Legacy I": "-",
+          "Mapping note": "Legacy A was the CISO and R an AI Security Team (first line), a second-line A over first-line R (rule R5). A moved to the AI Asset Owner, R mapped to IT Operation Manager; the CISO becomes C.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C29:V29,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C29:V29,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C29:V29)=COUNTIF(C29:V29,\"R\")+COUNTIF(C29:V29,\"A\")+COUNTIF(C29:V29,\"C\")+COUNTIF(C29:V29,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R29,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C29:J29,\"R\")=0,\"OK\",IF(COUNTIF(C29:J29,\"A\")+COUNTIF(S29:T29,\"A\")+COUNTIF(U29:V29,\"A\")=COUNTIF(C29:V29,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 30,
+          "ID": "GOV-25",
+          "Responsibility": "Require explainability features and decision audit trails for all high-risk AI systems",
+          "AAO": "A",
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": "R",
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "C",
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "AI Product Director, Chief AI Officer",
+          "Legacy R": "ML Engineers",
+          "Legacy C": "End Users",
+          "Legacy I": "End Users",
+          "Mapping note": "The legacy A named two roles (AI Product Director, Chief AI Officer). R is first line, so A is the AI Asset Owner (rule R5) and the Chief AI Officer becomes C.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C30:V30,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C30:V30,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C30:V30)=COUNTIF(C30:V30,\"R\")+COUNTIF(C30:V30,\"A\")+COUNTIF(C30:V30,\"C\")+COUNTIF(C30:V30,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R30,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C30:J30,\"R\")=0,\"OK\",IF(COUNTIF(C30:J30,\"A\")+COUNTIF(S30:T30,\"A\")+COUNTIF(U30:V30,\"A\")=COUNTIF(C30:V30,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 31,
+          "ID": "GOV-26",
+          "Responsibility": "Conduct mandatory benefit-risk analyses for all AI deployments with documented outcomes",
+          "AAO": "A",
+          "PO": "R",
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": "C",
+          "RISK": "C",
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": null,
+          "AIC": null,
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief AI Officer, Chief Risk Manager",
+          "Legacy R": "Product Owners",
+          "Legacy C": "Subject Matter Experts",
+          "Legacy I": "-",
+          "Mapping note": "The legacy A named two roles (Chief AI Officer, Chief Risk Manager). R is first line, so A is the AI Asset Owner (rule R5); both executives become C. Subject Matter Experts are not a role.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C31:V31,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C31:V31,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C31:V31)=COUNTIF(C31:V31,\"R\")+COUNTIF(C31:V31,\"A\")+COUNTIF(C31:V31,\"C\")+COUNTIF(C31:V31,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R31,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C31:J31,\"R\")=0,\"OK\",IF(COUNTIF(C31:J31,\"A\")+COUNTIF(S31:T31,\"A\")+COUNTIF(U31:V31,\"A\")=COUNTIF(C31:V31,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        },
+        {
+          "_row": 32,
+          "ID": "GOV-27",
+          "Responsibility": "Perform risk-based AI compliance audits with minimum annual frequency for high-risk systems",
+          "AAO": null,
+          "PO": null,
+          "DO": null,
+          "DS": null,
+          "MLE": null,
+          "DE": null,
+          "ARCH": null,
+          "ITOM": null,
+          "CAIO": null,
+          "RISK": null,
+          "COMP": null,
+          "DPO": null,
+          "CISO": null,
+          "PROC": null,
+          "COE": null,
+          "AUD": "R",
+          "AIC": "A",
+          "MRC": null,
+          "BOARD": null,
+          "CEO": null,
+          "R1": "OK",
+          "R2": "OK",
+          "R3": "OK",
+          "R4": "OK",
+          "R5": "OK",
+          "Legacy A": "Chief AI Officer",
+          "Legacy R": "Audit Team",
+          "Legacy C": "Quality Assurance",
+          "Legacy I": "-",
+          "Mapping note": "Legacy A was the Chief AI Officer. A moved to the AI Committee to keep internal audit independent of the function it audits. Quality Assurance is not a role.",
+          "_formulas": {
+            "R1": "=IF(COUNTIF(C32:V32,\"A\")=1,\"OK\",\"FAIL\")",
+            "R2": "=IF(COUNTIF(C32:V32,\"R\")=1,\"OK\",\"FAIL\")",
+            "R3": "=IF(COUNTA(C32:V32)=COUNTIF(C32:V32,\"R\")+COUNTIF(C32:V32,\"A\")+COUNTIF(C32:V32,\"C\")+COUNTIF(C32:V32,\"I\"),\"OK\",\"FAIL\")",
+            "R4": "=IF(COUNTIF(R32,\"A\")=0,\"OK\",\"FAIL\")",
+            "R5": "=IF(COUNTIF(C32:J32,\"R\")=0,\"OK\",IF(COUNTIF(C32:J32,\"A\")+COUNTIF(S32:T32,\"A\")+COUNTIF(U32:V32,\"A\")=COUNTIF(C32:V32,\"A\"),\"OK\",\"FAIL\"))"
+          }
+        }
+      ]
+    }
+  },
+  "cells": [
+    {
+      "ref": "A1",
+      "row": 1,
+      "col": "A",
+      "value": "RACI matrix: governance-level responsibilities"
+    },
+    {
+      "ref": "A2",
+      "row": 2,
+      "col": "A",
+      "value": "The 27 responsibilities of the source overview sheet, mapped to the 18-role vocabulary plus two external context roles (Board of Directors, CEO). Legacy roles are kept on the right."
+    },
+    {
+      "ref": "C3",
+      "row": 3,
+      "col": "C",
+      "value": "First line (operational management)"
+    },
+    {
+      "ref": "K3",
+      "row": 3,
+      "col": "K",
+      "value": "Second line (specialized support)"
+    },
+    {
+      "ref": "R3",
+      "row": 3,
+      "col": "R",
+      "value": "Third line"
+    },
+    {
+      "ref": "S3",
+      "row": 3,
+      "col": "S",
+      "value": "Governance bodies"
+    },
+    {
+      "ref": "U3",
+      "row": 3,
+      "col": "U",
+      "value": "External context"
+    },
+    {
+      "ref": "W3",
+      "row": 3,
+      "col": "W",
+      "value": "Rule checks"
+    },
+    {
+      "ref": "AB3",
+      "row": 3,
+      "col": "AB",
+      "value": "Legacy roles in 3.1.1 and mapping"
+    },
+    {
+      "ref": "C4",
+      "row": 4,
+      "col": "C",
+      "value": "AI Asset Owner"
+    },
+    {
+      "ref": "D4",
+      "row": 4,
+      "col": "D",
+      "value": "Product Owner"
+    },
+    {
+      "ref": "E4",
+      "row": 4,
+      "col": "E",
+      "value": "Data Owner"
+    },
+    {
+      "ref": "F4",
+      "row": 4,
+      "col": "F",
+      "value": "Data Scientist"
+    },
+    {
+      "ref": "G4",
+      "row": 4,
+      "col": "G",
+      "value": "AI/ML Engineer"
+    },
+    {
+      "ref": "H4",
+      "row": 4,
+      "col": "H",
+      "value": "Data Engineer"
+    },
+    {
+      "ref": "I4",
+      "row": 4,
+      "col": "I",
+      "value": "AI Architect"
+    },
+    {
+      "ref": "J4",
+      "row": 4,
+      "col": "J",
+      "value": "IT Operation Manager"
+    },
+    {
+      "ref": "K4",
+      "row": 4,
+      "col": "K",
+      "value": "Chief AI Officer"
+    },
+    {
+      "ref": "L4",
+      "row": 4,
+      "col": "L",
+      "value": "AI Risk Manager"
+    },
+    {
+      "ref": "M4",
+      "row": 4,
+      "col": "M",
+      "value": "AI Compliance Manager"
+    },
+    {
+      "ref": "N4",
+      "row": 4,
+      "col": "N",
+      "value": "Data Protection Officer"
+    },
+    {
+      "ref": "O4",
+      "row": 4,
+      "col": "O",
+      "value": "Chief Information Security Officer"
+    },
+    {
+      "ref": "P4",
+      "row": 4,
+      "col": "P",
+      "value": "AI Procurement Category Manager"
+    },
+    {
+      "ref": "Q4",
+      "row": 4,
+      "col": "Q",
+      "value": "AI Center of Excellence"
+    },
+    {
+      "ref": "R4",
+      "row": 4,
+      "col": "R",
+      "value": "AI Internal Auditor"
+    },
+    {
+      "ref": "S4",
+      "row": 4,
+      "col": "S",
+      "value": "AI Committee"
+    },
+    {
+      "ref": "T4",
+      "row": 4,
+      "col": "T",
+      "value": "AI/Model Risk Committee"
+    },
+    {
+      "ref": "U4",
+      "row": 4,
+      "col": "U",
+      "value": "Board of Directors"
+    },
+    {
+      "ref": "V4",
+      "row": 4,
+      "col": "V",
+      "value": "Chief Executive Officer"
+    },
+    {
+      "ref": "A5",
+      "row": 5,
+      "col": "A",
+      "value": "ID"
+    },
+    {
+      "ref": "B5",
+      "row": 5,
+      "col": "B",
+      "value": "Responsibility"
+    },
+    {
+      "ref": "C5",
+      "row": 5,
+      "col": "C",
+      "value": "AAO"
+    },
+    {
+      "ref": "D5",
+      "row": 5,
+      "col": "D",
+      "value": "PO"
+    },
+    {
+      "ref": "E5",
+      "row": 5,
+      "col": "E",
+      "value": "DO"
+    },
+    {
+      "ref": "F5",
+      "row": 5,
+      "col": "F",
+      "value": "DS"
+    },
+    {
+      "ref": "G5",
+      "row": 5,
+      "col": "G",
+      "value": "MLE"
+    },
+    {
+      "ref": "H5",
+      "row": 5,
+      "col": "H",
+      "value": "DE"
+    },
+    {
+      "ref": "I5",
+      "row": 5,
+      "col": "I",
+      "value": "ARCH"
+    },
+    {
+      "ref": "J5",
+      "row": 5,
+      "col": "J",
+      "value": "ITOM"
+    },
+    {
+      "ref": "K5",
+      "row": 5,
+      "col": "K",
+      "value": "CAIO"
+    },
+    {
+      "ref": "L5",
+      "row": 5,
+      "col": "L",
+      "value": "RISK"
+    },
+    {
+      "ref": "M5",
+      "row": 5,
+      "col": "M",
+      "value": "COMP"
+    },
+    {
+      "ref": "N5",
+      "row": 5,
+      "col": "N",
+      "value": "DPO"
+    },
+    {
+      "ref": "O5",
+      "row": 5,
+      "col": "O",
+      "value": "CISO"
+    },
+    {
+      "ref": "P5",
+      "row": 5,
+      "col": "P",
+      "value": "PROC"
+    },
+    {
+      "ref": "Q5",
+      "row": 5,
+      "col": "Q",
+      "value": "COE"
+    },
+    {
+      "ref": "R5",
+      "row": 5,
+      "col": "R",
+      "value": "AUD"
+    },
+    {
+      "ref": "S5",
+      "row": 5,
+      "col": "S",
+      "value": "AIC"
+    },
+    {
+      "ref": "T5",
+      "row": 5,
+      "col": "T",
+      "value": "MRC"
+    },
+    {
+      "ref": "U5",
+      "row": 5,
+      "col": "U",
+      "value": "BOARD"
+    },
+    {
+      "ref": "V5",
+      "row": 5,
+      "col": "V",
+      "value": "CEO"
+    },
+    {
+      "ref": "W5",
+      "row": 5,
+      "col": "W",
+      "value": "R1"
+    },
+    {
+      "ref": "X5",
+      "row": 5,
+      "col": "X",
+      "value": "R2"
+    },
+    {
+      "ref": "Y5",
+      "row": 5,
+      "col": "Y",
+      "value": "R3"
+    },
+    {
+      "ref": "Z5",
+      "row": 5,
+      "col": "Z",
+      "value": "R4"
+    },
+    {
+      "ref": "AA5",
+      "row": 5,
+      "col": "AA",
+      "value": "R5"
+    },
+    {
+      "ref": "AB5",
+      "row": 5,
+      "col": "AB",
+      "value": "Legacy A"
+    },
+    {
+      "ref": "AC5",
+      "row": 5,
+      "col": "AC",
+      "value": "Legacy R"
+    },
+    {
+      "ref": "AD5",
+      "row": 5,
+      "col": "AD",
+      "value": "Legacy C"
+    },
+    {
+      "ref": "AE5",
+      "row": 5,
+      "col": "AE",
+      "value": "Legacy I"
+    },
+    {
+      "ref": "AF5",
+      "row": 5,
+      "col": "AF",
+      "value": "Mapping note"
+    },
+    {
+      "ref": "A6",
+      "row": 6,
+      "col": "A",
+      "value": "GOV-01"
+    },
+    {
+      "ref": "B6",
+      "row": 6,
+      "col": "B",
+      "value": "Define and communicate organizational AI governance authorities and decision rights"
+    },
+    {
+      "ref": "K6",
+      "row": 6,
+      "col": "K",
+      "value": "R"
+    },
+    {
+      "ref": "S6",
+      "row": 6,
+      "col": "S",
+      "value": "C"
+    },
+    {
+      "ref": "U6",
+      "row": 6,
+      "col": "U",
+      "value": "A"
+    },
+    {
+      "ref": "W6",
+      "row": 6,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C6:V6,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X6",
+      "row": 6,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C6:V6,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y6",
+      "row": 6,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C6:V6)=COUNTIF(C6:V6,\"R\")+COUNTIF(C6:V6,\"A\")+COUNTIF(C6:V6,\"C\")+COUNTIF(C6:V6,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z6",
+      "row": 6,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R6,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA6",
+      "row": 6,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C6:J6,\"R\")=0,\"OK\",IF(COUNTIF(C6:J6,\"A\")+COUNTIF(S6:T6,\"A\")+COUNTIF(U6:V6,\"A\")=COUNTIF(C6:V6,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB6",
+      "row": 6,
+      "col": "AB",
+      "value": "C-suite/Board"
+    },
+    {
+      "ref": "AC6",
+      "row": 6,
+      "col": "AC",
+      "value": "Chief AI Officer"
+    },
+    {
+      "ref": "AD6",
+      "row": 6,
+      "col": "AD",
+      "value": "Senior Leadership Team"
+    },
+    {
+      "ref": "AE6",
+      "row": 6,
+      "col": "AE",
+      "value": "AI users"
+    },
+    {
+      "ref": "AF6",
+      "row": 6,
+      "col": "AF",
+      "value": "C-suite/Board mapped to Board of Directors for A. Senior Leadership Team mapped to AI Committee. 'AI users' is not a role and is dropped."
+    },
+    {
+      "ref": "A7",
+      "row": 7,
+      "col": "A",
+      "value": "GOV-02"
+    },
+    {
+      "ref": "B7",
+      "row": 7,
+      "col": "B",
+      "value": "Review and approve AI Assessment Framework (AIAF) compliance documentation"
+    },
+    {
+      "ref": "K7",
+      "row": 7,
+      "col": "K",
+      "value": "A"
+    },
+    {
+      "ref": "M7",
+      "row": 7,
+      "col": "M",
+      "value": "R"
+    },
+    {
+      "ref": "W7",
+      "row": 7,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C7:V7,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X7",
+      "row": 7,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C7:V7,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y7",
+      "row": 7,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C7:V7)=COUNTIF(C7:V7,\"R\")+COUNTIF(C7:V7,\"A\")+COUNTIF(C7:V7,\"C\")+COUNTIF(C7:V7,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z7",
+      "row": 7,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R7,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA7",
+      "row": 7,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C7:J7,\"R\")=0,\"OK\",IF(COUNTIF(C7:J7,\"A\")+COUNTIF(S7:T7,\"A\")+COUNTIF(U7:V7,\"A\")=COUNTIF(C7:V7,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB7",
+      "row": 7,
+      "col": "AB",
+      "value": "Chief AI Officer"
+    },
+    {
+      "ref": "AC7",
+      "row": 7,
+      "col": "AC",
+      "value": "Chief AI Officer"
+    },
+    {
+      "ref": "AD7",
+      "row": 7,
+      "col": "AD",
+      "value": "Legal/Compliance"
+    },
+    {
+      "ref": "AE7",
+      "row": 7,
+      "col": "AE",
+      "value": "AI users"
+    },
+    {
+      "ref": "AF7",
+      "row": 7,
+      "col": "AF",
+      "value": "Legacy A and R were both the Chief AI Officer. R moved to the AI Compliance Manager, who reviews; the Chief AI Officer approves. Legal/Compliance mapped to AI Compliance Manager."
+    },
+    {
+      "ref": "A8",
+      "row": 8,
+      "col": "A",
+      "value": "GOV-03"
+    },
+    {
+      "ref": "B8",
+      "row": 8,
+      "col": "B",
+      "value": "Document risk ownership for each AI solution including risk management, business continuity, appeals processes, and evidence-based decision protocols"
+    },
+    {
+      "ref": "C8",
+      "row": 8,
+      "col": "C",
+      "value": "A"
+    },
+    {
+      "ref": "D8",
+      "row": 8,
+      "col": "D",
+      "value": "R"
+    },
+    {
+      "ref": "K8",
+      "row": 8,
+      "col": "K",
+      "value": "C"
+    },
+    {
+      "ref": "L8",
+      "row": 8,
+      "col": "L",
+      "value": "C"
+    },
+    {
+      "ref": "U8",
+      "row": 8,
+      "col": "U",
+      "value": "I"
+    },
+    {
+      "ref": "W8",
+      "row": 8,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C8:V8,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X8",
+      "row": 8,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C8:V8,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y8",
+      "row": 8,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C8:V8)=COUNTIF(C8:V8,\"R\")+COUNTIF(C8:V8,\"A\")+COUNTIF(C8:V8,\"C\")+COUNTIF(C8:V8,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z8",
+      "row": 8,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R8,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA8",
+      "row": 8,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C8:J8,\"R\")=0,\"OK\",IF(COUNTIF(C8:J8,\"A\")+COUNTIF(S8:T8,\"A\")+COUNTIF(U8:V8,\"A\")=COUNTIF(C8:V8,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB8",
+      "row": 8,
+      "col": "AB",
+      "value": "AI Product Director"
+    },
+    {
+      "ref": "AC8",
+      "row": 8,
+      "col": "AC",
+      "value": "AI Product Managers, Chief AI Officer"
+    },
+    {
+      "ref": "AD8",
+      "row": 8,
+      "col": "AD",
+      "value": "Risk Management Team"
+    },
+    {
+      "ref": "AE8",
+      "row": 8,
+      "col": "AE",
+      "value": "C-suite/Board"
+    },
+    {
+      "ref": "AF8",
+      "row": 8,
+      "col": "AF",
+      "value": "AI Product Director mapped to AI Asset Owner, AI Product Managers to Product Owner, Risk Management Team to AI Risk Manager. The legacy R named two roles; one R kept (Product Owner) and the Chief AI Officer moved to C."
+    },
+    {
+      "ref": "A9",
+      "row": 9,
+      "col": "A",
+      "value": "GOV-04"
+    },
+    {
+      "ref": "B9",
+      "row": 9,
+      "col": "B",
+      "value": "Maintain auditable records of all AI risk management decisions and rationales"
+    },
+    {
+      "ref": "D9",
+      "row": 9,
+      "col": "D",
+      "value": "C"
+    },
+    {
+      "ref": "K9",
+      "row": 9,
+      "col": "K",
+      "value": "I"
+    },
+    {
+      "ref": "L9",
+      "row": 9,
+      "col": "L",
+      "value": "A"
+    },
+    {
+      "ref": "M9",
+      "row": 9,
+      "col": "M",
+      "value": "R"
+    },
+    {
+      "ref": "W9",
+      "row": 9,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C9:V9,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X9",
+      "row": 9,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C9:V9,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y9",
+      "row": 9,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C9:V9)=COUNTIF(C9:V9,\"R\")+COUNTIF(C9:V9,\"A\")+COUNTIF(C9:V9,\"C\")+COUNTIF(C9:V9,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z9",
+      "row": 9,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R9,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA9",
+      "row": 9,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C9:J9,\"R\")=0,\"OK\",IF(COUNTIF(C9:J9,\"A\")+COUNTIF(S9:T9,\"A\")+COUNTIF(U9:V9,\"A\")=COUNTIF(C9:V9,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB9",
+      "row": 9,
+      "col": "AB",
+      "value": "Chief Risk Officer"
+    },
+    {
+      "ref": "AC9",
+      "row": 9,
+      "col": "AC",
+      "value": "AI Product Managers, Compliance Officers"
+    },
+    {
+      "ref": "AD9",
+      "row": 9,
+      "col": "AD",
+      "value": "-"
+    },
+    {
+      "ref": "AE9",
+      "row": 9,
+      "col": "AE",
+      "value": "Chief AI Officer"
+    },
+    {
+      "ref": "AF9",
+      "row": 9,
+      "col": "AF",
+      "value": "Chief Risk Officer mapped to AI Risk Manager. The legacy R named two roles (AI Product Managers, Compliance Officers); one R kept (AI Compliance Manager) and the Product Owner moved to C."
+    },
+    {
+      "ref": "A10",
+      "row": 10,
+      "col": "A",
+      "value": "GOV-05"
+    },
+    {
+      "ref": "B10",
+      "row": 10,
+      "col": "B",
+      "value": "Publish quarterly transparency reports for high-risk AI systems detailing use cases, performance metrics, governance controls and incident reports"
+    },
+    {
+      "ref": "D10",
+      "row": 10,
+      "col": "D",
+      "value": "C"
+    },
+    {
+      "ref": "K10",
+      "row": 10,
+      "col": "K",
+      "value": "R"
+    },
+    {
+      "ref": "S10",
+      "row": 10,
+      "col": "S",
+      "value": "A"
+    },
+    {
+      "ref": "W10",
+      "row": 10,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C10:V10,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X10",
+      "row": 10,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C10:V10,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y10",
+      "row": 10,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C10:V10)=COUNTIF(C10:V10,\"R\")+COUNTIF(C10:V10,\"A\")+COUNTIF(C10:V10,\"C\")+COUNTIF(C10:V10,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z10",
+      "row": 10,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R10,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA10",
+      "row": 10,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C10:J10,\"R\")=0,\"OK\",IF(COUNTIF(C10:J10,\"A\")+COUNTIF(S10:T10,\"A\")+COUNTIF(U10:V10,\"A\")=COUNTIF(C10:V10,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB10",
+      "row": 10,
+      "col": "AB",
+      "value": "Chief Communications Officer"
+    },
+    {
+      "ref": "AC10",
+      "row": 10,
+      "col": "AC",
+      "value": "Chief AI Officer"
+    },
+    {
+      "ref": "AD10",
+      "row": 10,
+      "col": "AD",
+      "value": "AI Product Teams"
+    },
+    {
+      "ref": "AE10",
+      "row": 10,
+      "col": "AE",
+      "value": "AI users"
+    },
+    {
+      "ref": "AF10",
+      "row": 10,
+      "col": "AF",
+      "value": "Chief Communications Officer has no counterpart in the 18 roles. A mapped to the AI Committee, which approves publication."
+    },
+    {
+      "ref": "A11",
+      "row": 11,
+      "col": "A",
+      "value": "GOV-06"
+    },
+    {
+      "ref": "B11",
+      "row": 11,
+      "col": "B",
+      "value": "Develop and implement AI risk management training programs for all employees"
+    },
+    {
+      "ref": "K11",
+      "row": 11,
+      "col": "K",
+      "value": "A"
+    },
+    {
+      "ref": "Q11",
+      "row": 11,
+      "col": "Q",
+      "value": "R"
+    },
+    {
+      "ref": "W11",
+      "row": 11,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C11:V11,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X11",
+      "row": 11,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C11:V11,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y11",
+      "row": 11,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C11:V11)=COUNTIF(C11:V11,\"R\")+COUNTIF(C11:V11,\"A\")+COUNTIF(C11:V11,\"C\")+COUNTIF(C11:V11,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z11",
+      "row": 11,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R11,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA11",
+      "row": 11,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C11:J11,\"R\")=0,\"OK\",IF(COUNTIF(C11:J11,\"A\")+COUNTIF(S11:T11,\"A\")+COUNTIF(U11:V11,\"A\")=COUNTIF(C11:V11,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB11",
+      "row": 11,
+      "col": "AB",
+      "value": "Chief Learning Officer"
+    },
+    {
+      "ref": "AC11",
+      "row": 11,
+      "col": "AC",
+      "value": "Chief AI Officer, HR Training Team"
+    },
+    {
+      "ref": "AE11",
+      "row": 11,
+      "col": "AE",
+      "value": "AI users"
+    },
+    {
+      "ref": "AF11",
+      "row": 11,
+      "col": "AF",
+      "value": "Chief Learning Officer and HR Training Team have no counterpart. R mapped to the AI Center of Excellence, which provides training. The legacy R also named the Chief AI Officer, who becomes A."
+    },
+    {
+      "ref": "A12",
+      "row": 12,
+      "col": "A",
+      "value": "GOV-07"
+    },
+    {
+      "ref": "B12",
+      "row": 12,
+      "col": "B",
+      "value": "Approve annual budget allocations for responsible AI initiatives including ethics advisory services"
+    },
+    {
+      "ref": "C12",
+      "row": 12,
+      "col": "C",
+      "value": "C"
+    },
+    {
+      "ref": "K12",
+      "row": 12,
+      "col": "K",
+      "value": "R"
+    },
+    {
+      "ref": "S12",
+      "row": 12,
+      "col": "S",
+      "value": "A"
+    },
+    {
+      "ref": "W12",
+      "row": 12,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C12:V12,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X12",
+      "row": 12,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C12:V12,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y12",
+      "row": 12,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C12:V12)=COUNTIF(C12:V12,\"R\")+COUNTIF(C12:V12,\"A\")+COUNTIF(C12:V12,\"C\")+COUNTIF(C12:V12,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z12",
+      "row": 12,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R12,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA12",
+      "row": 12,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C12:J12,\"R\")=0,\"OK\",IF(COUNTIF(C12:J12,\"A\")+COUNTIF(S12:T12,\"A\")+COUNTIF(U12:V12,\"A\")=COUNTIF(C12:V12,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB12",
+      "row": 12,
+      "col": "AB",
+      "value": "CFO"
+    },
+    {
+      "ref": "AC12",
+      "row": 12,
+      "col": "AC",
+      "value": "Chief AI Officer"
+    },
+    {
+      "ref": "AD12",
+      "row": 12,
+      "col": "AD",
+      "value": "AI Product Directors"
+    },
+    {
+      "ref": "AE12",
+      "row": 12,
+      "col": "AE",
+      "value": "-"
+    },
+    {
+      "ref": "AF12",
+      "row": 12,
+      "col": "AF",
+      "value": "CFO has no counterpart. A mapped to the AI Committee, which approves major AI investments. AI Product Directors mapped to AI Asset Owner."
+    },
+    {
+      "ref": "A13",
+      "row": 13,
+      "col": "A",
+      "value": "GOV-08"
+    },
+    {
+      "ref": "B13",
+      "row": 13,
+      "col": "B",
+      "value": "Provide implementation toolkits and training for ethical AI development practices"
+    },
+    {
+      "ref": "G13",
+      "row": 13,
+      "col": "G",
+      "value": "I"
+    },
+    {
+      "ref": "K13",
+      "row": 13,
+      "col": "K",
+      "value": "A"
+    },
+    {
+      "ref": "Q13",
+      "row": 13,
+      "col": "Q",
+      "value": "R"
+    },
+    {
+      "ref": "W13",
+      "row": 13,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C13:V13,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X13",
+      "row": 13,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C13:V13,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y13",
+      "row": 13,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C13:V13)=COUNTIF(C13:V13,\"R\")+COUNTIF(C13:V13,\"A\")+COUNTIF(C13:V13,\"C\")+COUNTIF(C13:V13,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z13",
+      "row": 13,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R13,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA13",
+      "row": 13,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C13:J13,\"R\")=0,\"OK\",IF(COUNTIF(C13:J13,\"A\")+COUNTIF(S13:T13,\"A\")+COUNTIF(U13:V13,\"A\")=COUNTIF(C13:V13,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB13",
+      "row": 13,
+      "col": "AB",
+      "value": "Chief AI Officer"
+    },
+    {
+      "ref": "AC13",
+      "row": 13,
+      "col": "AC",
+      "value": "AI Engineering Leads"
+    },
+    {
+      "ref": "AD13",
+      "row": 13,
+      "col": "AD",
+      "value": "-"
+    },
+    {
+      "ref": "AE13",
+      "row": 13,
+      "col": "AE",
+      "value": "AI users"
+    },
+    {
+      "ref": "AF13",
+      "row": 13,
+      "col": "AF",
+      "value": "AI Engineering Leads were R with the Chief AI Officer as A, a second-line A over first-line R (rule R5). R moved to the AI Center of Excellence, which provides toolkits and training; the engineers become I."
+    },
+    {
+      "ref": "A14",
+      "row": 14,
+      "col": "A",
+      "value": "GOV-09"
+    },
+    {
+      "ref": "B14",
+      "row": 14,
+      "col": "B",
+      "value": "Implement continuous monitoring systems for AI risk indicators with automated alerts"
+    },
+    {
+      "ref": "C14",
+      "row": 14,
+      "col": "C",
+      "value": "A"
+    },
+    {
+      "ref": "F14",
+      "row": 14,
+      "col": "F",
+      "value": "C"
+    },
+    {
+      "ref": "J14",
+      "row": 14,
+      "col": "J",
+      "value": "R"
+    },
+    {
+      "ref": "K14",
+      "row": 14,
+      "col": "K",
+      "value": "C"
+    },
+    {
+      "ref": "L14",
+      "row": 14,
+      "col": "L",
+      "value": "C"
+    },
+    {
+      "ref": "W14",
+      "row": 14,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C14:V14,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X14",
+      "row": 14,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C14:V14,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y14",
+      "row": 14,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C14:V14)=COUNTIF(C14:V14,\"R\")+COUNTIF(C14:V14,\"A\")+COUNTIF(C14:V14,\"C\")+COUNTIF(C14:V14,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z14",
+      "row": 14,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R14,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA14",
+      "row": 14,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C14:J14,\"R\")=0,\"OK\",IF(COUNTIF(C14:J14,\"A\")+COUNTIF(S14:T14,\"A\")+COUNTIF(U14:V14,\"A\")=COUNTIF(C14:V14,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB14",
+      "row": 14,
+      "col": "AB",
+      "value": "Chief AI Officer, Chief Risk Officer"
+    },
+    {
+      "ref": "AC14",
+      "row": 14,
+      "col": "AC",
+      "value": "AI Monitoring Team"
+    },
+    {
+      "ref": "AD14",
+      "row": 14,
+      "col": "AD",
+      "value": "Data Scientists"
+    },
+    {
+      "ref": "AE14",
+      "row": 14,
+      "col": "AE",
+      "value": "-"
+    },
+    {
+      "ref": "AF14",
+      "row": 14,
+      "col": "AF",
+      "value": "The legacy A named two roles (Chief AI Officer, Chief Risk Officer). AI Monitoring Team is a first-line R, so A moved to the AI Asset Owner (rule R5); both executives become C. AI Monitoring Team mapped to IT Operation Manager."
+    },
+    {
+      "ref": "A15",
+      "row": 15,
+      "col": "A",
+      "value": "GOV-10"
+    },
+    {
+      "ref": "B15",
+      "row": 15,
+      "col": "B",
+      "value": "Align cross-functional governance processes (cybersecurity, privacy, ethics, legal, data) with the AI governance framework"
+    },
+    {
+      "ref": "E15",
+      "row": 15,
+      "col": "E",
+      "value": "C"
+    },
+    {
+      "ref": "K15",
+      "row": 15,
+      "col": "K",
+      "value": "A"
+    },
+    {
+      "ref": "M15",
+      "row": 15,
+      "col": "M",
+      "value": "C"
+    },
+    {
+      "ref": "N15",
+      "row": 15,
+      "col": "N",
+      "value": "C"
+    },
+    {
+      "ref": "O15",
+      "row": 15,
+      "col": "O",
+      "value": "C"
+    },
+    {
+      "ref": "S15",
+      "row": 15,
+      "col": "S",
+      "value": "R"
+    },
+    {
+      "ref": "W15",
+      "row": 15,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C15:V15,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X15",
+      "row": 15,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C15:V15,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y15",
+      "row": 15,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C15:V15)=COUNTIF(C15:V15,\"R\")+COUNTIF(C15:V15,\"A\")+COUNTIF(C15:V15,\"C\")+COUNTIF(C15:V15,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z15",
+      "row": 15,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R15,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA15",
+      "row": 15,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C15:J15,\"R\")=0,\"OK\",IF(COUNTIF(C15:J15,\"A\")+COUNTIF(S15:T15,\"A\")+COUNTIF(U15:V15,\"A\")=COUNTIF(C15:V15,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB15",
+      "row": 15,
+      "col": "AB",
+      "value": "Chief AI Officer"
+    },
+    {
+      "ref": "AC15",
+      "row": 15,
+      "col": "AC",
+      "value": "Cross-functional Steering Committee"
+    },
+    {
+      "ref": "AD15",
+      "row": 15,
+      "col": "AD",
+      "value": "Domain SMEs"
+    },
+    {
+      "ref": "AE15",
+      "row": 15,
+      "col": "AE",
+      "value": "AI users"
+    },
+    {
+      "ref": "AF15",
+      "row": 15,
+      "col": "AF",
+      "value": "Cross-functional Steering Committee mapped to AI Committee. Domain SMEs mapped to CISO, DPO, AI Compliance Manager (legal) and Data Owner (data)."
+    },
+    {
+      "ref": "A16",
+      "row": 16,
+      "col": "A",
+      "value": "GOV-11"
+    },
+    {
+      "ref": "B16",
+      "row": 16,
+      "col": "B",
+      "value": "Monitor and ensure compliance with all applicable AI regulations (federal/state/local)"
+    },
+    {
+      "ref": "D16",
+      "row": 16,
+      "col": "D",
+      "value": "C"
+    },
+    {
+      "ref": "K16",
+      "row": 16,
+      "col": "K",
+      "value": "A"
+    },
+    {
+      "ref": "M16",
+      "row": 16,
+      "col": "M",
+      "value": "R"
+    },
+    {
+      "ref": "W16",
+      "row": 16,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C16:V16,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X16",
+      "row": 16,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C16:V16,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y16",
+      "row": 16,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C16:V16)=COUNTIF(C16:V16,\"R\")+COUNTIF(C16:V16,\"A\")+COUNTIF(C16:V16,\"C\")+COUNTIF(C16:V16,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z16",
+      "row": 16,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R16,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA16",
+      "row": 16,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C16:J16,\"R\")=0,\"OK\",IF(COUNTIF(C16:J16,\"A\")+COUNTIF(S16:T16,\"A\")+COUNTIF(U16:V16,\"A\")=COUNTIF(C16:V16,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB16",
+      "row": 16,
+      "col": "AB",
+      "value": "Chief AI Officer, General Counsel"
+    },
+    {
+      "ref": "AC16",
+      "row": 16,
+      "col": "AC",
+      "value": "Compliance Team"
+    },
+    {
+      "ref": "AD16",
+      "row": 16,
+      "col": "AD",
+      "value": "AI Product Teams"
+    },
+    {
+      "ref": "AE16",
+      "row": 16,
+      "col": "AE",
+      "value": "-"
+    },
+    {
+      "ref": "AF16",
+      "row": 16,
+      "col": "AF",
+      "value": "The legacy A named two roles (Chief AI Officer, General Counsel); one A kept. Compliance Team mapped to AI Compliance Manager."
+    },
+    {
+      "ref": "A17",
+      "row": 17,
+      "col": "A",
+      "value": "GOV-12"
+    },
+    {
+      "ref": "B17",
+      "row": 17,
+      "col": "B",
+      "value": "Conduct mandatory ethics reviews for all AI projects against organizational policies and assessment frameworks"
+    },
+    {
+      "ref": "K17",
+      "row": 17,
+      "col": "K",
+      "value": "A"
+    },
+    {
+      "ref": "S17",
+      "row": 17,
+      "col": "S",
+      "value": "C"
+    },
+    {
+      "ref": "T17",
+      "row": 17,
+      "col": "T",
+      "value": "R"
+    },
+    {
+      "ref": "W17",
+      "row": 17,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C17:V17,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X17",
+      "row": 17,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C17:V17,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y17",
+      "row": 17,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C17:V17)=COUNTIF(C17:V17,\"R\")+COUNTIF(C17:V17,\"A\")+COUNTIF(C17:V17,\"C\")+COUNTIF(C17:V17,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z17",
+      "row": 17,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R17,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA17",
+      "row": 17,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C17:J17,\"R\")=0,\"OK\",IF(COUNTIF(C17:J17,\"A\")+COUNTIF(S17:T17,\"A\")+COUNTIF(U17:V17,\"A\")=COUNTIF(C17:V17,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB17",
+      "row": 17,
+      "col": "AB",
+      "value": "Chief Ethics Officer"
+    },
+    {
+      "ref": "AC17",
+      "row": 17,
+      "col": "AC",
+      "value": "AI Review Board"
+    },
+    {
+      "ref": "AD17",
+      "row": 17,
+      "col": "AD",
+      "value": "Ethics Committee"
+    },
+    {
+      "ref": "AE17",
+      "row": 17,
+      "col": "AE",
+      "value": "-"
+    },
+    {
+      "ref": "AF17",
+      "row": 17,
+      "col": "AF",
+      "value": "Chief Ethics Officer has no counterpart; A mapped to the Chief AI Officer, who ensures ethical AI practices. AI Review Board mapped to AI/Model Risk Committee, Ethics Committee to AI Committee."
+    },
+    {
+      "ref": "A18",
+      "row": 18,
+      "col": "A",
+      "value": "GOV-13"
+    },
+    {
+      "ref": "B18",
+      "row": 18,
+      "col": "B",
+      "value": "Mandate AI Review Board (AIRC) assessments for all high-risk AI projects prior to deployment"
+    },
+    {
+      "ref": "D18",
+      "row": 18,
+      "col": "D",
+      "value": "C"
+    },
+    {
+      "ref": "K18",
+      "row": 18,
+      "col": "K",
+      "value": "A"
+    },
+    {
+      "ref": "M18",
+      "row": 18,
+      "col": "M",
+      "value": "R"
+    },
+    {
+      "ref": "W18",
+      "row": 18,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C18:V18,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X18",
+      "row": 18,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C18:V18,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y18",
+      "row": 18,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C18:V18)=COUNTIF(C18:V18,\"R\")+COUNTIF(C18:V18,\"A\")+COUNTIF(C18:V18,\"C\")+COUNTIF(C18:V18,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z18",
+      "row": 18,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R18,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA18",
+      "row": 18,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C18:J18,\"R\")=0,\"OK\",IF(COUNTIF(C18:J18,\"A\")+COUNTIF(S18:T18,\"A\")+COUNTIF(U18:V18,\"A\")=COUNTIF(C18:V18,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB18",
+      "row": 18,
+      "col": "AB",
+      "value": "Chief AI Officer"
+    },
+    {
+      "ref": "AC18",
+      "row": 18,
+      "col": "AC",
+      "value": "AI Governance Manager"
+    },
+    {
+      "ref": "AD18",
+      "row": 18,
+      "col": "AD",
+      "value": "AI Product Teams"
+    },
+    {
+      "ref": "AE18",
+      "row": 18,
+      "col": "AE",
+      "value": "-"
+    },
+    {
+      "ref": "AF18",
+      "row": 18,
+      "col": "AF",
+      "value": "AI Governance Manager has no counterpart; R mapped to the AI Compliance Manager."
+    },
+    {
+      "ref": "A19",
+      "row": 19,
+      "col": "A",
+      "value": "GOV-14"
+    },
+    {
+      "ref": "B19",
+      "row": 19,
+      "col": "B",
+      "value": "Approve final risk classifications, mitigation strategies, and risk acceptance thresholds for AI projects"
+    },
+    {
+      "ref": "S19",
+      "row": 19,
+      "col": "S",
+      "value": "A"
+    },
+    {
+      "ref": "T19",
+      "row": 19,
+      "col": "T",
+      "value": "R"
+    },
+    {
+      "ref": "U19",
+      "row": 19,
+      "col": "U",
+      "value": "I"
+    },
+    {
+      "ref": "W19",
+      "row": 19,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C19:V19,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X19",
+      "row": 19,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C19:V19,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y19",
+      "row": 19,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C19:V19)=COUNTIF(C19:V19,\"R\")+COUNTIF(C19:V19,\"A\")+COUNTIF(C19:V19,\"C\")+COUNTIF(C19:V19,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z19",
+      "row": 19,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R19,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA19",
+      "row": 19,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C19:J19,\"R\")=0,\"OK\",IF(COUNTIF(C19:J19,\"A\")+COUNTIF(S19:T19,\"A\")+COUNTIF(U19:V19,\"A\")=COUNTIF(C19:V19,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB19",
+      "row": 19,
+      "col": "AB",
+      "value": "C-suite"
+    },
+    {
+      "ref": "AC19",
+      "row": 19,
+      "col": "AC",
+      "value": "Risk Committee"
+    },
+    {
+      "ref": "AD19",
+      "row": 19,
+      "col": "AD",
+      "value": "AI Review Board"
+    },
+    {
+      "ref": "AE19",
+      "row": 19,
+      "col": "AE",
+      "value": "C-suite/Board"
+    },
+    {
+      "ref": "AF19",
+      "row": 19,
+      "col": "AF",
+      "value": "C-suite mapped to AI Committee for A. Risk Committee mapped to AI/Model Risk Committee. The legacy C (AI Review Board) is the same body as R and is dropped."
+    },
+    {
+      "ref": "A20",
+      "row": 20,
+      "col": "A",
+      "value": "GOV-15"
+    },
+    {
+      "ref": "B20",
+      "row": 20,
+      "col": "B",
+      "value": "Develop and enforce enterprise data governance standards specifically for AI training data and models"
+    },
+    {
+      "ref": "E20",
+      "row": 20,
+      "col": "E",
+      "value": "R"
+    },
+    {
+      "ref": "G20",
+      "row": 20,
+      "col": "G",
+      "value": "C"
+    },
+    {
+      "ref": "S20",
+      "row": 20,
+      "col": "S",
+      "value": "A"
+    },
+    {
+      "ref": "W20",
+      "row": 20,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C20:V20,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X20",
+      "row": 20,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C20:V20,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y20",
+      "row": 20,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C20:V20)=COUNTIF(C20:V20,\"R\")+COUNTIF(C20:V20,\"A\")+COUNTIF(C20:V20,\"C\")+COUNTIF(C20:V20,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z20",
+      "row": 20,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R20,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA20",
+      "row": 20,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C20:J20,\"R\")=0,\"OK\",IF(COUNTIF(C20:J20,\"A\")+COUNTIF(S20:T20,\"A\")+COUNTIF(U20:V20,\"A\")=COUNTIF(C20:V20,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB20",
+      "row": 20,
+      "col": "AB",
+      "value": "Chief Data Officer"
+    },
+    {
+      "ref": "AC20",
+      "row": 20,
+      "col": "AC",
+      "value": "Data Governance Council"
+    },
+    {
+      "ref": "AD20",
+      "row": 20,
+      "col": "AD",
+      "value": "AI Engineers"
+    },
+    {
+      "ref": "AE20",
+      "row": 20,
+      "col": "AE",
+      "value": "AI users"
+    },
+    {
+      "ref": "AF20",
+      "row": 20,
+      "col": "AF",
+      "value": "Chief Data Officer has no counterpart; A mapped to the AI Committee, which governs policies and standards. Data Governance Council mapped to Data Owner. AI Engineers mapped to AI/ML Engineer."
+    },
+    {
+      "ref": "A21",
+      "row": 21,
+      "col": "A",
+      "value": "GOV-16"
+    },
+    {
+      "ref": "B21",
+      "row": 21,
+      "col": "B",
+      "value": "Conduct annual reviews of organizational AI governance framework effectiveness"
+    },
+    {
+      "ref": "K21",
+      "row": 21,
+      "col": "K",
+      "value": "I"
+    },
+    {
+      "ref": "R21",
+      "row": 21,
+      "col": "R",
+      "value": "R"
+    },
+    {
+      "ref": "S21",
+      "row": 21,
+      "col": "S",
+      "value": "A"
+    },
+    {
+      "ref": "U21",
+      "row": 21,
+      "col": "U",
+      "value": "I"
+    },
+    {
+      "ref": "W21",
+      "row": 21,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C21:V21,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X21",
+      "row": 21,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C21:V21,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y21",
+      "row": 21,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C21:V21)=COUNTIF(C21:V21,\"R\")+COUNTIF(C21:V21,\"A\")+COUNTIF(C21:V21,\"C\")+COUNTIF(C21:V21,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z21",
+      "row": 21,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R21,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA21",
+      "row": 21,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C21:J21,\"R\")=0,\"OK\",IF(COUNTIF(C21:J21,\"A\")+COUNTIF(S21:T21,\"A\")+COUNTIF(U21:V21,\"A\")=COUNTIF(C21:V21,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB21",
+      "row": 21,
+      "col": "AB",
+      "value": "Chief AI Officer"
+    },
+    {
+      "ref": "AC21",
+      "row": 21,
+      "col": "AC",
+      "value": "Internal Audit"
+    },
+    {
+      "ref": "AD21",
+      "row": 21,
+      "col": "AD",
+      "value": "External Auditors"
+    },
+    {
+      "ref": "AE21",
+      "row": 21,
+      "col": "AE",
+      "value": "C-suite/Board"
+    },
+    {
+      "ref": "AF21",
+      "row": 21,
+      "col": "AF",
+      "value": "Legacy A was the Chief AI Officer, whose own framework is being reviewed. A moved to the AI Committee to keep internal audit independent of the function it reviews. External Auditors are not a role."
+    },
+    {
+      "ref": "A22",
+      "row": 22,
+      "col": "A",
+      "value": "GOV-17"
+    },
+    {
+      "ref": "B22",
+      "row": 22,
+      "col": "B",
+      "value": "Perform vendor due diligence for third-party AI solutions including compliance verification"
+    },
+    {
+      "ref": "C22",
+      "row": 22,
+      "col": "C",
+      "value": "A"
+    },
+    {
+      "ref": "P22",
+      "row": 22,
+      "col": "P",
+      "value": "R"
+    },
+    {
+      "ref": "W22",
+      "row": 22,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C22:V22,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X22",
+      "row": 22,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C22:V22,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y22",
+      "row": 22,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C22:V22)=COUNTIF(C22:V22,\"R\")+COUNTIF(C22:V22,\"A\")+COUNTIF(C22:V22,\"C\")+COUNTIF(C22:V22,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z22",
+      "row": 22,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R22,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA22",
+      "row": 22,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C22:J22,\"R\")=0,\"OK\",IF(COUNTIF(C22:J22,\"A\")+COUNTIF(S22:T22,\"A\")+COUNTIF(U22:V22,\"A\")=COUNTIF(C22:V22,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB22",
+      "row": 22,
+      "col": "AB",
+      "value": "Procurement Director"
+    },
+    {
+      "ref": "AC22",
+      "row": 22,
+      "col": "AC",
+      "value": "Vendor Management Team"
+    },
+    {
+      "ref": "AD22",
+      "row": 22,
+      "col": "AD",
+      "value": "-"
+    },
+    {
+      "ref": "AE22",
+      "row": 22,
+      "col": "AE",
+      "value": "AI users"
+    },
+    {
+      "ref": "AF22",
+      "row": 22,
+      "col": "AF",
+      "value": "Legacy A (Procurement Director) and R (Vendor Management Team) both map to AI Procurement Category Manager, which cannot hold both codes. R kept; A moved to the AI Asset Owner, who owns the third-party AI solution."
+    },
+    {
+      "ref": "A23",
+      "row": 23,
+      "col": "A",
+      "value": "GOV-18"
+    },
+    {
+      "ref": "B23",
+      "row": 23,
+      "col": "B",
+      "value": "Enforce organizational policies regarding employee use of public AI tools"
+    },
+    {
+      "ref": "J23",
+      "row": 23,
+      "col": "J",
+      "value": "A"
+    },
+    {
+      "ref": "M23",
+      "row": 23,
+      "col": "M",
+      "value": "C"
+    },
+    {
+      "ref": "O23",
+      "row": 23,
+      "col": "O",
+      "value": "R"
+    },
+    {
+      "ref": "W23",
+      "row": 23,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C23:V23,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X23",
+      "row": 23,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C23:V23,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y23",
+      "row": 23,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C23:V23)=COUNTIF(C23:V23,\"R\")+COUNTIF(C23:V23,\"A\")+COUNTIF(C23:V23,\"C\")+COUNTIF(C23:V23,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z23",
+      "row": 23,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R23,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA23",
+      "row": 23,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C23:J23,\"R\")=0,\"OK\",IF(COUNTIF(C23:J23,\"A\")+COUNTIF(S23:T23,\"A\")+COUNTIF(U23:V23,\"A\")=COUNTIF(C23:V23,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB23",
+      "row": 23,
+      "col": "AB",
+      "value": "CIO"
+    },
+    {
+      "ref": "AC23",
+      "row": 23,
+      "col": "AC",
+      "value": "IT Security Team"
+    },
+    {
+      "ref": "AD23",
+      "row": 23,
+      "col": "AD",
+      "value": "Legal Department"
+    },
+    {
+      "ref": "AE23",
+      "row": 23,
+      "col": "AE",
+      "value": "-"
+    },
+    {
+      "ref": "AF23",
+      "row": 23,
+      "col": "AF",
+      "value": "CIO mapped to IT Operation Manager (closest first-line IT role) for A. IT Security Team mapped to CISO for R. Legal Department mapped to AI Compliance Manager."
+    },
+    {
+      "ref": "A24",
+      "row": 24,
+      "col": "A",
+      "value": "GOV-19"
+    },
+    {
+      "ref": "B24",
+      "row": 24,
+      "col": "B",
+      "value": "Establish cross-functional AI Advisory Board with quarterly oversight meetings"
+    },
+    {
+      "ref": "U24",
+      "row": 24,
+      "col": "U",
+      "value": "R"
+    },
+    {
+      "ref": "V24",
+      "row": 24,
+      "col": "V",
+      "value": "A"
+    },
+    {
+      "ref": "W24",
+      "row": 24,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C24:V24,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X24",
+      "row": 24,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C24:V24,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y24",
+      "row": 24,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C24:V24)=COUNTIF(C24:V24,\"R\")+COUNTIF(C24:V24,\"A\")+COUNTIF(C24:V24,\"C\")+COUNTIF(C24:V24,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z24",
+      "row": 24,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R24,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA24",
+      "row": 24,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C24:J24,\"R\")=0,\"OK\",IF(COUNTIF(C24:J24,\"A\")+COUNTIF(S24:T24,\"A\")+COUNTIF(U24:V24,\"A\")=COUNTIF(C24:V24,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB24",
+      "row": 24,
+      "col": "AB",
+      "value": "CEO"
+    },
+    {
+      "ref": "AC24",
+      "row": 24,
+      "col": "AC",
+      "value": "Board of Directors"
+    },
+    {
+      "ref": "AD24",
+      "row": 24,
+      "col": "AD",
+      "value": "-"
+    },
+    {
+      "ref": "AE24",
+      "row": 24,
+      "col": "AE",
+      "value": "AI users"
+    },
+    {
+      "ref": "AF24",
+      "row": 24,
+      "col": "AF",
+      "value": "Both roles are external context roles outside the 18-role model."
+    },
+    {
+      "ref": "A25",
+      "row": 25,
+      "col": "A",
+      "value": "GOV-20"
+    },
+    {
+      "ref": "B25",
+      "row": 25,
+      "col": "B",
+      "value": "Incorporate independent AI ethics experts into governance committees"
+    },
+    {
+      "ref": "K25",
+      "row": 25,
+      "col": "K",
+      "value": "A"
+    },
+    {
+      "ref": "U25",
+      "row": 25,
+      "col": "U",
+      "value": "R"
+    },
+    {
+      "ref": "W25",
+      "row": 25,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C25:V25,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X25",
+      "row": 25,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C25:V25,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y25",
+      "row": 25,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C25:V25)=COUNTIF(C25:V25,\"R\")+COUNTIF(C25:V25,\"A\")+COUNTIF(C25:V25,\"C\")+COUNTIF(C25:V25,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z25",
+      "row": 25,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R25,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA25",
+      "row": 25,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C25:J25,\"R\")=0,\"OK\",IF(COUNTIF(C25:J25,\"A\")+COUNTIF(S25:T25,\"A\")+COUNTIF(U25:V25,\"A\")=COUNTIF(C25:V25,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB25",
+      "row": 25,
+      "col": "AB",
+      "value": "Chief Ethics Officer"
+    },
+    {
+      "ref": "AC25",
+      "row": 25,
+      "col": "AC",
+      "value": "Nominating Committee"
+    },
+    {
+      "ref": "AD25",
+      "row": 25,
+      "col": "AD",
+      "value": "-"
+    },
+    {
+      "ref": "AE25",
+      "row": 25,
+      "col": "AE",
+      "value": "-"
+    },
+    {
+      "ref": "AF25",
+      "row": 25,
+      "col": "AF",
+      "value": "Chief Ethics Officer mapped to Chief AI Officer for A. Nominating Committee is a board committee, mapped to Board of Directors for R."
+    },
+    {
+      "ref": "A26",
+      "row": 26,
+      "col": "A",
+      "value": "GOV-21"
+    },
+    {
+      "ref": "B26",
+      "row": 26,
+      "col": "B",
+      "value": "Appoint a Chief AI Officer with enterprise-wide authority"
+    },
+    {
+      "ref": "S26",
+      "row": 26,
+      "col": "S",
+      "value": "I"
+    },
+    {
+      "ref": "U26",
+      "row": 26,
+      "col": "U",
+      "value": "R"
+    },
+    {
+      "ref": "V26",
+      "row": 26,
+      "col": "V",
+      "value": "A"
+    },
+    {
+      "ref": "W26",
+      "row": 26,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C26:V26,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X26",
+      "row": 26,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C26:V26,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y26",
+      "row": 26,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C26:V26)=COUNTIF(C26:V26,\"R\")+COUNTIF(C26:V26,\"A\")+COUNTIF(C26:V26,\"C\")+COUNTIF(C26:V26,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z26",
+      "row": 26,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R26,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA26",
+      "row": 26,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C26:J26,\"R\")=0,\"OK\",IF(COUNTIF(C26:J26,\"A\")+COUNTIF(S26:T26,\"A\")+COUNTIF(U26:V26,\"A\")=COUNTIF(C26:V26,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB26",
+      "row": 26,
+      "col": "AB",
+      "value": "CEO"
+    },
+    {
+      "ref": "AC26",
+      "row": 26,
+      "col": "AC",
+      "value": "Board of Directors"
+    },
+    {
+      "ref": "AD26",
+      "row": 26,
+      "col": "AD",
+      "value": "-"
+    },
+    {
+      "ref": "AE26",
+      "row": 26,
+      "col": "AE",
+      "value": "Senior Leadership"
+    },
+    {
+      "ref": "AF26",
+      "row": 26,
+      "col": "AF",
+      "value": "Senior Leadership mapped to AI Committee for I."
+    },
+    {
+      "ref": "A27",
+      "row": 27,
+      "col": "A",
+      "value": "GOV-22"
+    },
+    {
+      "ref": "B27",
+      "row": 27,
+      "col": "B",
+      "value": "Conduct biannual independent audits of AI governance processes and controls"
+    },
+    {
+      "ref": "R27",
+      "row": 27,
+      "col": "R",
+      "value": "R"
+    },
+    {
+      "ref": "S27",
+      "row": 27,
+      "col": "S",
+      "value": "A"
+    },
+    {
+      "ref": "W27",
+      "row": 27,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C27:V27,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X27",
+      "row": 27,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C27:V27,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y27",
+      "row": 27,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C27:V27)=COUNTIF(C27:V27,\"R\")+COUNTIF(C27:V27,\"A\")+COUNTIF(C27:V27,\"C\")+COUNTIF(C27:V27,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z27",
+      "row": 27,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R27,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA27",
+      "row": 27,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C27:J27,\"R\")=0,\"OK\",IF(COUNTIF(C27:J27,\"A\")+COUNTIF(S27:T27,\"A\")+COUNTIF(U27:V27,\"A\")=COUNTIF(C27:V27,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB27",
+      "row": 27,
+      "col": "AB",
+      "value": "Chief Audit Executive"
+    },
+    {
+      "ref": "AC27",
+      "row": 27,
+      "col": "AC",
+      "value": "Internal Audit"
+    },
+    {
+      "ref": "AD27",
+      "row": 27,
+      "col": "AD",
+      "value": "Third-party Auditors"
+    },
+    {
+      "ref": "AE27",
+      "row": 27,
+      "col": "AE",
+      "value": "AI users"
+    },
+    {
+      "ref": "AF27",
+      "row": 27,
+      "col": "AF",
+      "value": "Chief Audit Executive heads the third line, and rule R4 forbids a third-line A. A moved to the AI Committee. Third-party Auditors and AI users are not roles."
+    },
+    {
+      "ref": "A28",
+      "row": 28,
+      "col": "A",
+      "value": "GOV-23"
+    },
+    {
+      "ref": "B28",
+      "row": 28,
+      "col": "B",
+      "value": "Implement human oversight protocols for all AI systems affecting material decisions"
+    },
+    {
+      "ref": "C28",
+      "row": 28,
+      "col": "C",
+      "value": "R"
+    },
+    {
+      "ref": "S28",
+      "row": 28,
+      "col": "S",
+      "value": "A"
+    },
+    {
+      "ref": "W28",
+      "row": 28,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C28:V28,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X28",
+      "row": 28,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C28:V28,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y28",
+      "row": 28,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C28:V28)=COUNTIF(C28:V28,\"R\")+COUNTIF(C28:V28,\"A\")+COUNTIF(C28:V28,\"C\")+COUNTIF(C28:V28,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z28",
+      "row": 28,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R28,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA28",
+      "row": 28,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C28:J28,\"R\")=0,\"OK\",IF(COUNTIF(C28:J28,\"A\")+COUNTIF(S28:T28,\"A\")+COUNTIF(U28:V28,\"A\")=COUNTIF(C28:V28,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB28",
+      "row": 28,
+      "col": "AB",
+      "value": "Chief Operations Officer"
+    },
+    {
+      "ref": "AC28",
+      "row": 28,
+      "col": "AC",
+      "value": "Process Owners"
+    },
+    {
+      "ref": "AD28",
+      "row": 28,
+      "col": "AD",
+      "value": "End Users"
+    },
+    {
+      "ref": "AE28",
+      "row": 28,
+      "col": "AE",
+      "value": "End Users"
+    },
+    {
+      "ref": "AF28",
+      "row": 28,
+      "col": "AF",
+      "value": "Chief Operations Officer has no counterpart; A mapped to the AI Committee. Process Owners mapped to AI Asset Owner. End Users appeared in both C and I and are not a role."
+    },
+    {
+      "ref": "A29",
+      "row": 29,
+      "col": "A",
+      "value": "GOV-24"
+    },
+    {
+      "ref": "B29",
+      "row": 29,
+      "col": "B",
+      "value": "Develop and maintain incident response playbooks for medium/high-risk AI systems"
+    },
+    {
+      "ref": "C29",
+      "row": 29,
+      "col": "C",
+      "value": "A"
+    },
+    {
+      "ref": "D29",
+      "row": 29,
+      "col": "D",
+      "value": "C"
+    },
+    {
+      "ref": "J29",
+      "row": 29,
+      "col": "J",
+      "value": "R"
+    },
+    {
+      "ref": "K29",
+      "row": 29,
+      "col": "K",
+      "value": "C"
+    },
+    {
+      "ref": "O29",
+      "row": 29,
+      "col": "O",
+      "value": "C"
+    },
+    {
+      "ref": "W29",
+      "row": 29,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C29:V29,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X29",
+      "row": 29,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C29:V29,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y29",
+      "row": 29,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C29:V29)=COUNTIF(C29:V29,\"R\")+COUNTIF(C29:V29,\"A\")+COUNTIF(C29:V29,\"C\")+COUNTIF(C29:V29,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z29",
+      "row": 29,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R29,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA29",
+      "row": 29,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C29:J29,\"R\")=0,\"OK\",IF(COUNTIF(C29:J29,\"A\")+COUNTIF(S29:T29,\"A\")+COUNTIF(U29:V29,\"A\")=COUNTIF(C29:V29,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB29",
+      "row": 29,
+      "col": "AB",
+      "value": "CISO"
+    },
+    {
+      "ref": "AC29",
+      "row": 29,
+      "col": "AC",
+      "value": "AI Security Team"
+    },
+    {
+      "ref": "AD29",
+      "row": 29,
+      "col": "AD",
+      "value": "Product Managers, Chief AI Officer"
+    },
+    {
+      "ref": "AE29",
+      "row": 29,
+      "col": "AE",
+      "value": "-"
+    },
+    {
+      "ref": "AF29",
+      "row": 29,
+      "col": "AF",
+      "value": "Legacy A was the CISO and R an AI Security Team (first line), a second-line A over first-line R (rule R5). A moved to the AI Asset Owner, R mapped to IT Operation Manager; the CISO becomes C."
+    },
+    {
+      "ref": "A30",
+      "row": 30,
+      "col": "A",
+      "value": "GOV-25"
+    },
+    {
+      "ref": "B30",
+      "row": 30,
+      "col": "B",
+      "value": "Require explainability features and decision audit trails for all high-risk AI systems"
+    },
+    {
+      "ref": "C30",
+      "row": 30,
+      "col": "C",
+      "value": "A"
+    },
+    {
+      "ref": "G30",
+      "row": 30,
+      "col": "G",
+      "value": "R"
+    },
+    {
+      "ref": "K30",
+      "row": 30,
+      "col": "K",
+      "value": "C"
+    },
+    {
+      "ref": "W30",
+      "row": 30,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C30:V30,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X30",
+      "row": 30,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C30:V30,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y30",
+      "row": 30,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C30:V30)=COUNTIF(C30:V30,\"R\")+COUNTIF(C30:V30,\"A\")+COUNTIF(C30:V30,\"C\")+COUNTIF(C30:V30,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z30",
+      "row": 30,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R30,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA30",
+      "row": 30,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C30:J30,\"R\")=0,\"OK\",IF(COUNTIF(C30:J30,\"A\")+COUNTIF(S30:T30,\"A\")+COUNTIF(U30:V30,\"A\")=COUNTIF(C30:V30,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB30",
+      "row": 30,
+      "col": "AB",
+      "value": "AI Product Director, Chief AI Officer"
+    },
+    {
+      "ref": "AC30",
+      "row": 30,
+      "col": "AC",
+      "value": "ML Engineers"
+    },
+    {
+      "ref": "AD30",
+      "row": 30,
+      "col": "AD",
+      "value": "End Users"
+    },
+    {
+      "ref": "AE30",
+      "row": 30,
+      "col": "AE",
+      "value": "End Users"
+    },
+    {
+      "ref": "AF30",
+      "row": 30,
+      "col": "AF",
+      "value": "The legacy A named two roles (AI Product Director, Chief AI Officer). R is first line, so A is the AI Asset Owner (rule R5) and the Chief AI Officer becomes C."
+    },
+    {
+      "ref": "A31",
+      "row": 31,
+      "col": "A",
+      "value": "GOV-26"
+    },
+    {
+      "ref": "B31",
+      "row": 31,
+      "col": "B",
+      "value": "Conduct mandatory benefit-risk analyses for all AI deployments with documented outcomes"
+    },
+    {
+      "ref": "C31",
+      "row": 31,
+      "col": "C",
+      "value": "A"
+    },
+    {
+      "ref": "D31",
+      "row": 31,
+      "col": "D",
+      "value": "R"
+    },
+    {
+      "ref": "K31",
+      "row": 31,
+      "col": "K",
+      "value": "C"
+    },
+    {
+      "ref": "L31",
+      "row": 31,
+      "col": "L",
+      "value": "C"
+    },
+    {
+      "ref": "W31",
+      "row": 31,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C31:V31,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X31",
+      "row": 31,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C31:V31,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y31",
+      "row": 31,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C31:V31)=COUNTIF(C31:V31,\"R\")+COUNTIF(C31:V31,\"A\")+COUNTIF(C31:V31,\"C\")+COUNTIF(C31:V31,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z31",
+      "row": 31,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R31,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA31",
+      "row": 31,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C31:J31,\"R\")=0,\"OK\",IF(COUNTIF(C31:J31,\"A\")+COUNTIF(S31:T31,\"A\")+COUNTIF(U31:V31,\"A\")=COUNTIF(C31:V31,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB31",
+      "row": 31,
+      "col": "AB",
+      "value": "Chief AI Officer, Chief Risk Manager"
+    },
+    {
+      "ref": "AC31",
+      "row": 31,
+      "col": "AC",
+      "value": "Product Owners"
+    },
+    {
+      "ref": "AD31",
+      "row": 31,
+      "col": "AD",
+      "value": "Subject Matter Experts"
+    },
+    {
+      "ref": "AE31",
+      "row": 31,
+      "col": "AE",
+      "value": "-"
+    },
+    {
+      "ref": "AF31",
+      "row": 31,
+      "col": "AF",
+      "value": "The legacy A named two roles (Chief AI Officer, Chief Risk Manager). R is first line, so A is the AI Asset Owner (rule R5); both executives become C. Subject Matter Experts are not a role."
+    },
+    {
+      "ref": "A32",
+      "row": 32,
+      "col": "A",
+      "value": "GOV-27"
+    },
+    {
+      "ref": "B32",
+      "row": 32,
+      "col": "B",
+      "value": "Perform risk-based AI compliance audits with minimum annual frequency for high-risk systems"
+    },
+    {
+      "ref": "R32",
+      "row": 32,
+      "col": "R",
+      "value": "R"
+    },
+    {
+      "ref": "S32",
+      "row": 32,
+      "col": "S",
+      "value": "A"
+    },
+    {
+      "ref": "W32",
+      "row": 32,
+      "col": "W",
+      "formula": "=IF(COUNTIF(C32:V32,\"A\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "X32",
+      "row": 32,
+      "col": "X",
+      "formula": "=IF(COUNTIF(C32:V32,\"R\")=1,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Y32",
+      "row": 32,
+      "col": "Y",
+      "formula": "=IF(COUNTA(C32:V32)=COUNTIF(C32:V32,\"R\")+COUNTIF(C32:V32,\"A\")+COUNTIF(C32:V32,\"C\")+COUNTIF(C32:V32,\"I\"),\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "Z32",
+      "row": 32,
+      "col": "Z",
+      "formula": "=IF(COUNTIF(R32,\"A\")=0,\"OK\",\"FAIL\")",
+      "value": "OK"
+    },
+    {
+      "ref": "AA32",
+      "row": 32,
+      "col": "AA",
+      "formula": "=IF(COUNTIF(C32:J32,\"R\")=0,\"OK\",IF(COUNTIF(C32:J32,\"A\")+COUNTIF(S32:T32,\"A\")+COUNTIF(U32:V32,\"A\")=COUNTIF(C32:V32,\"A\"),\"OK\",\"FAIL\"))",
+      "value": "OK"
+    },
+    {
+      "ref": "AB32",
+      "row": 32,
+      "col": "AB",
+      "value": "Chief AI Officer"
+    },
+    {
+      "ref": "AC32",
+      "row": 32,
+      "col": "AC",
+      "value": "Audit Team"
+    },
+    {
+      "ref": "AD32",
+      "row": 32,
+      "col": "AD",
+      "value": "Quality Assurance"
+    },
+    {
+      "ref": "AE32",
+      "row": 32,
+      "col": "AE",
+      "value": "-"
+    },
+    {
+      "ref": "AF32",
+      "row": 32,
+      "col": "AF",
+      "value": "Legacy A was the Chief AI Officer. A moved to the AI Committee to keep internal audit independent of the function it audits. Quality Assurance is not a role."
+    }
+  ]
+}

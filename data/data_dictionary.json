@@ -1,0 +1,88 @@
+{
+  "dictionary_version": "1.0.0",
+  "codes": {
+    "R": "Responsible",
+    "A": "Accountable",
+    "C": "Consulted",
+    "I": "Informed"
+  },
+  "lines": {
+    "First": "First line (operational management)",
+    "Second": "Second line (specialized support)",
+    "Third": "Third line",
+    "Governance": "Governance bodies",
+    "External": "External context"
+  },
+  "files": {
+    "data/raci_matrix.json": {
+      "description": "Canonical input to validate_raci.py. Built from the tabs RACI Lifecycle, Governance Layer, Roles and Stages. Rule-check columns (formulas) are not copied; they are recomputed by the validator.",
+      "fields": {
+        "schema_version": "Version of this JSON layout (string).",
+        "title": "Cell A1 of tab RACI Lifecycle.",
+        "source_workbook": "File name and SHA-256 of the workbook this file was built from.",
+        "codes": "The four allowed cell codes.",
+        "role_lines": "Allowed values of roles[].line.",
+        "roles": "Array. One object per role: id, name, line, description (tab Roles, columns A-D).",
+        "lifecycle_role_ids": "Role ids in the column order of tab RACI Lifecycle (I to Z).",
+        "governance_role_ids": "Role ids in the column order of tab Governance Layer (C to V).",
+        "stages": "Array of {id, name} (tab Stages, columns A-B).",
+        "lifecycle_activities": "Array, one object per row 6-163 of tab RACI Lifecycle.",
+        "lifecycle_activities[].id": "Column A, ID.",
+        "lifecycle_activities[].stage": "Column B, Stage.",
+        "lifecycle_activities[].activity": "Column C, Activity.",
+        "lifecycle_activities[].artifacts_documentation": "Column D, Artifacts / documentation.",
+        "lifecycle_activities[].filter_predictive_ai_ml": "Column E, Predictive AI (ML) filter (Yes or Conditional).",
+        "lifecycle_activities[].filter_generative_ai": "Column F, Generative AI filter.",
+        "lifecycle_activities[].filter_agentic_ai": "Column G, Agentic AI filter.",
+        "lifecycle_activities[].explanation": "Column H, Explanation (null when empty).",
+        "lifecycle_activities[].raci": "Object role id -> code. Only filled cells (columns I-Z) are present; an absent role means an empty cell.",
+        "lifecycle_activities[].notes": "Column AF, Notes (null when empty). Not machine-checked.",
+        "governance_responsibilities": "Array, one object per row 6-32 of tab Governance Layer.",
+        "governance_responsibilities[].id": "Column A, ID.",
+        "governance_responsibilities[].responsibility": "Column B, Responsibility.",
+        "governance_responsibilities[].raci": "Object role id -> code, columns C-V (includes BOARD and CEO).",
+        "governance_responsibilities[].legacy": "Columns AB-AE: Legacy A, R, C, I (free text, as in the workbook).",
+        "governance_responsibilities[].mapping_note": "Column AF, Mapping note."
+      }
+    },
+    "data/iso42001_annex_a_crosswalk.json": {
+      "description": "Separate ISO/IEC 42001 Annex A crosswalk. Regroups tabs 'ISO42001 RACI Crosswalk' and 'ISO42001 Reconciliation ' into tables; each table has columns[] (key = header text) and records[]. Each record has _row (worksheet row) and, where the cell holds a formula, _formulas{key: formula}; the record value is the cached value stored in the workbook.",
+      "fields": {
+        "crosswalk_tab.table_1_control_matrix": "38 Annex A controls (rows 24-61).",
+        "crosswalk_tab.table_2_metrics": "Coverage and integrity metrics (rows 67-84).",
+        "crosswalk_tab.table_3_by_control_area": "Coverage by Annex A area (rows 88-96).",
+        "crosswalk_tab.table_4_by_stage_or_layer": "Control-type activities by stage or layer (rows 100-110).",
+        "crosswalk_tab.table_5_reverse_trace": "Reverse trace of every RACI activity and governance responsibility (rows 126-310).",
+        "crosswalk_tab.method / final_analysis / annex_b": "Text blocks, label + text, in worksheet order.",
+        "reconciliation_tab.mapping_table": "Tab 'ISO42001 Reconciliation ' rows 8 onward, columns A-H (header row 7). Column keys col_E to col_H have no header in the workbook."
+      }
+    },
+    "data/json/worksheets/*.json": {
+      "description": "One file per worksheet; see manifest.json for the tab-to-file map.",
+      "fields": {
+        "sheet_name": "Exact worksheet name (tab 3 ends with a space).",
+        "dimensions": "Used range as reported by the workbook.",
+        "merged_ranges": "Merged cell ranges.",
+        "formula_cell_count": "Number of formula cells in the tab.",
+        "cells[]": "Every non-empty cell: ref, row, col, value (cached value for formulas), formula (when present).",
+        "views": "The same cells regrouped as tables. No added content."
+      }
+    },
+    "data/manifest.json": {
+      "description": "Tab-to-JSON manifest: workbook checksum, one entry per worksheet with its JSON file, dimensions, cell counts and SHA-256, plus entries for the derived files.",
+      "fields": {}
+    },
+    "reports/expected_validation_report.json": {
+      "description": "Expected output of validate_raci.py for data/raci_matrix.json (deterministic; no timestamps).",
+      "fields": {}
+    }
+  },
+  "rules": {
+    "R1": "Single accountability: exactly one A per activity.",
+    "R2": "Single responsibility: exactly one R per activity.",
+    "R3": "Atomic cell values: each filled cell holds exactly one of R, A, C, I.",
+    "R4": "Independent assurance: the role with A is not in the third line.",
+    "R5": "First-line delivery: if a first-line role has R, the role with A is in the first line or in a governance body.",
+    "note": "Rules are implemented in scripts/validate_raci.py. They are not JSON Schema checks."
+  }
+}

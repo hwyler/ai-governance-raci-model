@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the archived release (DOI below)."
+title: "ISO/IEC 42001 Annex A to AI Governance RACI Model: Control Reconciliation and Traceability Matrix (supporting data and validation code)"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-03"
+authors:
+  - family-names: Huwyler
+    given-names: Hernan
+license: CC-BY-4.0
+repository-code: "https://github.com/YOUR-GITHUB-USERNAME/ai-governance-raci-model"
+# After the Zenodo release is published, uncomment and set the DOI of the release:
+# doi: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - AI governance
+  - RACI
+  - ISO/IEC 42001
+  - traceability
+  - reproducibility
+abstract: "Excel workbook, JSON exports of all worksheets, canonical raci_matrix.json, tab-to-JSON manifest, data dictionary, validator for structural rules R1 to R5, expected validation report, and the ISO/IEC 42001 Annex A crosswalk."

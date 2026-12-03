@@ -1,0 +1,127 @@
+{
+  "manifest_version": "1.0.0",
+  "exporter": {
+    "script": "scripts/export_xlsx_to_json.py",
+    "version": "1.0.0",
+    "openpyxl": "3.1.5"
+  },
+  "source_workbook": {
+    "file": "data/source/AI_Governance_RACI_Model_v2.xlsx",
+    "sha256": "020a06d735c9ee44a122caeb8c213e8159808668242e3323dc965632bb08071f",
+    "tabs": 8
+  },
+  "tab_to_json": [
+    {
+      "order": 1,
+      "tab_name": "Introduction",
+      "tab_name_note": "exact name",
+      "json_file": "data/json/worksheets/01_introduction.json",
+      "dimensions": "A1:B8",
+      "non_empty_cells": 13,
+      "formula_cells": 0,
+      "merged_ranges": 0,
+      "sha256": "eedf4337268a0ce578bc3fada86dac23fbff32aa7569dd1562043bb68a84c860"
+    },
+    {
+      "order": 2,
+      "tab_name": "RACI Lifecycle",
+      "tab_name_note": "exact name",
+      "json_file": "data/json/worksheets/02_raci_lifecycle.json",
+      "dimensions": "A1:AF181",
+      "non_empty_cells": 2925,
+      "formula_cells": 790,
+      "merged_ranges": 4,
+      "sha256": "9a5957e9314c1481b5aac04e9171f16c369387b4a7ac969a06dae6e46d050a13"
+    },
+    {
+      "order": 3,
+      "tab_name": "ISO42001 Reconciliation ",
+      "tab_name_note": "exact name, including any trailing space",
+      "json_file": "data/json/worksheets/03_iso42001_reconciliation.json",
+      "dimensions": "A1:H96",
+      "non_empty_cells": 152,
+      "formula_cells": 0,
+      "merged_ranges": 4,
+      "sha256": "05569e3d08f09a5385a530ba3f76ecd44c47c259411bd823b92b5ab11951bc93"
+    },
+    {
+      "order": 4,
+      "tab_name": "Governance Layer",
+      "tab_name_note": "exact name",
+      "json_file": "data/json/worksheets/04_governance_layer.json",
+      "dimensions": "A1:AF32",
+      "non_empty_cells": 469,
+      "formula_cells": 135,
+      "merged_ranges": 6,
+      "sha256": "7ce1a96ca8c66f3d0926a1d376a9452bb1535e038e4a423a3e25126032efadf1"
+    },
+    {
+      "order": 5,
+      "tab_name": "Roles",
+      "tab_name_note": "exact name",
+      "json_file": "data/json/worksheets/05_roles.json",
+      "dimensions": "A1:I23",
+      "non_empty_cells": 180,
+      "formula_cells": 90,
+      "merged_ranges": 0,
+      "sha256": "cf84ba5e432ae2f6a74823d8497705fae027039caf29f1043c6fa52b00f3f745"
+    },
+    {
+      "order": 6,
+      "tab_name": "Stages",
+      "tab_name_note": "exact name",
+      "json_file": "data/json/worksheets/06_stages.json",
+      "dimensions": "A1:C14",
+      "non_empty_cells": 36,
+      "formula_cells": 11,
+      "merged_ranges": 0,
+      "sha256": "0f95361bb2bfb31c472c18eec6911b8147056319dd2ded4bcecf2f0a6087b5aa"
+    },
+    {
+      "order": 7,
+      "tab_name": "ISO42001 RACI Crosswalk",
+      "tab_name_note": "exact name",
+      "json_file": "data/json/worksheets/07_iso42001_raci_crosswalk.json",
+      "dimensions": "A1:N318",
+      "non_empty_cells": 2716,
+      "formula_cells": 1057,
+      "merged_ranges": 124,
+      "sha256": "38697d27147cc7e8259f5f33a4203030a0b9a4090fa816492e637beaf9a4d582"
+    },
+    {
+      "order": 8,
+      "tab_name": "Validation",
+      "tab_name_note": "exact name",
+      "json_file": "data/json/worksheets/08_validation.json",
+      "dimensions": "A1:E28",
+      "non_empty_cells": 84,
+      "formula_cells": 30,
+      "merged_ranges": 7,
+      "sha256": "f48c88d1176b1e25a48af2bde8df1bc3d7d66b44556cd4f0158ce5b37aac6ed4"
+    }
+  ],
+  "derived_files": {
+    "canonical_matrix": {
+      "json_file": "data/raci_matrix.json",
+      "sha256": "30b6e1922cf05caaec2dbb32ec30cb8f49062ade13238bba8aadfbb2f9063660",
+      "counts": {
+        "roles": 20,
+        "stages": 10,
+        "lifecycle_activities": 158,
+        "governance_responsibilities": 27
+      }
+    },
+    "crosswalk": {
+      "json_file": "data/iso42001_annex_a_crosswalk.json",
+      "sha256": "cdcca2deb2f47a50fc8424d3f06917bf5d4db939e4aeea0adf73a5d328300acc",
+      "annex_a_controls": 38,
+      "reverse_trace_rows": 185
+    },
+    "data_dictionary": {
+      "json_file": "data/data_dictionary.json",
+      "markdown_file": "data/data_dictionary.md",
+      "sha256": "8455dbc66357b997a67c31576ab0421adea92adb8a20cb0964fe4439dbb8a61e"
+    }
+  },
+  "checksums_file": "SHA256SUMS"
+}

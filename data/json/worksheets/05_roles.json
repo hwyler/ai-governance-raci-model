@@ -1,0 +1,1594 @@
+{
+  "source_workbook": "AI_Governance_RACI_Model_v2.xlsx",
+  "source_workbook_sha256": "020a06d735c9ee44a122caeb8c213e8159808668242e3323dc965632bb08071f",
+  "sheet_name": "Roles",
+  "sheet_state": "visible",
+  "dimensions": "A1:I23",
+  "merged_ranges": [],
+  "formula_cell_count": 90,
+  "note": "cells[] is the complete lossless export (formula plus cached value). views{} regroups the same cells into tables; it adds no content.",
+  "views": {
+    "title": "Roles by line, with the number of lifecycle activities in which each role holds A, R, C or I",
+    "roles": {
+      "header_row": 3,
+      "columns": [
+        {
+          "cell_column": "A",
+          "key": "ID"
+        },
+        {
+          "cell_column": "B",
+          "key": "Role"
+        },
+        {
+          "cell_column": "C",
+          "key": "Line"
+        },
+        {
+          "cell_column": "D",
+          "key": "Description"
+        },
+        {
+          "cell_column": "E",
+          "key": "A"
+        },
+        {
+          "cell_column": "F",
+          "key": "R"
+        },
+        {
+          "cell_column": "G",
+          "key": "C"
+        },
+        {
+          "cell_column": "H",
+          "key": "I"
+        },
+        {
+          "cell_column": "I",
+          "key": "Gov. layer A+R"
+        }
+      ],
+      "records": [
+        {
+          "_row": 4,
+          "ID": "AAO",
+          "Role": "AI Asset Owner",
+          "Line": "First",
+          "Description": "Owns and manages the business aspects of AI systems, ensures alignment with business objectives, approves major decisions, and maintains accountability for AI system performance and outcomes",
+          "A": 41,
+          "R": 1,
+          "C": 0,
+          "I": 9,
+          "Gov. layer A+R": 7,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!I$6:I$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!I$6:I$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!I$6:I$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!I$6:I$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!C$6:C$32,\"A\")+COUNTIF('Governance Layer'!C$6:C$32,\"R\")"
+          }
+        },
+        {
+          "_row": 5,
+          "ID": "PO",
+          "Role": "Product Owner",
+          "Line": "First",
+          "Description": "Defines product requirements and priorities, manages stakeholder expectations, ensures AI solutions meet business needs, and drives product roadmap decisions",
+          "A": 9,
+          "R": 36,
+          "C": 18,
+          "I": 60,
+          "Gov. layer A+R": 2,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!J$6:J$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!J$6:J$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!J$6:J$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!J$6:J$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!D$6:D$32,\"A\")+COUNTIF('Governance Layer'!D$6:D$32,\"R\")"
+          }
+        },
+        {
+          "_row": 6,
+          "ID": "DO",
+          "Role": "Data Owner",
+          "Line": "First",
+          "Description": "Provides and governs data used for AI development, ensures data quality and availability, authorizes data access, and maintains accountability for data assets",
+          "A": 25,
+          "R": 7,
+          "C": 7,
+          "I": 0,
+          "Gov. layer A+R": 1,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!K$6:K$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!K$6:K$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!K$6:K$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!K$6:K$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!E$6:E$32,\"A\")+COUNTIF('Governance Layer'!E$6:E$32,\"R\")"
+          }
+        },
+        {
+          "_row": 7,
+          "ID": "DS",
+          "Role": "Data Scientist",
+          "Line": "First",
+          "Description": "Develops and trains AI models, performs data analysis and feature engineering, validates model performance, and implements machine learning algorithms",
+          "A": 0,
+          "R": 54,
+          "C": 24,
+          "I": 2,
+          "Gov. layer A+R": 0,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!L$6:L$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!L$6:L$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!L$6:L$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!L$6:L$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!F$6:F$32,\"A\")+COUNTIF('Governance Layer'!F$6:F$32,\"R\")"
+          }
+        },
+        {
+          "_row": 8,
+          "ID": "MLE",
+          "Role": "AI/ML Engineer",
+          "Line": "First",
+          "Description": "Implements and deploys AI models into production, builds scalable ML pipelines, optimizes model performance, and maintains model infrastructure",
+          "A": 4,
+          "R": 41,
+          "C": 42,
+          "I": 0,
+          "Gov. layer A+R": 1,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!M$6:M$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!M$6:M$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!M$6:M$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!M$6:M$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!G$6:G$32,\"A\")+COUNTIF('Governance Layer'!G$6:G$32,\"R\")"
+          }
+        },
+        {
+          "_row": 9,
+          "ID": "DE",
+          "Role": "Data Engineer",
+          "Line": "First",
+          "Description": "Manages data pipelines and infrastructure, ensures data flow and integration, implements data quality controls, and maintains data processing systems",
+          "A": 3,
+          "R": 4,
+          "C": 44,
+          "I": 0,
+          "Gov. layer A+R": 0,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!N$6:N$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!N$6:N$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!N$6:N$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!N$6:N$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!H$6:H$32,\"A\")+COUNTIF('Governance Layer'!H$6:H$32,\"R\")"
+          }
+        },
+        {
+          "_row": 10,
+          "ID": "ARCH",
+          "Role": "AI Architect",
+          "Line": "First",
+          "Description": "Designs technical architecture for AI systems, defines technology standards, ensures scalability and integration, and guides technical implementation decisions",
+          "A": 55,
+          "R": 4,
+          "C": 29,
+          "I": 1,
+          "Gov. layer A+R": 0,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!O$6:O$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!O$6:O$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!O$6:O$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!O$6:O$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!I$6:I$32,\"A\")+COUNTIF('Governance Layer'!I$6:I$32,\"R\")"
+          }
+        },
+        {
+          "_row": 11,
+          "ID": "ITOM",
+          "Role": "IT Operation Manager",
+          "Line": "First",
+          "Description": "Ensures the stability, availability, and performance of IT systems supporting AI infrastructure, manages incident response and system monitoring",
+          "A": 10,
+          "R": 9,
+          "C": 14,
+          "I": 0,
+          "Gov. layer A+R": 3,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!P$6:P$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!P$6:P$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!P$6:P$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!P$6:P$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!J$6:J$32,\"A\")+COUNTIF('Governance Layer'!J$6:J$32,\"R\")"
+          }
+        },
+        {
+          "_row": 12,
+          "ID": "CAIO",
+          "Role": "Chief AI Officer",
+          "Line": "Second",
+          "Description": "Oversees overall AI strategy and governance, drives AI adoption across the organization, ensures ethical AI practices, and aligns AI initiatives with business strategy",
+          "A": 0,
+          "R": 0,
+          "C": 38,
+          "I": 11,
+          "Gov. layer A+R": 11,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!Q$6:Q$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!Q$6:Q$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!Q$6:Q$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!Q$6:Q$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!K$6:K$32,\"A\")+COUNTIF('Governance Layer'!K$6:K$32,\"R\")"
+          }
+        },
+        {
+          "_row": 13,
+          "ID": "RISK",
+          "Role": "AI Risk Manager",
+          "Line": "Second",
+          "Description": "Identifies and manages AI-specific risks, develops risk mitigation strategies, monitors risk indicators, and ensures compliance with risk frameworks",
+          "A": 0,
+          "R": 0,
+          "C": 43,
+          "I": 4,
+          "Gov. layer A+R": 1,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!R$6:R$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!R$6:R$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!R$6:R$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!R$6:R$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!L$6:L$32,\"A\")+COUNTIF('Governance Layer'!L$6:L$32,\"R\")"
+          }
+        },
+        {
+          "_row": 14,
+          "ID": "COMP",
+          "Role": "AI Compliance Manager",
+          "Line": "Second",
+          "Description": "Ensures regulatory compliance for AI systems, monitors evolving regulations, implements compliance controls, and manages audit requirements",
+          "A": 0,
+          "R": 0,
+          "C": 36,
+          "I": 7,
+          "Gov. layer A+R": 4,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!S$6:S$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!S$6:S$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!S$6:S$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!S$6:S$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!M$6:M$32,\"A\")+COUNTIF('Governance Layer'!M$6:M$32,\"R\")"
+          }
+        },
+        {
+          "_row": 15,
+          "ID": "DPO",
+          "Role": "Data Protection Officer",
+          "Line": "Second",
+          "Description": "Manages privacy and data protection requirements, ensures GDPR and privacy law compliance, conducts privacy impact assessments, and handles data subject requests",
+          "A": 0,
+          "R": 0,
+          "C": 9,
+          "I": 4,
+          "Gov. layer A+R": 0,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!T$6:T$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!T$6:T$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!T$6:T$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!T$6:T$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!N$6:N$32,\"A\")+COUNTIF('Governance Layer'!N$6:N$32,\"R\")"
+          }
+        },
+        {
+          "_row": 16,
+          "ID": "CISO",
+          "Role": "Chief Information Security Officer",
+          "Line": "Second",
+          "Description": "Oversees security for AI systems, defines security standards and controls, manages cybersecurity risks, and ensures data and model protection",
+          "A": 0,
+          "R": 0,
+          "C": 14,
+          "I": 5,
+          "Gov. layer A+R": 1,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!U$6:U$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!U$6:U$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!U$6:U$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!U$6:U$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!O$6:O$32,\"A\")+COUNTIF('Governance Layer'!O$6:O$32,\"R\")"
+          }
+        },
+        {
+          "_row": 17,
+          "ID": "PROC",
+          "Role": "AI Procurement Category Manager",
+          "Line": "Second",
+          "Description": "Manages vendor relationships for AI solutions, negotiates contracts and SLAs, evaluates vendor capabilities, and ensures procurement compliance",
+          "A": 0,
+          "R": 0,
+          "C": 8,
+          "I": 12,
+          "Gov. layer A+R": 1,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!V$6:V$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!V$6:V$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!V$6:V$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!V$6:V$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!P$6:P$32,\"A\")+COUNTIF('Governance Layer'!P$6:P$32,\"R\")"
+          }
+        },
+        {
+          "_row": 18,
+          "ID": "COE",
+          "Role": "AI Center of Excellence",
+          "Line": "Second",
+          "Description": "Establishes AI standards and best practices, provides technical guidance and training, promotes knowledge sharing, and drives AI capability development",
+          "A": 0,
+          "R": 0,
+          "C": 27,
+          "I": 17,
+          "Gov. layer A+R": 2,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!W$6:W$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!W$6:W$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!W$6:W$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!W$6:W$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!Q$6:Q$32,\"A\")+COUNTIF('Governance Layer'!Q$6:Q$32,\"R\")"
+          }
+        },
+        {
+          "_row": 19,
+          "ID": "AUD",
+          "Role": "AI Internal Auditor",
+          "Line": "Third",
+          "Description": "Conducts technical auditing of AI systems, validates model performance and compliance, identifies control gaps, and provides independent assurance",
+          "A": 0,
+          "R": 2,
+          "C": 1,
+          "I": 22,
+          "Gov. layer A+R": 3,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!X$6:X$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!X$6:X$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!X$6:X$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!X$6:X$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!R$6:R$32,\"A\")+COUNTIF('Governance Layer'!R$6:R$32,\"R\")"
+          }
+        },
+        {
+          "_row": 20,
+          "ID": "AIC",
+          "Role": "AI Committee",
+          "Line": "Governance",
+          "Description": "Provides strategic oversight for AI initiatives, ensures ethical and responsible AI development, approves major AI investments, and governs AI policies and standards",
+          "A": 6,
+          "R": 0,
+          "C": 0,
+          "I": 24,
+          "Gov. layer A+R": 9,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!Y$6:Y$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!Y$6:Y$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!Y$6:Y$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!Y$6:Y$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!S$6:S$32,\"A\")+COUNTIF('Governance Layer'!S$6:S$32,\"R\")"
+          }
+        },
+        {
+          "_row": 21,
+          "ID": "MRC",
+          "Role": "AI/Model Risk Committee",
+          "Line": "Governance",
+          "Description": "Approvals and monitors AI and model risks and performance.",
+          "A": 5,
+          "R": 0,
+          "C": 0,
+          "I": 4,
+          "Gov. layer A+R": 2,
+          "_formulas": {
+            "A": "=COUNTIF('RACI Lifecycle'!Z$6:Z$163,\"A\")",
+            "R": "=COUNTIF('RACI Lifecycle'!Z$6:Z$163,\"R\")",
+            "C": "=COUNTIF('RACI Lifecycle'!Z$6:Z$163,\"C\")",
+            "I": "=COUNTIF('RACI Lifecycle'!Z$6:Z$163,\"I\")",
+            "Gov. layer A+R": "=COUNTIF('Governance Layer'!T$6:T$32,\"A\")+COUNTIF('Governance Layer'!T$6:T$32,\"R\")"
+          }
+        },
+        {
+          "_row": 22,
+          "ID": "BOARD",
+          "Role": "Board of Directors",
+          "Line": "External",
+          "Description": "External context role from the source overview sheet. Not part of the 18-role model; treated as governance for rule R5.",
+          "A": null,
+          "R": null,
+          "C": null,
+          "I": null,
+          "Gov. layer A+R": null
+        },
+        {
+          "_row": 23,
+          "ID": "CEO",
+          "Role": "Chief Executive Officer",
+          "Line": "External",
+          "Description": "External context role from the source overview sheet. Not part of the 18-role model; treated as governance for rule R5.",
+          "A": null,
+          "R": null,
+          "C": null,
+          "I": null,
+          "Gov. layer A+R": null
+        }
+      ]
+    }
+  },
+  "cells": [
+    {
+      "ref": "A1",
+      "row": 1,
+      "col": "A",
+      "value": "Roles by line, with the number of lifecycle activities in which each role holds A, R, C or I"
+    },
+    {
+      "ref": "A3",
+      "row": 3,
+      "col": "A",
+      "value": "ID"
+    },
+    {
+      "ref": "B3",
+      "row": 3,
+      "col": "B",
+      "value": "Role"
+    },
+    {
+      "ref": "C3",
+      "row": 3,
+      "col": "C",
+      "value": "Line"
+    },
+    {
+      "ref": "D3",
+      "row": 3,
+      "col": "D",
+      "value": "Description"
+    },
+    {
+      "ref": "E3",
+      "row": 3,
+      "col": "E",
+      "value": "A"
+    },
+    {
+      "ref": "F3",
+      "row": 3,
+      "col": "F",
+      "value": "R"
+    },
+    {
+      "ref": "G3",
+      "row": 3,
+      "col": "G",
+      "value": "C"
+    },
+    {
+      "ref": "H3",
+      "row": 3,
+      "col": "H",
+      "value": "I"
+    },
+    {
+      "ref": "I3",
+      "row": 3,
+      "col": "I",
+      "value": "Gov. layer A+R"
+    },
+    {
+      "ref": "A4",
+      "row": 4,
+      "col": "A",
+      "value": "AAO"
+    },
+    {
+      "ref": "B4",
+      "row": 4,
+      "col": "B",
+      "value": "AI Asset Owner"
+    },
+    {
+      "ref": "C4",
+      "row": 4,
+      "col": "C",
+      "value": "First"
+    },
+    {
+      "ref": "D4",
+      "row": 4,
+      "col": "D",
+      "value": "Owns and manages the business aspects of AI systems, ensures alignment with business objectives, approves major decisions, and maintains accountability for AI system performance and outcomes"
+    },
+    {
+      "ref": "E4",
+      "row": 4,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!I$6:I$163,\"A\")",
+      "value": 41
+    },
+    {
+      "ref": "F4",
+      "row": 4,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!I$6:I$163,\"R\")",
+      "value": 1
+    },
+    {
+      "ref": "G4",
+      "row": 4,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!I$6:I$163,\"C\")",
+      "value": 0
+    },
+    {
+      "ref": "H4",
+      "row": 4,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!I$6:I$163,\"I\")",
+      "value": 9
+    },
+    {
+      "ref": "I4",
+      "row": 4,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!C$6:C$32,\"A\")+COUNTIF('Governance Layer'!C$6:C$32,\"R\")",
+      "value": 7
+    },
+    {
+      "ref": "A5",
+      "row": 5,
+      "col": "A",
+      "value": "PO"
+    },
+    {
+      "ref": "B5",
+      "row": 5,
+      "col": "B",
+      "value": "Product Owner"
+    },
+    {
+      "ref": "C5",
+      "row": 5,
+      "col": "C",
+      "value": "First"
+    },
+    {
+      "ref": "D5",
+      "row": 5,
+      "col": "D",
+      "value": "Defines product requirements and priorities, manages stakeholder expectations, ensures AI solutions meet business needs, and drives product roadmap decisions"
+    },
+    {
+      "ref": "E5",
+      "row": 5,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!J$6:J$163,\"A\")",
+      "value": 9
+    },
+    {
+      "ref": "F5",
+      "row": 5,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!J$6:J$163,\"R\")",
+      "value": 36
+    },
+    {
+      "ref": "G5",
+      "row": 5,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!J$6:J$163,\"C\")",
+      "value": 18
+    },
+    {
+      "ref": "H5",
+      "row": 5,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!J$6:J$163,\"I\")",
+      "value": 60
+    },
+    {
+      "ref": "I5",
+      "row": 5,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!D$6:D$32,\"A\")+COUNTIF('Governance Layer'!D$6:D$32,\"R\")",
+      "value": 2
+    },
+    {
+      "ref": "A6",
+      "row": 6,
+      "col": "A",
+      "value": "DO"
+    },
+    {
+      "ref": "B6",
+      "row": 6,
+      "col": "B",
+      "value": "Data Owner"
+    },
+    {
+      "ref": "C6",
+      "row": 6,
+      "col": "C",
+      "value": "First"
+    },
+    {
+      "ref": "D6",
+      "row": 6,
+      "col": "D",
+      "value": "Provides and governs data used for AI development, ensures data quality and availability, authorizes data access, and maintains accountability for data assets"
+    },
+    {
+      "ref": "E6",
+      "row": 6,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!K$6:K$163,\"A\")",
+      "value": 25
+    },
+    {
+      "ref": "F6",
+      "row": 6,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!K$6:K$163,\"R\")",
+      "value": 7
+    },
+    {
+      "ref": "G6",
+      "row": 6,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!K$6:K$163,\"C\")",
+      "value": 7
+    },
+    {
+      "ref": "H6",
+      "row": 6,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!K$6:K$163,\"I\")",
+      "value": 0
+    },
+    {
+      "ref": "I6",
+      "row": 6,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!E$6:E$32,\"A\")+COUNTIF('Governance Layer'!E$6:E$32,\"R\")",
+      "value": 1
+    },
+    {
+      "ref": "A7",
+      "row": 7,
+      "col": "A",
+      "value": "DS"
+    },
+    {
+      "ref": "B7",
+      "row": 7,
+      "col": "B",
+      "value": "Data Scientist"
+    },
+    {
+      "ref": "C7",
+      "row": 7,
+      "col": "C",
+      "value": "First"
+    },
+    {
+      "ref": "D7",
+      "row": 7,
+      "col": "D",
+      "value": "Develops and trains AI models, performs data analysis and feature engineering, validates model performance, and implements machine learning algorithms"
+    },
+    {
+      "ref": "E7",
+      "row": 7,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!L$6:L$163,\"A\")",
+      "value": 0
+    },
+    {
+      "ref": "F7",
+      "row": 7,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!L$6:L$163,\"R\")",
+      "value": 54
+    },
+    {
+      "ref": "G7",
+      "row": 7,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!L$6:L$163,\"C\")",
+      "value": 24
+    },
+    {
+      "ref": "H7",
+      "row": 7,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!L$6:L$163,\"I\")",
+      "value": 2
+    },
+    {
+      "ref": "I7",
+      "row": 7,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!F$6:F$32,\"A\")+COUNTIF('Governance Layer'!F$6:F$32,\"R\")",
+      "value": 0
+    },
+    {
+      "ref": "A8",
+      "row": 8,
+      "col": "A",
+      "value": "MLE"
+    },
+    {
+      "ref": "B8",
+      "row": 8,
+      "col": "B",
+      "value": "AI/ML Engineer"
+    },
+    {
+      "ref": "C8",
+      "row": 8,
+      "col": "C",
+      "value": "First"
+    },
+    {
+      "ref": "D8",
+      "row": 8,
+      "col": "D",
+      "value": "Implements and deploys AI models into production, builds scalable ML pipelines, optimizes model performance, and maintains model infrastructure"
+    },
+    {
+      "ref": "E8",
+      "row": 8,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!M$6:M$163,\"A\")",
+      "value": 4
+    },
+    {
+      "ref": "F8",
+      "row": 8,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!M$6:M$163,\"R\")",
+      "value": 41
+    },
+    {
+      "ref": "G8",
+      "row": 8,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!M$6:M$163,\"C\")",
+      "value": 42
+    },
+    {
+      "ref": "H8",
+      "row": 8,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!M$6:M$163,\"I\")",
+      "value": 0
+    },
+    {
+      "ref": "I8",
+      "row": 8,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!G$6:G$32,\"A\")+COUNTIF('Governance Layer'!G$6:G$32,\"R\")",
+      "value": 1
+    },
+    {
+      "ref": "A9",
+      "row": 9,
+      "col": "A",
+      "value": "DE"
+    },
+    {
+      "ref": "B9",
+      "row": 9,
+      "col": "B",
+      "value": "Data Engineer"
+    },
+    {
+      "ref": "C9",
+      "row": 9,
+      "col": "C",
+      "value": "First"
+    },
+    {
+      "ref": "D9",
+      "row": 9,
+      "col": "D",
+      "value": "Manages data pipelines and infrastructure, ensures data flow and integration, implements data quality controls, and maintains data processing systems"
+    },
+    {
+      "ref": "E9",
+      "row": 9,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!N$6:N$163,\"A\")",
+      "value": 3
+    },
+    {
+      "ref": "F9",
+      "row": 9,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!N$6:N$163,\"R\")",
+      "value": 4
+    },
+    {
+      "ref": "G9",
+      "row": 9,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!N$6:N$163,\"C\")",
+      "value": 44
+    },
+    {
+      "ref": "H9",
+      "row": 9,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!N$6:N$163,\"I\")",
+      "value": 0
+    },
+    {
+      "ref": "I9",
+      "row": 9,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!H$6:H$32,\"A\")+COUNTIF('Governance Layer'!H$6:H$32,\"R\")",
+      "value": 0
+    },
+    {
+      "ref": "A10",
+      "row": 10,
+      "col": "A",
+      "value": "ARCH"
+    },
+    {
+      "ref": "B10",
+      "row": 10,
+      "col": "B",
+      "value": "AI Architect"
+    },
+    {
+      "ref": "C10",
+      "row": 10,
+      "col": "C",
+      "value": "First"
+    },
+    {
+      "ref": "D10",
+      "row": 10,
+      "col": "D",
+      "value": "Designs technical architecture for AI systems, defines technology standards, ensures scalability and integration, and guides technical implementation decisions"
+    },
+    {
+      "ref": "E10",
+      "row": 10,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!O$6:O$163,\"A\")",
+      "value": 55
+    },
+    {
+      "ref": "F10",
+      "row": 10,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!O$6:O$163,\"R\")",
+      "value": 4
+    },
+    {
+      "ref": "G10",
+      "row": 10,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!O$6:O$163,\"C\")",
+      "value": 29
+    },
+    {
+      "ref": "H10",
+      "row": 10,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!O$6:O$163,\"I\")",
+      "value": 1
+    },
+    {
+      "ref": "I10",
+      "row": 10,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!I$6:I$32,\"A\")+COUNTIF('Governance Layer'!I$6:I$32,\"R\")",
+      "value": 0
+    },
+    {
+      "ref": "A11",
+      "row": 11,
+      "col": "A",
+      "value": "ITOM"
+    },
+    {
+      "ref": "B11",
+      "row": 11,
+      "col": "B",
+      "value": "IT Operation Manager"
+    },
+    {
+      "ref": "C11",
+      "row": 11,
+      "col": "C",
+      "value": "First"
+    },
+    {
+      "ref": "D11",
+      "row": 11,
+      "col": "D",
+      "value": "Ensures the stability, availability, and performance of IT systems supporting AI infrastructure, manages incident response and system monitoring"
+    },
+    {
+      "ref": "E11",
+      "row": 11,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!P$6:P$163,\"A\")",
+      "value": 10
+    },
+    {
+      "ref": "F11",
+      "row": 11,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!P$6:P$163,\"R\")",
+      "value": 9
+    },
+    {
+      "ref": "G11",
+      "row": 11,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!P$6:P$163,\"C\")",
+      "value": 14
+    },
+    {
+      "ref": "H11",
+      "row": 11,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!P$6:P$163,\"I\")",
+      "value": 0
+    },
+    {
+      "ref": "I11",
+      "row": 11,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!J$6:J$32,\"A\")+COUNTIF('Governance Layer'!J$6:J$32,\"R\")",
+      "value": 3
+    },
+    {
+      "ref": "A12",
+      "row": 12,
+      "col": "A",
+      "value": "CAIO"
+    },
+    {
+      "ref": "B12",
+      "row": 12,
+      "col": "B",
+      "value": "Chief AI Officer"
+    },
+    {
+      "ref": "C12",
+      "row": 12,
+      "col": "C",
+      "value": "Second"
+    },
+    {
+      "ref": "D12",
+      "row": 12,
+      "col": "D",
+      "value": "Oversees overall AI strategy and governance, drives AI adoption across the organization, ensures ethical AI practices, and aligns AI initiatives with business strategy"
+    },
+    {
+      "ref": "E12",
+      "row": 12,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!Q$6:Q$163,\"A\")",
+      "value": 0
+    },
+    {
+      "ref": "F12",
+      "row": 12,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!Q$6:Q$163,\"R\")",
+      "value": 0
+    },
+    {
+      "ref": "G12",
+      "row": 12,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!Q$6:Q$163,\"C\")",
+      "value": 38
+    },
+    {
+      "ref": "H12",
+      "row": 12,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!Q$6:Q$163,\"I\")",
+      "value": 11
+    },
+    {
+      "ref": "I12",
+      "row": 12,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!K$6:K$32,\"A\")+COUNTIF('Governance Layer'!K$6:K$32,\"R\")",
+      "value": 11
+    },
+    {
+      "ref": "A13",
+      "row": 13,
+      "col": "A",
+      "value": "RISK"
+    },
+    {
+      "ref": "B13",
+      "row": 13,
+      "col": "B",
+      "value": "AI Risk Manager"
+    },
+    {
+      "ref": "C13",
+      "row": 13,
+      "col": "C",
+      "value": "Second"
+    },
+    {
+      "ref": "D13",
+      "row": 13,
+      "col": "D",
+      "value": "Identifies and manages AI-specific risks, develops risk mitigation strategies, monitors risk indicators, and ensures compliance with risk frameworks"
+    },
+    {
+      "ref": "E13",
+      "row": 13,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!R$6:R$163,\"A\")",
+      "value": 0
+    },
+    {
+      "ref": "F13",
+      "row": 13,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!R$6:R$163,\"R\")",
+      "value": 0
+    },
+    {
+      "ref": "G13",
+      "row": 13,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!R$6:R$163,\"C\")",
+      "value": 43
+    },
+    {
+      "ref": "H13",
+      "row": 13,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!R$6:R$163,\"I\")",
+      "value": 4
+    },
+    {
+      "ref": "I13",
+      "row": 13,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!L$6:L$32,\"A\")+COUNTIF('Governance Layer'!L$6:L$32,\"R\")",
+      "value": 1
+    },
+    {
+      "ref": "A14",
+      "row": 14,
+      "col": "A",
+      "value": "COMP"
+    },
+    {
+      "ref": "B14",
+      "row": 14,
+      "col": "B",
+      "value": "AI Compliance Manager"
+    },
+    {
+      "ref": "C14",
+      "row": 14,
+      "col": "C",
+      "value": "Second"
+    },
+    {
+      "ref": "D14",
+      "row": 14,
+      "col": "D",
+      "value": "Ensures regulatory compliance for AI systems, monitors evolving regulations, implements compliance controls, and manages audit requirements"
+    },
+    {
+      "ref": "E14",
+      "row": 14,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!S$6:S$163,\"A\")",
+      "value": 0
+    },
+    {
+      "ref": "F14",
+      "row": 14,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!S$6:S$163,\"R\")",
+      "value": 0
+    },
+    {
+      "ref": "G14",
+      "row": 14,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!S$6:S$163,\"C\")",
+      "value": 36
+    },
+    {
+      "ref": "H14",
+      "row": 14,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!S$6:S$163,\"I\")",
+      "value": 7
+    },
+    {
+      "ref": "I14",
+      "row": 14,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!M$6:M$32,\"A\")+COUNTIF('Governance Layer'!M$6:M$32,\"R\")",
+      "value": 4
+    },
+    {
+      "ref": "A15",
+      "row": 15,
+      "col": "A",
+      "value": "DPO"
+    },
+    {
+      "ref": "B15",
+      "row": 15,
+      "col": "B",
+      "value": "Data Protection Officer"
+    },
+    {
+      "ref": "C15",
+      "row": 15,
+      "col": "C",
+      "value": "Second"
+    },
+    {
+      "ref": "D15",
+      "row": 15,
+      "col": "D",
+      "value": "Manages privacy and data protection requirements, ensures GDPR and privacy law compliance, conducts privacy impact assessments, and handles data subject requests"
+    },
+    {
+      "ref": "E15",
+      "row": 15,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!T$6:T$163,\"A\")",
+      "value": 0
+    },
+    {
+      "ref": "F15",
+      "row": 15,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!T$6:T$163,\"R\")",
+      "value": 0
+    },
+    {
+      "ref": "G15",
+      "row": 15,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!T$6:T$163,\"C\")",
+      "value": 9
+    },
+    {
+      "ref": "H15",
+      "row": 15,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!T$6:T$163,\"I\")",
+      "value": 4
+    },
+    {
+      "ref": "I15",
+      "row": 15,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!N$6:N$32,\"A\")+COUNTIF('Governance Layer'!N$6:N$32,\"R\")",
+      "value": 0
+    },
+    {
+      "ref": "A16",
+      "row": 16,
+      "col": "A",
+      "value": "CISO"
+    },
+    {
+      "ref": "B16",
+      "row": 16,
+      "col": "B",
+      "value": "Chief Information Security Officer"
+    },
+    {
+      "ref": "C16",
+      "row": 16,
+      "col": "C",
+      "value": "Second"
+    },
+    {
+      "ref": "D16",
+      "row": 16,
+      "col": "D",
+      "value": "Oversees security for AI systems, defines security standards and controls, manages cybersecurity risks, and ensures data and model protection"
+    },
+    {
+      "ref": "E16",
+      "row": 16,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!U$6:U$163,\"A\")",
+      "value": 0
+    },
+    {
+      "ref": "F16",
+      "row": 16,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!U$6:U$163,\"R\")",
+      "value": 0
+    },
+    {
+      "ref": "G16",
+      "row": 16,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!U$6:U$163,\"C\")",
+      "value": 14
+    },
+    {
+      "ref": "H16",
+      "row": 16,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!U$6:U$163,\"I\")",
+      "value": 5
+    },
+    {
+      "ref": "I16",
+      "row": 16,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!O$6:O$32,\"A\")+COUNTIF('Governance Layer'!O$6:O$32,\"R\")",
+      "value": 1
+    },
+    {
+      "ref": "A17",
+      "row": 17,
+      "col": "A",
+      "value": "PROC"
+    },
+    {
+      "ref": "B17",
+      "row": 17,
+      "col": "B",
+      "value": "AI Procurement Category Manager"
+    },
+    {
+      "ref": "C17",
+      "row": 17,
+      "col": "C",
+      "value": "Second"
+    },
+    {
+      "ref": "D17",
+      "row": 17,
+      "col": "D",
+      "value": "Manages vendor relationships for AI solutions, negotiates contracts and SLAs, evaluates vendor capabilities, and ensures procurement compliance"
+    },
+    {
+      "ref": "E17",
+      "row": 17,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!V$6:V$163,\"A\")",
+      "value": 0
+    },
+    {
+      "ref": "F17",
+      "row": 17,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!V$6:V$163,\"R\")",
+      "value": 0
+    },
+    {
+      "ref": "G17",
+      "row": 17,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!V$6:V$163,\"C\")",
+      "value": 8
+    },
+    {
+      "ref": "H17",
+      "row": 17,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!V$6:V$163,\"I\")",
+      "value": 12
+    },
+    {
+      "ref": "I17",
+      "row": 17,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!P$6:P$32,\"A\")+COUNTIF('Governance Layer'!P$6:P$32,\"R\")",
+      "value": 1
+    },
+    {
+      "ref": "A18",
+      "row": 18,
+      "col": "A",
+      "value": "COE"
+    },
+    {
+      "ref": "B18",
+      "row": 18,
+      "col": "B",
+      "value": "AI Center of Excellence"
+    },
+    {
+      "ref": "C18",
+      "row": 18,
+      "col": "C",
+      "value": "Second"
+    },
+    {
+      "ref": "D18",
+      "row": 18,
+      "col": "D",
+      "value": "Establishes AI standards and best practices, provides technical guidance and training, promotes knowledge sharing, and drives AI capability development"
+    },
+    {
+      "ref": "E18",
+      "row": 18,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!W$6:W$163,\"A\")",
+      "value": 0
+    },
+    {
+      "ref": "F18",
+      "row": 18,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!W$6:W$163,\"R\")",
+      "value": 0
+    },
+    {
+      "ref": "G18",
+      "row": 18,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!W$6:W$163,\"C\")",
+      "value": 27
+    },
+    {
+      "ref": "H18",
+      "row": 18,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!W$6:W$163,\"I\")",
+      "value": 17
+    },
+    {
+      "ref": "I18",
+      "row": 18,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!Q$6:Q$32,\"A\")+COUNTIF('Governance Layer'!Q$6:Q$32,\"R\")",
+      "value": 2
+    },
+    {
+      "ref": "A19",
+      "row": 19,
+      "col": "A",
+      "value": "AUD"
+    },
+    {
+      "ref": "B19",
+      "row": 19,
+      "col": "B",
+      "value": "AI Internal Auditor"
+    },
+    {
+      "ref": "C19",
+      "row": 19,
+      "col": "C",
+      "value": "Third"
+    },
+    {
+      "ref": "D19",
+      "row": 19,
+      "col": "D",
+      "value": "Conducts technical auditing of AI systems, validates model performance and compliance, identifies control gaps, and provides independent assurance"
+    },
+    {
+      "ref": "E19",
+      "row": 19,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!X$6:X$163,\"A\")",
+      "value": 0
+    },
+    {
+      "ref": "F19",
+      "row": 19,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!X$6:X$163,\"R\")",
+      "value": 2
+    },
+    {
+      "ref": "G19",
+      "row": 19,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!X$6:X$163,\"C\")",
+      "value": 1
+    },
+    {
+      "ref": "H19",
+      "row": 19,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!X$6:X$163,\"I\")",
+      "value": 22
+    },
+    {
+      "ref": "I19",
+      "row": 19,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!R$6:R$32,\"A\")+COUNTIF('Governance Layer'!R$6:R$32,\"R\")",
+      "value": 3
+    },
+    {
+      "ref": "A20",
+      "row": 20,
+      "col": "A",
+      "value": "AIC"
+    },
+    {
+      "ref": "B20",
+      "row": 20,
+      "col": "B",
+      "value": "AI Committee"
+    },
+    {
+      "ref": "C20",
+      "row": 20,
+      "col": "C",
+      "value": "Governance"
+    },
+    {
+      "ref": "D20",
+      "row": 20,
+      "col": "D",
+      "value": "Provides strategic oversight for AI initiatives, ensures ethical and responsible AI development, approves major AI investments, and governs AI policies and standards"
+    },
+    {
+      "ref": "E20",
+      "row": 20,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!Y$6:Y$163,\"A\")",
+      "value": 6
+    },
+    {
+      "ref": "F20",
+      "row": 20,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!Y$6:Y$163,\"R\")",
+      "value": 0
+    },
+    {
+      "ref": "G20",
+      "row": 20,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!Y$6:Y$163,\"C\")",
+      "value": 0
+    },
+    {
+      "ref": "H20",
+      "row": 20,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!Y$6:Y$163,\"I\")",
+      "value": 24
+    },
+    {
+      "ref": "I20",
+      "row": 20,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!S$6:S$32,\"A\")+COUNTIF('Governance Layer'!S$6:S$32,\"R\")",
+      "value": 9
+    },
+    {
+      "ref": "A21",
+      "row": 21,
+      "col": "A",
+      "value": "MRC"
+    },
+    {
+      "ref": "B21",
+      "row": 21,
+      "col": "B",
+      "value": "AI/Model Risk Committee"
+    },
+    {
+      "ref": "C21",
+      "row": 21,
+      "col": "C",
+      "value": "Governance"
+    },
+    {
+      "ref": "D21",
+      "row": 21,
+      "col": "D",
+      "value": "Approvals and monitors AI and model risks and performance."
+    },
+    {
+      "ref": "E21",
+      "row": 21,
+      "col": "E",
+      "formula": "=COUNTIF('RACI Lifecycle'!Z$6:Z$163,\"A\")",
+      "value": 5
+    },
+    {
+      "ref": "F21",
+      "row": 21,
+      "col": "F",
+      "formula": "=COUNTIF('RACI Lifecycle'!Z$6:Z$163,\"R\")",
+      "value": 0
+    },
+    {
+      "ref": "G21",
+      "row": 21,
+      "col": "G",
+      "formula": "=COUNTIF('RACI Lifecycle'!Z$6:Z$163,\"C\")",
+      "value": 0
+    },
+    {
+      "ref": "H21",
+      "row": 21,
+      "col": "H",
+      "formula": "=COUNTIF('RACI Lifecycle'!Z$6:Z$163,\"I\")",
+      "value": 4
+    },
+    {
+      "ref": "I21",
+      "row": 21,
+      "col": "I",
+      "formula": "=COUNTIF('Governance Layer'!T$6:T$32,\"A\")+COUNTIF('Governance Layer'!T$6:T$32,\"R\")",
+      "value": 2
+    },
+    {
+      "ref": "A22",
+      "row": 22,
+      "col": "A",
+      "value": "BOARD"
+    },
+    {
+      "ref": "B22",
+      "row": 22,
+      "col": "B",
+      "value": "Board of Directors"
+    },
+    {
+      "ref": "C22",
+      "row": 22,
+      "col": "C",
+      "value": "External"
+    },
+    {
+      "ref": "D22",
+      "row": 22,
+      "col": "D",
+      "value": "External context role from the source overview sheet. Not part of the 18-role model; treated as governance for rule R5."
+    },
+    {
+      "ref": "A23",
+      "row": 23,
+      "col": "A",
+      "value": "CEO"
+    },
+    {
+      "ref": "B23",
+      "row": 23,
+      "col": "B",
+      "value": "Chief Executive Officer"
+    },
+    {
+      "ref": "C23",
+      "row": 23,
+      "col": "C",
+      "value": "External"
+    },
+    {
+      "ref": "D23",
+      "row": 23,
+      "col": "D",
+      "value": "External context role from the source overview sheet. Not part of the 18-role model; treated as governance for rule R5."
+    }
+  ]
+}
