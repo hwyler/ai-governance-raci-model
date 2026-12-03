@@ -1,0 +1,11 @@
+{
+  "title": "ISO/IEC 42001 Annex A to AI Governance RACI Model: Control Reconciliation and Traceability Matrix (supporting data and validation code)",
+  "upload_type": "dataset",
+  "description": "Supporting material for the AI Governance RACI Model: the original Excel workbook, JSON exports of all worksheets, the canonical raci_matrix.json, a tab-to-JSON manifest, a data dictionary, validate_raci.py (structural rules R1 to R5), the expected validation report, and the ISO/IEC 42001 Annex A crosswalk. See README.md for the command and expected output.",
+  "creators": [{"name": "Huwyler, Hernan"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["AI governance", "RACI", "ISO/IEC 42001", "traceability", "reproducibility"],
+  "version": "1.0.0",
+  "language": "eng"
+}
