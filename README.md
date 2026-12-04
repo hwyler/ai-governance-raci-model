@@ -128,6 +128,6 @@ The export is deterministic, so a clean rebuild produces files identical to the 
 
 Use the DOI of the archived release, not the GitHub address:
 
-> Huwyler, H. (2026). *ISO/IEC 42001 Annex A to AI Governance RACI Model: Control Reconciliation and Traceability Matrix* (supporting data and validation code) (Version 1.0.0) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Huwyler, H. (2026). *ISO/IEC 42001 Annex A to AI Governance RACI Model: Control Reconciliation and Traceability Matrix* (supporting data and validation code) (Version 1.0.0) [Data set and software]. Zenodo.  https://zenodo.org/records/24779774
 
 Machine-readable metadata is in `CITATION.cff`.
