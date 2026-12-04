@@ -8,11 +8,11 @@ Only the format of the workbook content was changed. Wording is copied cell by c
 |---|---|
 | Author | Hernan Huwyler |
 | Release analysed in the paper | `v1.0.0` (the commit is shown on the GitHub release page) |
-| Archived DOI (cite this) | https://doi.org/10.5281/zenodo.XXXXXXX |
+| Archived DOI (cite this) |  https://zenodo.org/records/24779774 |
 | Working repository | https://github.com/YOUR-GITHUB-USERNAME/ai-governance-raci-model |
 | Licence | Code: MIT (`LICENSE`). Data and documentation: CC BY 4.0 (`LICENSE-DATA.md`) |
 
-> **Replace before publication:** `YOUR-GITHUB-USERNAME` and `10.5281/zenodo.XXXXXXX` are placeholders. Run `grep -rn "YOUR-GITHUB-USERNAME\|XXXXXXX" .` to find every one.
+> **Replace before publication:** `YOUR-GITHUB-USERNAME` and ` https://zenodo.org/records/24779774X` are placeholders. Run `grep -rn "YOUR-GITHUB-USERNAME" .` to find every one.
 
 ## Contents
 
